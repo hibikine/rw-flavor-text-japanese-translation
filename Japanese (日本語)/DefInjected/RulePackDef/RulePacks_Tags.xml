@@ -1,12 +1,17 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
-  <!-- EN:
+
+    <!-- EN:
     <li>hairy->hairy</li>
     <li>hairy->fuzzy</li>
     <li>hairy(p=0.5)->furry</li>
     <li>hairy(p=0.5)->stringy</li>
   -->
-  <FT_Tags.rulePack.rulesStrings>TODO</FT_Tags.rulePack.rulesStrings>
-  
+    <FT_Tags.rulePack.rulesStrings>
+        <li>hairy->毛深い</li>
+        <li>hairy->もふもふした</li>
+        <li>hairy(p=0.5)->ふさふさした</li>
+        <li>hairy(p=0.5)->糸状の</li>
+    </FT_Tags.rulePack.rulesStrings>
+
 </LanguageData>

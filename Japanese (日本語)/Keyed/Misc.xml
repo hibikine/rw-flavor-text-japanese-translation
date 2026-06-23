@@ -1,28 +1,28 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 	<!-- EN: Extra Ingredient Cap: {0} -->
-  <numAllowedMissingIngredients>TODO</numAllowedMissingIngredients>
+  <numAllowedMissingIngredients>追加食材の上限: {0}</numAllowedMissingIngredients>
 	<!-- EN: If this number is greater than the current number of ingredients in the meal when it's first created, extra random ingredients will be added. Useful if you have little ingredient variety. Extra ingredients will match the meal's recipe and diet (carnivore, vegetarian, etc). -->
-  <numAllowedMissingIngredientsTooltip>TODO</numAllowedMissingIngredientsTooltip>
+  <numAllowedMissingIngredientsTooltip>この数値が料理の作成時点での食材数より大きい場合、ランダムな追加食材が加えられます。食材の種類が少ない場合に便利です。追加食材は料理のレシピと食事制限（肉食、菜食など）に合わせて選ばれます。</numAllowedMissingIngredientsTooltip>
 
 	<!-- EN: Randomized Recipe Output -->
-  <randomizedRecipeOutput>TODO</randomizedRecipeOutput>
+  <randomizedRecipeOutput>レシピ出力のランダム化</randomizedRecipeOutput>
 	<!-- EN: True: The meal name will be randomized from several of the best matching names.\n\nFalse: The meal name will always be the best matching name. This is slower. -->
-  <randomizedRecipeOutputTooltip>TODO</randomizedRecipeOutputTooltip>
-	
+  <randomizedRecipeOutputTooltip>オン: 料理名は最も適合する複数の候補からランダムに選ばれます。\n\nオフ: 料理名は常に最も適合する名前になります。こちらは処理が遅くなります。</randomizedRecipeOutputTooltip>
+
 	<!-- EN: Show Flavor Text on Meal Stacks -->
-  <flavorTextForStacks>TODO</flavorTextForStacks>
+  <flavorTextForStacks>スタックされた料理にフレーバーテキストを表示</flavorTextForStacks>
 	<!-- EN: Enabled: Stacks of meals will be named.\n\nDisabled, stacks of meals will have their original name. -->
-  <flavorTextForStacksTooltip>TODO</flavorTextForStacksTooltip>
+  <flavorTextForStacksTooltip>有効: スタックされた料理に名前が付けられます。\n\n無効: スタックされた料理は元の名前のままになります。</flavorTextForStacksTooltip>
 
 	<!-- EN: Lax Recipe Matching -->
-  <laxRecipeMatching>TODO</laxRecipeMatching>
+  <laxRecipeMatching>緩やかなレシピマッチング</laxRecipeMatching>
 	<!-- EN: Labels for modded meals will still appear on the normal vanilla meals. E.g. if modded soups are present, "egg drop soup" can still appear as the name for a vanilla simple meal.\n\nWILL TAKE EFFECT ON GAME RESTART -->
-  <laxRecipeMatchingTooltip>TODO</laxRecipeMatchingTooltip>
+  <laxRecipeMatchingTooltip>Modの料理のラベルが通常のバニラ料理にも表示されるようになります。例えばModのスープが存在する場合、「かき玉スープ」がバニラのシンプルな料理の名前として表示されることがあります。\n\nゲームの再起動後に有効になります</laxRecipeMatchingTooltip>
 
 	<!-- EN: Dynamic Meal Incorporation -->
-  <dynamicMealIncorporation>TODO</dynamicMealIncorporation>
+  <dynamicMealIncorporation>動的な料理の取り込み</dynamicMealIncorporation>
 	<!-- EN: Flavor Text will attempt to find additional meal types that should receive names, outside of those vanilla and modded ones explicitly defined. May pick up inappropriate meals.\n\nWILL TAKE EFFECT ON GAME RESTART -->
-  <dynamicMealIncorporationTooltip>TODO</dynamicMealIncorporationTooltip>
+  <dynamicMealIncorporationTooltip>フレーバーテキストが、バニラおよびModで明示的に定義されたもの以外にも、名前を付けるべき追加の料理タイプを自動で検出しようとします。不適切な料理が含まれる場合があります。\n\nゲームの再起動後に有効になります</dynamicMealIncorporationTooltip>
 
 </LanguageData>
