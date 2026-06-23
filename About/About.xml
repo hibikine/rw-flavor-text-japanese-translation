@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Flavor Text 日本語翻訳</name>
+    <author>Hibikine Kage</author>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <packageId>works.hikage.hekmo.FlavorText</packageId>
+    <description>Flavor Text 日本語翻訳</description>
+    <modDependencies>
+        <li>
+            <packageId>hekmo.FlavorText</packageId>
+            <displayName>Flavor Text</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=3245374432</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>hekmo.FlavorText</li>
+    </loadAfter>
+</ModMetaData>
