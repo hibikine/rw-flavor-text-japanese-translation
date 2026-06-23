@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+	<!-- EN: Extra Ingredient Cap: {0} -->
+  <numAllowedMissingIngredients>TODO</numAllowedMissingIngredients>
+	<!-- EN: If this number is greater than the current number of ingredients in the meal when it's first created, extra random ingredients will be added. Useful if you have little ingredient variety. Extra ingredients will match the meal's recipe and diet (carnivore, vegetarian, etc). -->
+  <numAllowedMissingIngredientsTooltip>TODO</numAllowedMissingIngredientsTooltip>
+
+	<!-- EN: Randomized Recipe Output -->
+  <randomizedRecipeOutput>TODO</randomizedRecipeOutput>
+	<!-- EN: True: The meal name will be randomized from several of the best matching names.\n\nFalse: The meal name will always be the best matching name. This is slower. -->
+  <randomizedRecipeOutputTooltip>TODO</randomizedRecipeOutputTooltip>
+	
+	<!-- EN: Show Flavor Text on Meal Stacks -->
+  <flavorTextForStacks>TODO</flavorTextForStacks>
+	<!-- EN: Enabled: Stacks of meals will be named.\n\nDisabled, stacks of meals will have their original name. -->
+  <flavorTextForStacksTooltip>TODO</flavorTextForStacksTooltip>
+
+	<!-- EN: Lax Recipe Matching -->
+  <laxRecipeMatching>TODO</laxRecipeMatching>
+	<!-- EN: Labels for modded meals will still appear on the normal vanilla meals. E.g. if modded soups are present, "egg drop soup" can still appear as the name for a vanilla simple meal.\n\nWILL TAKE EFFECT ON GAME RESTART -->
+  <laxRecipeMatchingTooltip>TODO</laxRecipeMatchingTooltip>
+
+	<!-- EN: Dynamic Meal Incorporation -->
+  <dynamicMealIncorporation>TODO</dynamicMealIncorporation>
+	<!-- EN: Flavor Text will attempt to find additional meal types that should receive names, outside of those vanilla and modded ones explicitly defined. May pick up inappropriate meals.\n\nWILL TAKE EFFECT ON GAME RESTART -->
+  <dynamicMealIncorporationTooltip>TODO</dynamicMealIncorporationTooltip>
+
+</LanguageData>

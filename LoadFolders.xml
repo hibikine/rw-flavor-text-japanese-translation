@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<loadFolders>
+    <v1.6>
+        <li>/</li>
+        <li>1.6</li>
+        <!-- active if Odyssey is not loaded
+        <li IfModNotActive="Ludeon.RimWorld.Odyssey">CustomBiomes</li>
+        -->
+        <!-- active if Odyssey is loaded
+        <li IfModActive="Ludeon.RimWorld.Odyssey">Odyssey</li>
+        -->
+    </v1.6>
+</loadFolders>

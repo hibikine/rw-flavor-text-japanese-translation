@@ -1,0 +1,789 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: Flavor Text alcohol -->
+  <FT_Alcohol.label>Flavor Text アルコール</FT_Alcohol.label>
+  <!-- EN: cooking wine -->
+  <FT_Alcohol.keywords.6>ワインを醸造する</FT_Alcohol.keywords.6>
+  <!-- EN: rice wine -->
+  <FT_Alcohol.keywords.9>日本酒</FT_Alcohol.keywords.9>
+
+  <!-- EN: Flavor Text almond -->
+  <FT_Almond.label>Flavor Text アーモンド</FT_Almond.label>
+  <!-- EN: sweet almond -->
+  <FT_Almond.keywords.1>スイートアーモンド</FT_Almond.keywords.1>
+  <!-- EN: bitter almond -->
+  <FT_Almond.keywords.2>ビターアーモンド</FT_Almond.keywords.2>
+  <!-- EN: almond paste -->
+  <FT_Almond.keywords.4>アーモンドペースト</FT_Almond.keywords.4>
+  <!-- EN: almond flour -->
+  <FT_Almond.keywords.5>アーモンド粉</FT_Almond.keywords.5>
+  <!-- EN: almond meal -->
+  <FT_Almond.keywords.6>アーモンドミール</FT_Almond.keywords.6>
+  <!-- EN: slivered almond -->
+  <FT_Almond.keywords.7>細切りにしたアーモンド</FT_Almond.keywords.7>
+  <!-- EN: sliced almond -->
+  <FT_Almond.keywords.8>スライスしたアーモンド</FT_Almond.keywords.8>
+
+  <!-- EN: Flavor Text amarant -->
+  <FT_Amaranth.label>Flavor Text アマランサス</FT_Amaranth.label>
+
+  <!-- EN: Flavor Text anchovy -->
+  <FT_Anchovy.label>Flavor Text アンチョビ</FT_Anchovy.label>
+
+  <!-- EN: Flavor Text apple -->
+  <FT_Apple.label>TODO</FT_Apple.label>
+  <!-- EN: cashew nut -->
+  <FT_Apple.blacklist.0>TODO</FT_Apple.blacklist.0>
+  <!-- EN: red delicious -->
+  <FT_Apple.keywords.1>TODO</FT_Apple.keywords.1>
+  <!-- EN: granny smith -->
+  <FT_Apple.keywords.2>TODO</FT_Apple.keywords.2>
+  <!-- EN: crab apple -->
+  <FT_Apple.keywords.4>TODO</FT_Apple.keywords.4>
+  <!-- EN: cider apple -->
+  <FT_Apple.keywords.6>TODO</FT_Apple.keywords.6>
+  <!-- EN: cooking apple -->
+  <FT_Apple.keywords.7>TODO</FT_Apple.keywords.7>
+  <!-- EN: ambrosia apple -->
+  <FT_Apple.keywords.12>TODO</FT_Apple.keywords.12>
+  <!-- EN: orange pippin -->
+  <FT_Apple.keywords.13>TODO</FT_Apple.keywords.13>
+  <!-- EN: pink lady -->
+  <FT_Apple.keywords.15>TODO</FT_Apple.keywords.15>
+
+  <!-- EN: Flavor Text artichoke -->
+  <FT_Artichoke.label>TODO</FT_Artichoke.label>
+  <!-- EN: Jerusalem artichoke -->
+  <FT_Artichoke.blacklist.0>TODO</FT_Artichoke.blacklist.0>
+
+  <!-- EN: Flavor Text asparagus -->
+  <FT_Asparagus.label>TODO</FT_Asparagus.label>
+  <!-- EN: sparrow grass -->
+  <FT_Asparagus.keywords.1>TODO</FT_Asparagus.keywords.1>
+
+  <!-- EN: Flavor Text avocado -->
+  <FT_Avocado.label>TODO</FT_Avocado.label>
+  <!-- EN: cashew nut -->
+  <FT_Avocado.blacklist.0>TODO</FT_Avocado.blacklist.0>
+  <!-- EN: alligator pear -->
+  <FT_Avocado.keywords.2>TODO</FT_Avocado.keywords.2>
+  <!-- EN: avocado pear -->
+  <FT_Avocado.keywords.3>TODO</FT_Avocado.keywords.3>
+
+  <!-- EN: Flavor Text banana -->
+  <FT_Banana.label>TODO</FT_Banana.label>
+  <!-- EN: cashew nut -->
+  <FT_Banana.blacklist.0>TODO</FT_Banana.blacklist.0>
+
+  <!-- EN: Flavor Text barley -->
+  <FT_Barley.label>TODO</FT_Barley.label>
+
+  <!-- EN: Flavor Text bean -->
+  <FT_Bean.label>TODO</FT_Bean.label>
+  <!-- EN: black bean -->
+  <FT_Bean.keywords.1>TODO</FT_Bean.keywords.1>
+  <!-- EN: pinto bean -->
+  <FT_Bean.keywords.2>TODO</FT_Bean.keywords.2>
+  <!-- EN: navy bean -->
+  <FT_Bean.keywords.3>TODO</FT_Bean.keywords.3>
+  <!-- EN: lima bean -->
+  <FT_Bean.keywords.4>TODO</FT_Bean.keywords.4>
+  <!-- EN: butter bean -->
+  <FT_Bean.keywords.5>TODO</FT_Bean.keywords.5>
+  <!-- EN: white bean -->
+  <FT_Bean.keywords.6>TODO</FT_Bean.keywords.6>
+
+  <!-- EN: Flavor Text beet -->
+  <FT_Beet.label>TODO</FT_Beet.label>
+
+  <!-- EN: Flavor Text bell pepper -->
+  <FT_BellPepper.label>TODO</FT_BellPepper.label>
+  <!-- EN: bell pepper -->
+  <FT_BellPepper.keywords.0>TODO</FT_BellPepper.keywords.0>
+
+  <!-- EN: Flavor Text blood -->
+  <FT_Blood.label>TODO</FT_Blood.label>
+
+  <!-- EN: Flavor Text bone -->
+  <FT_Bone.label>TODO</FT_Bone.label>
+
+  <!-- EN: Flavor Text breadfruit -->
+  <FT_Breadfruit.label>TODO</FT_Breadfruit.label>
+  <!-- EN: cashew nut -->
+  <FT_Breadfruit.blacklist.0>TODO</FT_Breadfruit.blacklist.0>
+
+  <!-- EN: Flavor Text broccoli -->
+  <FT_Broccoli.label>TODO</FT_Broccoli.label>
+  <!-- EN: chinese broccoli -->
+  <FT_Broccoli.keywords.1>TODO</FT_Broccoli.keywords.1>
+
+  <!-- EN: Flavor Text brussels sprout -->
+  <FT_BrusselsSprout.label>TODO</FT_BrusselsSprout.label>
+  <!-- EN: brussel sprout -->
+  <FT_BrusselsSprout.keywords.1>TODO</FT_BrusselsSprout.keywords.1>
+
+  <!-- EN: Flavor Text buckwheat -->
+  <FT_Buckwheat.label>TODO</FT_Buckwheat.label>
+
+  <!-- EN: Flavor Text butter -->
+  <FT_Butter.label>TODO</FT_Butter.label>
+
+  <!-- EN: Flavor Text cabbage -->
+  <FT_Cabbage.label>TODO</FT_Cabbage.label>
+  <!-- EN: bok choy -->
+  <FT_Cabbage.keywords.8>TODO</FT_Cabbage.keywords.8>
+
+  <!-- EN: Flavor Text cactus fruit -->
+  <FT_CactusFruit.label>TODO</FT_CactusFruit.label>
+  <!-- EN: cashew nut -->
+  <FT_CactusFruit.blacklist.0>TODO</FT_CactusFruit.blacklist.0>
+  <!-- EN: prickly pear -->
+  <FT_CactusFruit.keywords.0>TODO</FT_CactusFruit.keywords.0>
+  <!-- EN: dragon fruit -->
+  <FT_CactusFruit.keywords.3>TODO</FT_CactusFruit.keywords.3>
+
+  <!-- EN: Flavor Text carrot -->
+  <FT_Carrot.label>TODO</FT_Carrot.label>
+
+  <!-- EN: Flavor Text cassava -->
+  <FT_Cassava.label>TODO</FT_Cassava.label>
+
+  <!-- EN: Flavor Text celery -->
+  <FT_Celery.label>TODO</FT_Celery.label>
+
+  <!-- EN: Flavor Text cephalopod -->
+  <FT_Cephalopod.label>TODO</FT_Cephalopod.label>
+
+  <!-- EN: Flavor Text cheese -->
+  <FT_Cheese.label>TODO</FT_Cheese.label>
+  <!-- EN: blue cheese -->
+  <FT_Cheese.keywords.7>TODO</FT_Cheese.keywords.7>
+  <!-- EN: cheese sauce -->
+  <FT_Cheese.keywords.8>TODO</FT_Cheese.keywords.8>
+  <!-- EN: swiss cheese -->
+  <FT_Cheese.keywords.11>TODO</FT_Cheese.keywords.11>
+
+  <!-- EN: Flavor Text cherry -->
+  <FT_Cherry.label>TODO</FT_Cherry.label>
+  <!-- EN: cashew nut -->
+  <FT_Cherry.blacklist.0>TODO</FT_Cherry.blacklist.0>
+
+  <!-- EN: Flavor Text chestnuts -->
+  <FT_Chestnut.label>TODO</FT_Chestnut.label>
+  <!-- EN: water chestnut -->
+  <FT_Chestnut.blacklist.0>TODO</FT_Chestnut.blacklist.0>
+
+  <!-- EN: Flavor Text chickpea -->
+  <FT_Chickpea.label>TODO</FT_Chickpea.label>
+
+  <!-- EN: Flavor Text chili pepper -->
+  <FT_Chili.label>TODO</FT_Chili.label>
+  <!-- EN: chili pepper -->
+  <FT_Chili.keywords.1>TODO</FT_Chili.keywords.1>
+  <!-- EN: hot pepper -->
+  <FT_Chili.keywords.2>TODO</FT_Chili.keywords.2>
+
+  <!-- EN: Flavor Text citrus -->
+  <FT_Citrus.label>TODO</FT_Citrus.label>
+  <!-- EN: cashew nut -->
+  <FT_Citrus.blacklist.0>TODO</FT_Citrus.blacklist.0>
+
+  <!-- EN: Flavor Text coconut -->
+  <FT_Coconut.label>TODO</FT_Coconut.label>
+  <!-- EN: cashew nut -->
+  <FT_Coconut.blacklist.0>TODO</FT_Coconut.blacklist.0>
+  <!-- EN: coconut milk -->
+  <FT_Coconut.keywords.2>TODO</FT_Coconut.keywords.2>
+
+  <!-- EN: Flavor Text cod -->
+  <FT_Cod.label>TODO</FT_Cod.label>
+
+  <!-- EN: Flavor Text coffee -->
+  <FT_Coffee.label>TODO</FT_Coffee.label>
+  <!-- EN: coffee liquor -->
+  <FT_Coffee.keywords.1>TODO</FT_Coffee.keywords.1>
+  <!-- EN: coffee bean -->
+  <FT_Coffee.keywords.2>TODO</FT_Coffee.keywords.2>
+
+  <!-- EN: Flavor Text cream -->
+  <FT_Cream.label>TODO</FT_Cream.label>
+  <!-- EN: cream cheese -->
+  <FT_Cream.keywords.2>TODO</FT_Cream.keywords.2>
+
+  <!-- EN: Flavor Text cucumber -->
+  <FT_Cucumber.label>TODO</FT_Cucumber.label>
+
+  <!-- EN: Flavor Text date -->
+  <FT_Date.label>TODO</FT_Date.label>
+  <!-- EN: cashew nut -->
+  <FT_Date.blacklist.0>TODO</FT_Date.blacklist.0>
+
+  <!-- EN: Flavor Text drinks -->
+  <FT_Drink.label>TODO</FT_Drink.label>
+
+  <!-- EN: Flavor Text durian -->
+  <FT_Durian.label>TODO</FT_Durian.label>
+  <!-- EN: cashew nut -->
+  <FT_Durian.blacklist.0>TODO</FT_Durian.blacklist.0>
+
+  <!-- EN: Flavor Text eggplant -->
+  <FT_Eggplant.label>TODO</FT_Eggplant.label>
+
+  <!-- EN: Flavor Text animal fat -->
+  <FT_Fat.label>TODO</FT_Fat.label>
+
+  <!-- EN: Flavor Text fig -->
+  <FT_Fig.label>TODO</FT_Fig.label>
+  <!-- EN: cashew nut -->
+  <FT_Fig.blacklist.0>TODO</FT_Fig.blacklist.0>
+
+  <!-- EN: Flavor Text flour -->
+  <FT_Flour.label>TODO</FT_Flour.label>
+  <!-- EN: all purpose -->
+  <FT_Flour.keywords.1>TODO</FT_Flour.keywords.1>
+  <!-- EN: bread flour -->
+  <FT_Flour.keywords.2>TODO</FT_Flour.keywords.2>
+  <!-- EN: cake flour -->
+  <FT_Flour.keywords.3>TODO</FT_Flour.keywords.3>
+  <!-- EN: apricot kernel -->
+  <FT_Flour.keywords.6>TODO</FT_Flour.keywords.6>
+
+  <!-- EN: Flavor Text flower -->
+  <FT_Flower.label>TODO</FT_Flower.label>
+
+  <!-- EN: Flavor Text garlic -->
+  <FT_Garlic.label>TODO</FT_Garlic.label>
+
+  <!-- EN: Flavor Text ginger -->
+  <FT_Ginger.label>TODO</FT_Ginger.label>
+
+  <!-- EN: Flavor Text grape -->
+  <FT_Grape.label>TODO</FT_Grape.label>
+  <!-- EN: cashew nut -->
+  <FT_Grape.blacklist.0>TODO</FT_Grape.blacklist.0>
+  <!-- EN: wine grape -->
+  <FT_Grape.keywords.2>TODO</FT_Grape.keywords.2>
+
+  <!-- EN: Flavor Text kelp -->
+  <FT_Kelp.label>TODO</FT_Kelp.label>
+  <!-- EN: sea mustard -->
+  <FT_Kelp.keywords.5>TODO</FT_Kelp.keywords.5>
+
+  <!-- EN: Flavor Text leafy vegetables -->
+  <FT_LeafyVeg.label>TODO</FT_LeafyVeg.label>
+  <!-- EN: beet greens -->
+  <FT_LeafyVeg.keywords.7>TODO</FT_LeafyVeg.keywords.7>
+  <!-- EN: broccoli rabe -->
+  <FT_LeafyVeg.keywords.8>TODO</FT_LeafyVeg.keywords.8>
+  <!-- EN: collard greens -->
+  <FT_LeafyVeg.keywords.9>TODO</FT_LeafyVeg.keywords.9>
+  <!-- EN: dandelion greens -->
+  <FT_LeafyVeg.keywords.10>TODO</FT_LeafyVeg.keywords.10>
+  <!-- EN: mustard greens -->
+  <FT_LeafyVeg.keywords.13>TODO</FT_LeafyVeg.keywords.13>
+  <!-- EN: radish greens -->
+  <FT_LeafyVeg.keywords.14>TODO</FT_LeafyVeg.keywords.14>
+  <!-- EN: turnip greens -->
+  <FT_LeafyVeg.keywords.16>TODO</FT_LeafyVeg.keywords.16>
+
+  <!-- EN: Flavor Text lemon -->
+  <FT_Lemon.label>TODO</FT_Lemon.label>
+  <!-- EN: cashew nut -->
+  <FT_Lemon.blacklist.0>TODO</FT_Lemon.blacklist.0>
+
+  <!-- EN: Flavor Text lentil -->
+  <FT_Lentil.label>TODO</FT_Lentil.label>
+
+  <!-- EN: Flavor Text lettuce -->
+  <FT_Lettuce.label>TODO</FT_Lettuce.label>
+  <!-- EN: butter lettuce -->
+  <FT_Lettuce.keywords.4>TODO</FT_Lettuce.keywords.4>
+  <!-- EN: red leaf lettuce -->
+  <FT_Lettuce.keywords.8>TODO</FT_Lettuce.keywords.8>
+
+  <!-- EN: Flavor Text lotus -->
+  <FT_Lotus.label>TODO</FT_Lotus.label>
+
+  <!-- EN: Flavor Text mango -->
+  <FT_Mango.label>TODO</FT_Mango.label>
+  <!-- EN: cashew nut -->
+  <FT_Mango.blacklist.0>TODO</FT_Mango.blacklist.0>
+
+  <!-- EN: Flavor Text bakes -->
+  <FT_MealsBake.label>TODO</FT_MealsBake.label>
+  <!-- EN: haute meal -->
+  <FT_MealsBake.blacklist.1>TODO</FT_MealsBake.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsBake.blacklist.3>TODO</FT_MealsBake.blacklist.3>
+
+  <!-- EN: Flavor Text deep fried -->
+  <FT_MealsDeepFry.label>TODO</FT_MealsDeepFry.label>
+  <!-- EN: haute meal -->
+  <FT_MealsDeepFry.blacklist.1>TODO</FT_MealsDeepFry.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsDeepFry.blacklist.3>TODO</FT_MealsDeepFry.blacklist.3>
+  <!-- EN: deep fry -->
+  <FT_MealsDeepFry.keywords.0>TODO</FT_MealsDeepFry.keywords.0>
+  <!-- EN: deep fried -->
+  <FT_MealsDeepFry.keywords.2>TODO</FT_MealsDeepFry.keywords.2>
+
+  <!-- EN: Flavor Text desserts -->
+  <FT_MealsDessert.label>TODO</FT_MealsDessert.label>
+  <!-- EN: haute meal -->
+  <FT_MealsDessert.blacklist.1>TODO</FT_MealsDessert.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsDessert.blacklist.3>TODO</FT_MealsDessert.blacklist.3>
+
+  <!-- EN: Flavor Text drink meals -->
+  <FT_MealsDrink.label>TODO</FT_MealsDrink.label>
+  <!-- EN: haute meal -->
+  <FT_MealsDrink.blacklist.1>TODO</FT_MealsDrink.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsDrink.blacklist.3>TODO</FT_MealsDrink.blacklist.3>
+
+  <!-- EN: Flavor Text dumplings -->
+  <FT_MealsDumpling.label>TODO</FT_MealsDumpling.label>
+  <!-- EN: haute meal -->
+  <FT_MealsDumpling.blacklist.1>TODO</FT_MealsDumpling.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsDumpling.blacklist.3>TODO</FT_MealsDumpling.blacklist.3>
+
+  <!-- EN: Flavor Text gourmet meals -->
+  <FT_MealsGourmet.label>TODO</FT_MealsGourmet.label>
+  <!-- EN: nutrient paste -->
+  <FT_MealsGourmet.blacklist.1>TODO</FT_MealsGourmet.blacklist.1>
+  <!-- EN: haute meal -->
+  <FT_MealsGourmet.blacklist.3>TODO</FT_MealsGourmet.blacklist.3>
+  <!-- EN: hard tack -->
+  <FT_MealsGourmet.blacklist.5>TODO</FT_MealsGourmet.blacklist.5>
+  <!-- EN: gourmet meal -->
+  <FT_MealsGourmet.keywords.1>TODO</FT_MealsGourmet.keywords.1>
+
+  <!-- EN: Flavor Text grills -->
+  <FT_MealsGrill.label>TODO</FT_MealsGrill.label>
+  <!-- EN: haute meal -->
+  <FT_MealsGrill.blacklist.1>TODO</FT_MealsGrill.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsGrill.blacklist.3>TODO</FT_MealsGrill.blacklist.3>
+
+  <!-- EN: Flavor Text noodle/grain dishes -->
+  <FT_MealsNoodle.label>TODO</FT_MealsNoodle.label>
+  <!-- EN: haute meal -->
+  <FT_MealsNoodle.blacklist.1>TODO</FT_MealsNoodle.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsNoodle.blacklist.3>TODO</FT_MealsNoodle.blacklist.3>
+
+  <!-- EN: Flavor Text salads -->
+  <FT_MealsSalad.label>TODO</FT_MealsSalad.label>
+  <!-- EN: haute meal -->
+  <FT_MealsSalad.blacklist.1>TODO</FT_MealsSalad.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsSalad.blacklist.3>TODO</FT_MealsSalad.blacklist.3>
+
+  <!-- EN: Flavor Text sandwiches -->
+  <FT_MealsSandwich.label>TODO</FT_MealsSandwich.label>
+  <!-- EN: haute meal -->
+  <FT_MealsSandwich.blacklist.1>TODO</FT_MealsSandwich.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsSandwich.blacklist.3>TODO</FT_MealsSandwich.blacklist.3>
+  <!-- EN: hot dog -->
+  <FT_MealsSandwich.keywords.1>TODO</FT_MealsSandwich.keywords.1>
+
+  <!-- EN: Flavor Text snacks -->
+  <FT_MealsSnack.label>TODO</FT_MealsSnack.label>
+  <!-- EN: haute meal -->
+  <FT_MealsSnack.blacklist.1>TODO</FT_MealsSnack.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsSnack.blacklist.3>TODO</FT_MealsSnack.blacklist.3>
+
+  <!-- EN: Flavor Text soups -->
+  <FT_MealsSoup.label>TODO</FT_MealsSoup.label>
+  <!-- EN: haute meal -->
+  <FT_MealsSoup.blacklist.1>TODO</FT_MealsSoup.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsSoup.blacklist.3>TODO</FT_MealsSoup.blacklist.3>
+  <!-- EN: hot pot -->
+  <FT_MealsSoup.keywords.2>TODO</FT_MealsSoup.keywords.2>
+
+  <!-- EN: Flavor Text stir fries -->
+  <FT_MealsStirFry.label>TODO</FT_MealsStirFry.label>
+  <!-- EN: haute meal -->
+  <FT_MealsStirFry.blacklist.1>TODO</FT_MealsStirFry.blacklist.1>
+  <!-- EN: hard tack -->
+  <FT_MealsStirFry.blacklist.3>TODO</FT_MealsStirFry.blacklist.3>
+  <!-- EN: stir fry -->
+  <FT_MealsStirFry.keywords.0>TODO</FT_MealsStirFry.keywords.0>
+  <!-- EN: stir fried -->
+  <FT_MealsStirFry.keywords.2>TODO</FT_MealsStirFry.keywords.2>
+  <!-- EN: chow mein -->
+  <FT_MealsStirFry.keywords.5>TODO</FT_MealsStirFry.keywords.5>
+  <!-- EN: lo mein -->
+  <FT_MealsStirFry.keywords.6>TODO</FT_MealsStirFry.keywords.6>
+  <!-- EN: wok fry -->
+  <FT_MealsStirFry.keywords.7>TODO</FT_MealsStirFry.keywords.7>
+  <!-- EN: wok fried -->
+  <FT_MealsStirFry.keywords.8>TODO</FT_MealsStirFry.keywords.8>
+
+  <!-- EN: Flavor Text cow meat -->
+  <FT_Meat_Cow.label>TODO</FT_Meat_Cow.label>
+
+  <!-- EN: Flavor Text dryad -->
+  <FT_Meat_Dryad.label>TODO</FT_Meat_Dryad.label>
+  <!-- EN: {0} meat -->
+  <FT_Meat_Dryad.inflectionsOverride.0>TODO</FT_Meat_Dryad.inflectionsOverride.0>
+  <!-- EN: clawer dryad -->
+  <FT_Meat_Dryad.keywords.1>TODO</FT_Meat_Dryad.keywords.1>
+  <!-- EN: barkskin dryad -->
+  <FT_Meat_Dryad.keywords.2>TODO</FT_Meat_Dryad.keywords.2>
+  <!-- EN: berrymaker dryad -->
+  <FT_Meat_Dryad.keywords.3>TODO</FT_Meat_Dryad.keywords.3>
+  <!-- EN: carrier dryad -->
+  <FT_Meat_Dryad.keywords.4>TODO</FT_Meat_Dryad.keywords.4>
+  <!-- EN: gaumaker dryad -->
+  <FT_Meat_Dryad.keywords.5>TODO</FT_Meat_Dryad.keywords.5>
+  <!-- EN: immature dryad -->
+  <FT_Meat_Dryad.keywords.6>TODO</FT_Meat_Dryad.keywords.6>
+  <!-- EN: medicinemaker dryad -->
+  <FT_Meat_Dryad.keywords.7>TODO</FT_Meat_Dryad.keywords.7>
+
+  <!-- EN: Flavor Text fish -->
+  <FT_Meat_Fish.label>TODO</FT_Meat_Fish.label>
+  <!-- EN: canned fish -->
+  <FT_Meat_Fish.keywords.1>TODO</FT_Meat_Fish.keywords.1>
+  <!-- EN: pickled fish -->
+  <FT_Meat_Fish.keywords.2>TODO</FT_Meat_Fish.keywords.2>
+  <!-- EN: deep fried fish -->
+  <FT_Meat_Fish.keywords.3>TODO</FT_Meat_Fish.keywords.3>
+  <!-- EN: garden fish -->
+  <FT_Meat_Fish.keywords.5>TODO</FT_Meat_Fish.keywords.5>
+  <!-- EN: human surimi -->
+  <FT_Meat_Fish.keywords.29>TODO</FT_Meat_Fish.keywords.29>
+
+  <!-- EN: Flavor Text reptile and amphibian meat -->
+  <FT_Meat_Herp.label>TODO</FT_Meat_Herp.label>
+  <!-- EN: {0} meat -->
+  <FT_Meat_Herp.inflectionsOverride.0>TODO</FT_Meat_Herp.inflectionsOverride.0>
+  <!-- EN: komodo dragon -->
+  <FT_Meat_Herp.keywords.13>TODO</FT_Meat_Herp.keywords.13>
+
+  <!-- EN: Flavor Text hoofed mammal meat -->
+  <FT_Meat_Hoofed.label>TODO</FT_Meat_Hoofed.label>
+
+  <!-- EN: Flavor Text human meat -->
+  <FT_Meat_Human.label>TODO</FT_Meat_Human.label>
+  <!-- EN: human egg -->
+  <FT_Meat_Human.blacklist.0>TODO</FT_Meat_Human.blacklist.0>
+  <!-- EN: {0} meat -->
+  <FT_Meat_Human.inflectionsOverride.0>TODO</FT_Meat_Human.inflectionsOverride.0>
+  <!-- EN: long pork -->
+  <FT_Meat_Human.keywords.1>TODO</FT_Meat_Human.keywords.1>
+  <!-- EN: long pig -->
+  <FT_Meat_Human.keywords.3>TODO</FT_Meat_Human.keywords.3>
+  <!-- EN: human meat -->
+  <FT_Meat_Human.keywords.4>TODO</FT_Meat_Human.keywords.4>
+
+  <!-- EN: Flavor Text insect meat -->
+  <FT_Meat_Insect.label>TODO</FT_Meat_Insect.label>
+  <!-- EN: insect jelly -->
+  <FT_Meat_Insect.blacklist.0>TODO</FT_Meat_Insect.blacklist.0>
+  <!-- EN: {0} guts -->
+  <FT_Meat_Insect.inflectionsOverride.0>TODO</FT_Meat_Insect.inflectionsOverride.0>
+  <!-- EN: {0} gut -->
+  <FT_Meat_Insect.inflectionsOverride.2>TODO</FT_Meat_Insect.inflectionsOverride.2>
+  <!-- EN: insect meat -->
+  <FT_Meat_Insect.keywords.1>TODO</FT_Meat_Insect.keywords.1>
+
+  <!-- EN: Flavor Text mammal meat -->
+  <FT_Meat_Mammal.label>TODO</FT_Meat_Mammal.label>
+  <!-- EN: {0} meat -->
+  <FT_Meat_Mammal.inflectionsOverride.0>TODO</FT_Meat_Mammal.inflectionsOverride.0>
+
+  <!-- EN: Flavor Text mutton -->
+  <FT_Meat_Mutton.label>TODO</FT_Meat_Mutton.label>
+  <!-- EN: goat milk -->
+  <FT_Meat_Mutton.blacklist.1>TODO</FT_Meat_Mutton.blacklist.1>
+
+  <!-- EN: Flavor Text pork -->
+  <FT_Meat_Pig.label>TODO</FT_Meat_Pig.label>
+  <!-- EN: guinea pig -->
+  <FT_Meat_Pig.blacklist.0>TODO</FT_Meat_Pig.blacklist.0>
+  <!-- EN: pork belly -->
+  <FT_Meat_Pig.keywords.7>TODO</FT_Meat_Pig.keywords.7>
+
+  <!-- EN: Flavor Text poultry -->
+  <FT_Meat_Poultry.label>TODO</FT_Meat_Poultry.label>
+
+  <!-- EN: Flavor Text rabbit meat -->
+  <FT_Meat_Rabbit.label>TODO</FT_Meat_Rabbit.label>
+
+  <!-- EN: Flavor Text seafood -->
+  <FT_Meat_Seafood.label>TODO</FT_Meat_Seafood.label>
+
+  <!-- EN: Flavor Text sheep meat -->
+  <FT_Meat_Sheep.label>TODO</FT_Meat_Sheep.label>
+  <!-- EN: goat milk -->
+  <FT_Meat_Sheep.blacklist.1>TODO</FT_Meat_Sheep.blacklist.1>
+
+  <!-- EN: Flavor Text shellfish -->
+  <FT_Meat_Shellfish.label>TODO</FT_Meat_Shellfish.label>
+
+  <!-- EN: Flavor Text snake meat -->
+  <FT_Meat_Snake.label>TODO</FT_Meat_Snake.label>
+  <!-- EN: {0} meat -->
+  <FT_Meat_Snake.inflectionsOverride.0>TODO</FT_Meat_Snake.inflectionsOverride.0>
+  <!-- EN: boa constrictor -->
+  <FT_Meat_Snake.keywords.5>TODO</FT_Meat_Snake.keywords.5>
+
+  <!-- EN: Flavor Text twisted meat -->
+  <FT_Meat_Twisted.label>TODO</FT_Meat_Twisted.label>
+  <!-- EN: {0} flesh -->
+  <FT_Meat_Twisted.inflectionsOverride.0>TODO</FT_Meat_Twisted.inflectionsOverride.0>
+  <!-- EN: twisted meat -->
+  <FT_Meat_Twisted.keywords.1>TODO</FT_Meat_Twisted.keywords.1>
+
+  <!-- EN: Flavor Text melon -->
+  <FT_Melon.label>TODO</FT_Melon.label>
+  <!-- EN: cashew nut -->
+  <FT_Melon.blacklist.0>TODO</FT_Melon.blacklist.0>
+
+  <!-- EN: Flavor Text millet -->
+  <FT_Millet.label>TODO</FT_Millet.label>
+
+  <!-- EN: Flavor Text nut -->
+  <FT_Nut.label>TODO</FT_Nut.label>
+  <!-- EN: brazil nut -->
+  <FT_Nut.keywords.7>TODO</FT_Nut.keywords.7>
+  <!-- EN: tiger nut -->
+  <FT_Nut.keywords.9>TODO</FT_Nut.keywords.9>
+  <!-- EN: beech nut -->
+  <FT_Nut.keywords.11>TODO</FT_Nut.keywords.11>
+  <!-- EN: cashew nut -->
+  <FT_Nut.keywords.14>TODO</FT_Nut.keywords.14>
+  <!-- EN: bread nut -->
+  <FT_Nut.keywords.16>TODO</FT_Nut.keywords.16>
+  <!-- EN: ginkgo nut -->
+  <FT_Nut.keywords.18>TODO</FT_Nut.keywords.18>
+  <!-- EN: pine nut -->
+  <FT_Nut.keywords.20>TODO</FT_Nut.keywords.20>
+
+  <!-- EN: Flavor Text oat -->
+  <FT_Oat.label>TODO</FT_Oat.label>
+
+  <!-- EN: Flavor Text offal -->
+  <FT_Offal.label>TODO</FT_Offal.label>
+  <!-- EN: swim bladder -->
+  <FT_Offal.keywords.27>TODO</FT_Offal.keywords.27>
+  <!-- EN: pork rind -->
+  <FT_Offal.keywords.29>TODO</FT_Offal.keywords.29>
+
+  <!-- EN: Flavor Text okra -->
+  <FT_Okra.label>TODO</FT_Okra.label>
+
+  <!-- EN: Flavor Text olive -->
+  <FT_Olive.label>TODO</FT_Olive.label>
+  <!-- EN: cashew nut -->
+  <FT_Olive.blacklist.0>TODO</FT_Olive.blacklist.0>
+
+  <!-- EN: Flavor Text onion -->
+  <FT_Onion.label>TODO</FT_Onion.label>
+  <!-- EN: green onion -->
+  <FT_Onion.keywords.2>TODO</FT_Onion.keywords.2>
+  <!-- EN: spring onion -->
+  <FT_Onion.keywords.3>TODO</FT_Onion.keywords.3>
+
+  <!-- EN: Flavor Text orange -->
+  <FT_Orange.label>TODO</FT_Orange.label>
+  <!-- EN: cashew nut -->
+  <FT_Orange.blacklist.0>TODO</FT_Orange.blacklist.0>
+
+  <!-- EN: Flavor Text pea -->
+  <FT_Pea.label>TODO</FT_Pea.label>
+  <!-- EN: snap pea -->
+  <FT_Pea.keywords.1>TODO</FT_Pea.keywords.1>
+  <!-- EN: sugar snap -->
+  <FT_Pea.keywords.2>TODO</FT_Pea.keywords.2>
+
+  <!-- EN: Flavor Text peach -->
+  <FT_Peach.label>TODO</FT_Peach.label>
+  <!-- EN: cashew nut -->
+  <FT_Peach.blacklist.0>TODO</FT_Peach.blacklist.0>
+
+  <!-- EN: Flavor Text peanut -->
+  <FT_Peanut.label>TODO</FT_Peanut.label>
+
+  <!-- EN: Flavor Text pear -->
+  <FT_Pear.label>TODO</FT_Pear.label>
+  <!-- EN: cashew nut -->
+  <FT_Pear.blacklist.0>TODO</FT_Pear.blacklist.0>
+
+  <!-- EN: Flavor Text pineapple -->
+  <FT_Pineapple.label>TODO</FT_Pineapple.label>
+  <!-- EN: cashew nut -->
+  <FT_Pineapple.blacklist.0>TODO</FT_Pineapple.blacklist.0>
+
+  <!-- EN: Flavor Text pistachio -->
+  <FT_Pistachio.label>TODO</FT_Pistachio.label>
+
+  <!-- EN: Flavor Text plum -->
+  <FT_Plum.label>TODO</FT_Plum.label>
+  <!-- EN: cashew nut -->
+  <FT_Plum.blacklist.0>TODO</FT_Plum.blacklist.0>
+
+  <!-- EN: Flavor Text pomegranate -->
+  <FT_Pomegranate.label>TODO</FT_Pomegranate.label>
+  <!-- EN: cashew nut -->
+  <FT_Pomegranate.blacklist.0>TODO</FT_Pomegranate.blacklist.0>
+
+  <!-- EN: Flavor Text pumpkin -->
+  <FT_Pumpkin.label>TODO</FT_Pumpkin.label>
+  <!-- EN: mammoth gold -->
+  <FT_Pumpkin.keywords.2>TODO</FT_Pumpkin.keywords.2>
+
+  <!-- EN: Flavor Text quinoa -->
+  <FT_Quinoa.label>TODO</FT_Quinoa.label>
+
+  <!-- EN: Flavor Text red bean -->
+  <FT_RedBean.label>TODO</FT_RedBean.label>
+  <!-- EN: red bean -->
+  <FT_RedBean.keywords.0>TODO</FT_RedBean.keywords.0>
+  <!-- EN: sweet bean -->
+  <FT_RedBean.keywords.5>TODO</FT_RedBean.keywords.5>
+  <!-- EN: red mung bean -->
+  <FT_RedBean.keywords.6>TODO</FT_RedBean.keywords.6>
+  <!-- EN: bean paste -->
+  <FT_RedBean.keywords.7>TODO</FT_RedBean.keywords.7>
+
+  <!-- EN: Flavor Text rye -->
+  <FT_Rye.label>TODO</FT_Rye.label>
+
+  <!-- EN: Flavor Text seeds -->
+  <FT_Seed.label>TODO</FT_Seed.label>
+  <!-- EN: pumpkin seed -->
+  <FT_Seed.keywords.6>TODO</FT_Seed.keywords.6>
+
+  <!-- EN: Flavor Text sesame -->
+  <FT_Sesame.label>TODO</FT_Sesame.label>
+
+  <!-- EN: Flavor Text sorghum -->
+  <FT_Sorghum.label>TODO</FT_Sorghum.label>
+
+  <!-- EN: Flavor Text sorrel -->
+  <FT_Sorrel.label>TODO</FT_Sorrel.label>
+
+  <!-- EN: Flavor Text soy -->
+  <FT_Soy.label>TODO</FT_Soy.label>
+
+  <!-- EN: Flavor Text soybean -->
+  <FT_Soybean.label>TODO</FT_Soybean.label>
+  <!-- EN: soy bean -->
+  <FT_Soybean.keywords.1>TODO</FT_Soybean.keywords.1>
+
+  <!-- EN: Flavor Text spices -->
+  <FT_Spice.label>TODO</FT_Spice.label>
+  <!-- EN: juniper berry -->
+  <FT_Spice.keywords.5>TODO</FT_Spice.keywords.5>
+  <!-- EN: juniper berries -->
+  <FT_Spice.keywords.6>TODO</FT_Spice.keywords.6>
+  <!-- EN: bay leaf -->
+  <FT_Spice.keywords.12>TODO</FT_Spice.keywords.12>
+  <!-- EN: bay leaves -->
+  <FT_Spice.keywords.13>TODO</FT_Spice.keywords.13>
+  <!-- EN: black pepper -->
+  <FT_Spice.keywords.16>TODO</FT_Spice.keywords.16>
+  <!-- EN: cayenne pepper -->
+  <FT_Spice.keywords.23>TODO</FT_Spice.keywords.23>
+  <!-- EN: celery seed -->
+  <FT_Spice.keywords.24>TODO</FT_Spice.keywords.24>
+  <!-- EN: chili pepper -->
+  <FT_Spice.keywords.29>TODO</FT_Spice.keywords.29>
+  <!-- EN: garam masala -->
+  <FT_Spice.keywords.44>TODO</FT_Spice.keywords.44>
+  <!-- EN: grains of paradise -->
+  <FT_Spice.keywords.45>TODO</FT_Spice.keywords.45>
+  <!-- EN: grain of paradise -->
+  <FT_Spice.keywords.46>TODO</FT_Spice.keywords.46>
+  <!-- EN: holy basil -->
+  <FT_Spice.keywords.47>TODO</FT_Spice.keywords.47>
+  <!-- EN: lemon balm -->
+  <FT_Spice.keywords.52>TODO</FT_Spice.keywords.52>
+  <!-- EN: lemon grass -->
+  <FT_Spice.keywords.53>TODO</FT_Spice.keywords.53>
+  <!-- EN: lemon verbena -->
+  <FT_Spice.keywords.55>TODO</FT_Spice.keywords.55>
+  <!-- EN: poppy seed -->
+  <FT_Spice.keywords.67>TODO</FT_Spice.keywords.67>
+  <!-- EN: smoked paprika -->
+  <FT_Spice.keywords.73>TODO</FT_Spice.keywords.73>
+  <!-- EN: star anise -->
+  <FT_Spice.keywords.75>TODO</FT_Spice.keywords.75>
+
+  <!-- EN: Flavor Text squash -->
+  <FT_Squash.label>TODO</FT_Squash.label>
+  <!-- EN: butternut squash -->
+  <FT_Squash.keywords.1>TODO</FT_Squash.keywords.1>
+  <!-- EN: spaghetti squash -->
+  <FT_Squash.keywords.3>TODO</FT_Squash.keywords.3>
+  <!-- EN: summer squash -->
+  <FT_Squash.keywords.5>TODO</FT_Squash.keywords.5>
+  <!-- EN: figleaf gourd -->
+  <FT_Squash.keywords.7>TODO</FT_Squash.keywords.7>
+  <!-- EN: stinking gourd -->
+  <FT_Squash.keywords.8>TODO</FT_Squash.keywords.8>
+  <!-- EN: winter squash -->
+  <FT_Squash.keywords.9>TODO</FT_Squash.keywords.9>
+  <!-- EN: vegetable marrow -->
+  <FT_Squash.keywords.13>TODO</FT_Squash.keywords.13>
+  <!-- EN: acorn squash -->
+  <FT_Squash.keywords.14>TODO</FT_Squash.keywords.14>
+  <!-- EN: fingerleaf gourd -->
+  <FT_Squash.keywords.15>TODO</FT_Squash.keywords.15>
+  <!-- EN: bitter melon -->
+  <FT_Squash.keywords.16>TODO</FT_Squash.keywords.16>
+
+  <!-- EN: Flavor Text animal sugar -->
+  <FT_SugarFromAnimals.label>TODO</FT_SugarFromAnimals.label>
+
+  <!-- EN: Flavor Text taro -->
+  <FT_Taro.label>TODO</FT_Taro.label>
+  <!-- EN: achu coco -->
+  <FT_Taro.keywords.2>TODO</FT_Taro.keywords.2>
+  <!-- EN: old cocoyam -->
+  <FT_Taro.keywords.4>TODO</FT_Taro.keywords.4>
+  <!-- EN: new cocoyam -->
+  <FT_Taro.keywords.5>TODO</FT_Taro.keywords.5>
+
+  <!-- EN: Flavor Text tea -->
+  <FT_Tea.label>TODO</FT_Tea.label>
+  <!-- EN: tea leaf -->
+  <FT_Tea.keywords.1>TODO</FT_Tea.keywords.1>
+  <!-- EN: tea leaves -->
+  <FT_Tea.keywords.2>TODO</FT_Tea.keywords.2>
+
+  <!-- EN: Flavor Text tomato -->
+  <FT_Tomato.label>TODO</FT_Tomato.label>
+
+  <!-- EN: Flavor Text turnip -->
+  <FT_Turnip.label>TODO</FT_Turnip.label>
+
+  <!-- EN: Flavor Text water chestnut -->
+  <FT_WaterChestnut.label>TODO</FT_WaterChestnut.label>
+  <!-- EN: water chestnut -->
+  <FT_WaterChestnut.keywords.0>TODO</FT_WaterChestnut.keywords.0>
+
+  <!-- EN: Flavor Text wheat -->
+  <FT_Wheat.label>Flavor Text 小麦</FT_Wheat.label>
+
+  <!-- EN: Flavor Text yam -->
+  <FT_Yam.label>TODO</FT_Yam.label>
+  <!-- EN: sweet potato -->
+  <FT_Yam.keywords.0>TODO</FT_Yam.keywords.0>
+
+  <!-- EN: Flavor Text yogurt -->
+  <FT_Yogurt.label>Flavor Text ヨーグルト</FT_Yogurt.label>
+  <!-- EN: sour cream -->
+  <FT_Yogurt.keywords.3>TODO</FT_Yogurt.keywords.3>
+  <!-- EN: creme fraiche -->
+  <FT_Yogurt.keywords.4>TODO</FT_Yogurt.keywords.4>
+
+</LanguageData>
