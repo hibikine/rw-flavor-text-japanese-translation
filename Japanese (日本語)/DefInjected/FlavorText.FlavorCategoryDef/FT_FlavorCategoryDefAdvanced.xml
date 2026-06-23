@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- EN: Flavor Text alcohol -->
@@ -32,758 +32,758 @@
   <FT_Anchovy.label>Flavor Text アンチョビ</FT_Anchovy.label>
 
   <!-- EN: Flavor Text apple -->
-  <FT_Apple.label>TODO</FT_Apple.label>
+  <FT_Apple.label>Flavor Text リンゴ</FT_Apple.label>
   <!-- EN: cashew nut -->
-  <FT_Apple.blacklist.0>TODO</FT_Apple.blacklist.0>
+  <FT_Apple.blacklist.0>カシューナッツ</FT_Apple.blacklist.0>
   <!-- EN: red delicious -->
-  <FT_Apple.keywords.1>TODO</FT_Apple.keywords.1>
+  <FT_Apple.keywords.1>レッドデリシャス</FT_Apple.keywords.1>
   <!-- EN: granny smith -->
-  <FT_Apple.keywords.2>TODO</FT_Apple.keywords.2>
+  <FT_Apple.keywords.2>グラニースミス</FT_Apple.keywords.2>
   <!-- EN: crab apple -->
-  <FT_Apple.keywords.4>TODO</FT_Apple.keywords.4>
+  <FT_Apple.keywords.4>クラブアップル</FT_Apple.keywords.4>
   <!-- EN: cider apple -->
-  <FT_Apple.keywords.6>TODO</FT_Apple.keywords.6>
+  <FT_Apple.keywords.6>シードル用リンゴ</FT_Apple.keywords.6>
   <!-- EN: cooking apple -->
-  <FT_Apple.keywords.7>TODO</FT_Apple.keywords.7>
+  <FT_Apple.keywords.7>調理用リンゴ</FT_Apple.keywords.7>
   <!-- EN: ambrosia apple -->
-  <FT_Apple.keywords.12>TODO</FT_Apple.keywords.12>
+  <FT_Apple.keywords.12>アンブロシアリンゴ</FT_Apple.keywords.12>
   <!-- EN: orange pippin -->
-  <FT_Apple.keywords.13>TODO</FT_Apple.keywords.13>
+  <FT_Apple.keywords.13>オレンジピピン</FT_Apple.keywords.13>
   <!-- EN: pink lady -->
-  <FT_Apple.keywords.15>TODO</FT_Apple.keywords.15>
+  <FT_Apple.keywords.15>ピンクレディー</FT_Apple.keywords.15>
 
   <!-- EN: Flavor Text artichoke -->
-  <FT_Artichoke.label>TODO</FT_Artichoke.label>
+  <FT_Artichoke.label>Flavor Text アーティチョーク</FT_Artichoke.label>
   <!-- EN: Jerusalem artichoke -->
-  <FT_Artichoke.blacklist.0>TODO</FT_Artichoke.blacklist.0>
+  <FT_Artichoke.blacklist.0>キクイモ</FT_Artichoke.blacklist.0>
 
   <!-- EN: Flavor Text asparagus -->
-  <FT_Asparagus.label>TODO</FT_Asparagus.label>
+  <FT_Asparagus.label>Flavor Text アスパラガス</FT_Asparagus.label>
   <!-- EN: sparrow grass -->
-  <FT_Asparagus.keywords.1>TODO</FT_Asparagus.keywords.1>
+  <FT_Asparagus.keywords.1>スパロウグラス</FT_Asparagus.keywords.1>
 
   <!-- EN: Flavor Text avocado -->
-  <FT_Avocado.label>TODO</FT_Avocado.label>
+  <FT_Avocado.label>Flavor Text アボカド</FT_Avocado.label>
   <!-- EN: cashew nut -->
-  <FT_Avocado.blacklist.0>TODO</FT_Avocado.blacklist.0>
+  <FT_Avocado.blacklist.0>カシューナッツ</FT_Avocado.blacklist.0>
   <!-- EN: alligator pear -->
-  <FT_Avocado.keywords.2>TODO</FT_Avocado.keywords.2>
+  <FT_Avocado.keywords.2>アリゲーターペア</FT_Avocado.keywords.2>
   <!-- EN: avocado pear -->
-  <FT_Avocado.keywords.3>TODO</FT_Avocado.keywords.3>
+  <FT_Avocado.keywords.3>アボカドペア</FT_Avocado.keywords.3>
 
   <!-- EN: Flavor Text banana -->
-  <FT_Banana.label>TODO</FT_Banana.label>
+  <FT_Banana.label>Flavor Text バナナ</FT_Banana.label>
   <!-- EN: cashew nut -->
-  <FT_Banana.blacklist.0>TODO</FT_Banana.blacklist.0>
+  <FT_Banana.blacklist.0>カシューナッツ</FT_Banana.blacklist.0>
 
   <!-- EN: Flavor Text barley -->
-  <FT_Barley.label>TODO</FT_Barley.label>
+  <FT_Barley.label>Flavor Text 大麦</FT_Barley.label>
 
   <!-- EN: Flavor Text bean -->
-  <FT_Bean.label>TODO</FT_Bean.label>
+  <FT_Bean.label>Flavor Text 豆</FT_Bean.label>
   <!-- EN: black bean -->
-  <FT_Bean.keywords.1>TODO</FT_Bean.keywords.1>
+  <FT_Bean.keywords.1>黒豆</FT_Bean.keywords.1>
   <!-- EN: pinto bean -->
-  <FT_Bean.keywords.2>TODO</FT_Bean.keywords.2>
+  <FT_Bean.keywords.2>ピント豆</FT_Bean.keywords.2>
   <!-- EN: navy bean -->
-  <FT_Bean.keywords.3>TODO</FT_Bean.keywords.3>
+  <FT_Bean.keywords.3>ネイビービーン</FT_Bean.keywords.3>
   <!-- EN: lima bean -->
-  <FT_Bean.keywords.4>TODO</FT_Bean.keywords.4>
+  <FT_Bean.keywords.4>ライマ豆</FT_Bean.keywords.4>
   <!-- EN: butter bean -->
-  <FT_Bean.keywords.5>TODO</FT_Bean.keywords.5>
+  <FT_Bean.keywords.5>バター豆</FT_Bean.keywords.5>
   <!-- EN: white bean -->
-  <FT_Bean.keywords.6>TODO</FT_Bean.keywords.6>
+  <FT_Bean.keywords.6>白豆</FT_Bean.keywords.6>
 
   <!-- EN: Flavor Text beet -->
-  <FT_Beet.label>TODO</FT_Beet.label>
+  <FT_Beet.label>Flavor Text ビーツ</FT_Beet.label>
 
   <!-- EN: Flavor Text bell pepper -->
-  <FT_BellPepper.label>TODO</FT_BellPepper.label>
+  <FT_BellPepper.label>Flavor Text ピーマン</FT_BellPepper.label>
   <!-- EN: bell pepper -->
-  <FT_BellPepper.keywords.0>TODO</FT_BellPepper.keywords.0>
+  <FT_BellPepper.keywords.0>ピーマン</FT_BellPepper.keywords.0>
 
   <!-- EN: Flavor Text blood -->
-  <FT_Blood.label>TODO</FT_Blood.label>
+  <FT_Blood.label>Flavor Text 血</FT_Blood.label>
 
   <!-- EN: Flavor Text bone -->
-  <FT_Bone.label>TODO</FT_Bone.label>
+  <FT_Bone.label>Flavor Text 骨</FT_Bone.label>
 
   <!-- EN: Flavor Text breadfruit -->
-  <FT_Breadfruit.label>TODO</FT_Breadfruit.label>
+  <FT_Breadfruit.label>Flavor Text パンノキ</FT_Breadfruit.label>
   <!-- EN: cashew nut -->
-  <FT_Breadfruit.blacklist.0>TODO</FT_Breadfruit.blacklist.0>
+  <FT_Breadfruit.blacklist.0>カシューナッツ</FT_Breadfruit.blacklist.0>
 
   <!-- EN: Flavor Text broccoli -->
-  <FT_Broccoli.label>TODO</FT_Broccoli.label>
+  <FT_Broccoli.label>Flavor Text ブロッコリー</FT_Broccoli.label>
   <!-- EN: chinese broccoli -->
-  <FT_Broccoli.keywords.1>TODO</FT_Broccoli.keywords.1>
+  <FT_Broccoli.keywords.1>チャイニーズブロッコリー</FT_Broccoli.keywords.1>
 
   <!-- EN: Flavor Text brussels sprout -->
-  <FT_BrusselsSprout.label>TODO</FT_BrusselsSprout.label>
+  <FT_BrusselsSprout.label>Flavor Text 芽キャベツ</FT_BrusselsSprout.label>
   <!-- EN: brussel sprout -->
-  <FT_BrusselsSprout.keywords.1>TODO</FT_BrusselsSprout.keywords.1>
+  <FT_BrusselsSprout.keywords.1>芽キャベツ</FT_BrusselsSprout.keywords.1>
 
   <!-- EN: Flavor Text buckwheat -->
-  <FT_Buckwheat.label>TODO</FT_Buckwheat.label>
+  <FT_Buckwheat.label>Flavor Text そば</FT_Buckwheat.label>
 
   <!-- EN: Flavor Text butter -->
-  <FT_Butter.label>TODO</FT_Butter.label>
+  <FT_Butter.label>Flavor Text バター</FT_Butter.label>
 
   <!-- EN: Flavor Text cabbage -->
-  <FT_Cabbage.label>TODO</FT_Cabbage.label>
+  <FT_Cabbage.label>Flavor Text キャベツ</FT_Cabbage.label>
   <!-- EN: bok choy -->
-  <FT_Cabbage.keywords.8>TODO</FT_Cabbage.keywords.8>
+  <FT_Cabbage.keywords.8>チンゲンサイ</FT_Cabbage.keywords.8>
 
   <!-- EN: Flavor Text cactus fruit -->
-  <FT_CactusFruit.label>TODO</FT_CactusFruit.label>
+  <FT_CactusFruit.label>Flavor Text サボテンの実</FT_CactusFruit.label>
   <!-- EN: cashew nut -->
-  <FT_CactusFruit.blacklist.0>TODO</FT_CactusFruit.blacklist.0>
+  <FT_CactusFruit.blacklist.0>カシューナッツ</FT_CactusFruit.blacklist.0>
   <!-- EN: prickly pear -->
-  <FT_CactusFruit.keywords.0>TODO</FT_CactusFruit.keywords.0>
+  <FT_CactusFruit.keywords.0>ウチワサボテンの実</FT_CactusFruit.keywords.0>
   <!-- EN: dragon fruit -->
-  <FT_CactusFruit.keywords.3>TODO</FT_CactusFruit.keywords.3>
+  <FT_CactusFruit.keywords.3>ドラゴンフルーツ</FT_CactusFruit.keywords.3>
 
   <!-- EN: Flavor Text carrot -->
-  <FT_Carrot.label>TODO</FT_Carrot.label>
+  <FT_Carrot.label>Flavor Text ニンジン</FT_Carrot.label>
 
   <!-- EN: Flavor Text cassava -->
-  <FT_Cassava.label>TODO</FT_Cassava.label>
+  <FT_Cassava.label>Flavor Text キャッサバ</FT_Cassava.label>
 
   <!-- EN: Flavor Text celery -->
-  <FT_Celery.label>TODO</FT_Celery.label>
+  <FT_Celery.label>Flavor Text セロリ</FT_Celery.label>
 
   <!-- EN: Flavor Text cephalopod -->
-  <FT_Cephalopod.label>TODO</FT_Cephalopod.label>
+  <FT_Cephalopod.label>Flavor Text 頭足類</FT_Cephalopod.label>
 
   <!-- EN: Flavor Text cheese -->
-  <FT_Cheese.label>TODO</FT_Cheese.label>
+  <FT_Cheese.label>Flavor Text チーズ</FT_Cheese.label>
   <!-- EN: blue cheese -->
-  <FT_Cheese.keywords.7>TODO</FT_Cheese.keywords.7>
+  <FT_Cheese.keywords.7>ブルーチーズ</FT_Cheese.keywords.7>
   <!-- EN: cheese sauce -->
-  <FT_Cheese.keywords.8>TODO</FT_Cheese.keywords.8>
+  <FT_Cheese.keywords.8>チーズソース</FT_Cheese.keywords.8>
   <!-- EN: swiss cheese -->
-  <FT_Cheese.keywords.11>TODO</FT_Cheese.keywords.11>
+  <FT_Cheese.keywords.11>スイスチーズ</FT_Cheese.keywords.11>
 
   <!-- EN: Flavor Text cherry -->
-  <FT_Cherry.label>TODO</FT_Cherry.label>
+  <FT_Cherry.label>Flavor Text サクランボ</FT_Cherry.label>
   <!-- EN: cashew nut -->
-  <FT_Cherry.blacklist.0>TODO</FT_Cherry.blacklist.0>
+  <FT_Cherry.blacklist.0>カシューナッツ</FT_Cherry.blacklist.0>
 
   <!-- EN: Flavor Text chestnuts -->
-  <FT_Chestnut.label>TODO</FT_Chestnut.label>
+  <FT_Chestnut.label>Flavor Text クリ</FT_Chestnut.label>
   <!-- EN: water chestnut -->
-  <FT_Chestnut.blacklist.0>TODO</FT_Chestnut.blacklist.0>
+  <FT_Chestnut.blacklist.0>クワイ</FT_Chestnut.blacklist.0>
 
   <!-- EN: Flavor Text chickpea -->
-  <FT_Chickpea.label>TODO</FT_Chickpea.label>
+  <FT_Chickpea.label>Flavor Text ひよこ豆</FT_Chickpea.label>
 
   <!-- EN: Flavor Text chili pepper -->
-  <FT_Chili.label>TODO</FT_Chili.label>
+  <FT_Chili.label>Flavor Text チリペッパー</FT_Chili.label>
   <!-- EN: chili pepper -->
-  <FT_Chili.keywords.1>TODO</FT_Chili.keywords.1>
+  <FT_Chili.keywords.1>チリペッパー</FT_Chili.keywords.1>
   <!-- EN: hot pepper -->
-  <FT_Chili.keywords.2>TODO</FT_Chili.keywords.2>
+  <FT_Chili.keywords.2>ホットペッパー</FT_Chili.keywords.2>
 
   <!-- EN: Flavor Text citrus -->
-  <FT_Citrus.label>TODO</FT_Citrus.label>
+  <FT_Citrus.label>Flavor Text 柑橘類</FT_Citrus.label>
   <!-- EN: cashew nut -->
-  <FT_Citrus.blacklist.0>TODO</FT_Citrus.blacklist.0>
+  <FT_Citrus.blacklist.0>カシューナッツ</FT_Citrus.blacklist.0>
 
   <!-- EN: Flavor Text coconut -->
-  <FT_Coconut.label>TODO</FT_Coconut.label>
+  <FT_Coconut.label>Flavor Text ココナッツ</FT_Coconut.label>
   <!-- EN: cashew nut -->
-  <FT_Coconut.blacklist.0>TODO</FT_Coconut.blacklist.0>
+  <FT_Coconut.blacklist.0>カシューナッツ</FT_Coconut.blacklist.0>
   <!-- EN: coconut milk -->
-  <FT_Coconut.keywords.2>TODO</FT_Coconut.keywords.2>
+  <FT_Coconut.keywords.2>ココナッツミルク</FT_Coconut.keywords.2>
 
   <!-- EN: Flavor Text cod -->
-  <FT_Cod.label>TODO</FT_Cod.label>
+  <FT_Cod.label>Flavor Text タラ</FT_Cod.label>
 
   <!-- EN: Flavor Text coffee -->
-  <FT_Coffee.label>TODO</FT_Coffee.label>
+  <FT_Coffee.label>Flavor Text コーヒー</FT_Coffee.label>
   <!-- EN: coffee liquor -->
-  <FT_Coffee.keywords.1>TODO</FT_Coffee.keywords.1>
+  <FT_Coffee.keywords.1>コーヒーリキュール</FT_Coffee.keywords.1>
   <!-- EN: coffee bean -->
-  <FT_Coffee.keywords.2>TODO</FT_Coffee.keywords.2>
+  <FT_Coffee.keywords.2>コーヒー豆</FT_Coffee.keywords.2>
 
   <!-- EN: Flavor Text cream -->
-  <FT_Cream.label>TODO</FT_Cream.label>
+  <FT_Cream.label>Flavor Text クリーム</FT_Cream.label>
   <!-- EN: cream cheese -->
-  <FT_Cream.keywords.2>TODO</FT_Cream.keywords.2>
+  <FT_Cream.keywords.2>クリームチーズ</FT_Cream.keywords.2>
 
   <!-- EN: Flavor Text cucumber -->
-  <FT_Cucumber.label>TODO</FT_Cucumber.label>
+  <FT_Cucumber.label>Flavor Text キュウリ</FT_Cucumber.label>
 
   <!-- EN: Flavor Text date -->
-  <FT_Date.label>TODO</FT_Date.label>
+  <FT_Date.label>Flavor Text ナツメヤシ</FT_Date.label>
   <!-- EN: cashew nut -->
-  <FT_Date.blacklist.0>TODO</FT_Date.blacklist.0>
+  <FT_Date.blacklist.0>カシューナッツ</FT_Date.blacklist.0>
 
   <!-- EN: Flavor Text drinks -->
-  <FT_Drink.label>TODO</FT_Drink.label>
+  <FT_Drink.label>Flavor Text 飲み物</FT_Drink.label>
 
   <!-- EN: Flavor Text durian -->
-  <FT_Durian.label>TODO</FT_Durian.label>
+  <FT_Durian.label>Flavor Text ドリアン</FT_Durian.label>
   <!-- EN: cashew nut -->
-  <FT_Durian.blacklist.0>TODO</FT_Durian.blacklist.0>
+  <FT_Durian.blacklist.0>カシューナッツ</FT_Durian.blacklist.0>
 
   <!-- EN: Flavor Text eggplant -->
-  <FT_Eggplant.label>TODO</FT_Eggplant.label>
+  <FT_Eggplant.label>Flavor Text ナス</FT_Eggplant.label>
 
   <!-- EN: Flavor Text animal fat -->
-  <FT_Fat.label>TODO</FT_Fat.label>
+  <FT_Fat.label>Flavor Text 動物性脂肪</FT_Fat.label>
 
   <!-- EN: Flavor Text fig -->
-  <FT_Fig.label>TODO</FT_Fig.label>
+  <FT_Fig.label>Flavor Text イチジク</FT_Fig.label>
   <!-- EN: cashew nut -->
-  <FT_Fig.blacklist.0>TODO</FT_Fig.blacklist.0>
+  <FT_Fig.blacklist.0>カシューナッツ</FT_Fig.blacklist.0>
 
   <!-- EN: Flavor Text flour -->
-  <FT_Flour.label>TODO</FT_Flour.label>
+  <FT_Flour.label>Flavor Text 小麦粉</FT_Flour.label>
   <!-- EN: all purpose -->
-  <FT_Flour.keywords.1>TODO</FT_Flour.keywords.1>
+  <FT_Flour.keywords.1>薄力粉</FT_Flour.keywords.1>
   <!-- EN: bread flour -->
-  <FT_Flour.keywords.2>TODO</FT_Flour.keywords.2>
+  <FT_Flour.keywords.2>強力粉</FT_Flour.keywords.2>
   <!-- EN: cake flour -->
-  <FT_Flour.keywords.3>TODO</FT_Flour.keywords.3>
+  <FT_Flour.keywords.3>ケーキ用小麦粉</FT_Flour.keywords.3>
   <!-- EN: apricot kernel -->
-  <FT_Flour.keywords.6>TODO</FT_Flour.keywords.6>
+  <FT_Flour.keywords.6>アンズ仁</FT_Flour.keywords.6>
 
   <!-- EN: Flavor Text flower -->
-  <FT_Flower.label>TODO</FT_Flower.label>
+  <FT_Flower.label>Flavor Text 花</FT_Flower.label>
 
   <!-- EN: Flavor Text garlic -->
-  <FT_Garlic.label>TODO</FT_Garlic.label>
+  <FT_Garlic.label>Flavor Text ニンニク</FT_Garlic.label>
 
   <!-- EN: Flavor Text ginger -->
-  <FT_Ginger.label>TODO</FT_Ginger.label>
+  <FT_Ginger.label>Flavor Text ショウガ</FT_Ginger.label>
 
   <!-- EN: Flavor Text grape -->
-  <FT_Grape.label>TODO</FT_Grape.label>
+  <FT_Grape.label>Flavor Text ブドウ</FT_Grape.label>
   <!-- EN: cashew nut -->
-  <FT_Grape.blacklist.0>TODO</FT_Grape.blacklist.0>
+  <FT_Grape.blacklist.0>カシューナッツ</FT_Grape.blacklist.0>
   <!-- EN: wine grape -->
-  <FT_Grape.keywords.2>TODO</FT_Grape.keywords.2>
+  <FT_Grape.keywords.2>ワイン用ブドウ</FT_Grape.keywords.2>
 
   <!-- EN: Flavor Text kelp -->
-  <FT_Kelp.label>TODO</FT_Kelp.label>
+  <FT_Kelp.label>Flavor Text コンブ</FT_Kelp.label>
   <!-- EN: sea mustard -->
-  <FT_Kelp.keywords.5>TODO</FT_Kelp.keywords.5>
+  <FT_Kelp.keywords.5>ワカメ</FT_Kelp.keywords.5>
 
   <!-- EN: Flavor Text leafy vegetables -->
-  <FT_LeafyVeg.label>TODO</FT_LeafyVeg.label>
+  <FT_LeafyVeg.label>Flavor Text 葉物野菜</FT_LeafyVeg.label>
   <!-- EN: beet greens -->
-  <FT_LeafyVeg.keywords.7>TODO</FT_LeafyVeg.keywords.7>
+  <FT_LeafyVeg.keywords.7>ビーツの葉</FT_LeafyVeg.keywords.7>
   <!-- EN: broccoli rabe -->
-  <FT_LeafyVeg.keywords.8>TODO</FT_LeafyVeg.keywords.8>
+  <FT_LeafyVeg.keywords.8>ブロッコリーラーブ</FT_LeafyVeg.keywords.8>
   <!-- EN: collard greens -->
-  <FT_LeafyVeg.keywords.9>TODO</FT_LeafyVeg.keywords.9>
+  <FT_LeafyVeg.keywords.9>コラードグリーン</FT_LeafyVeg.keywords.9>
   <!-- EN: dandelion greens -->
-  <FT_LeafyVeg.keywords.10>TODO</FT_LeafyVeg.keywords.10>
+  <FT_LeafyVeg.keywords.10>タンポポの葉</FT_LeafyVeg.keywords.10>
   <!-- EN: mustard greens -->
-  <FT_LeafyVeg.keywords.13>TODO</FT_LeafyVeg.keywords.13>
+  <FT_LeafyVeg.keywords.13>カラシ菜</FT_LeafyVeg.keywords.13>
   <!-- EN: radish greens -->
-  <FT_LeafyVeg.keywords.14>TODO</FT_LeafyVeg.keywords.14>
+  <FT_LeafyVeg.keywords.14>大根の葉</FT_LeafyVeg.keywords.14>
   <!-- EN: turnip greens -->
-  <FT_LeafyVeg.keywords.16>TODO</FT_LeafyVeg.keywords.16>
+  <FT_LeafyVeg.keywords.16>カブの葉</FT_LeafyVeg.keywords.16>
 
   <!-- EN: Flavor Text lemon -->
-  <FT_Lemon.label>TODO</FT_Lemon.label>
+  <FT_Lemon.label>Flavor Text レモン</FT_Lemon.label>
   <!-- EN: cashew nut -->
-  <FT_Lemon.blacklist.0>TODO</FT_Lemon.blacklist.0>
+  <FT_Lemon.blacklist.0>カシューナッツ</FT_Lemon.blacklist.0>
 
   <!-- EN: Flavor Text lentil -->
-  <FT_Lentil.label>TODO</FT_Lentil.label>
+  <FT_Lentil.label>Flavor Text レンズ豆</FT_Lentil.label>
 
   <!-- EN: Flavor Text lettuce -->
-  <FT_Lettuce.label>TODO</FT_Lettuce.label>
+  <FT_Lettuce.label>Flavor Text レタス</FT_Lettuce.label>
   <!-- EN: butter lettuce -->
-  <FT_Lettuce.keywords.4>TODO</FT_Lettuce.keywords.4>
+  <FT_Lettuce.keywords.4>バターレタス</FT_Lettuce.keywords.4>
   <!-- EN: red leaf lettuce -->
-  <FT_Lettuce.keywords.8>TODO</FT_Lettuce.keywords.8>
+  <FT_Lettuce.keywords.8>赤葉レタス</FT_Lettuce.keywords.8>
 
   <!-- EN: Flavor Text lotus -->
-  <FT_Lotus.label>TODO</FT_Lotus.label>
+  <FT_Lotus.label>Flavor Text ハス</FT_Lotus.label>
 
   <!-- EN: Flavor Text mango -->
-  <FT_Mango.label>TODO</FT_Mango.label>
+  <FT_Mango.label>Flavor Text マンゴー</FT_Mango.label>
   <!-- EN: cashew nut -->
-  <FT_Mango.blacklist.0>TODO</FT_Mango.blacklist.0>
+  <FT_Mango.blacklist.0>カシューナッツ</FT_Mango.blacklist.0>
 
   <!-- EN: Flavor Text bakes -->
-  <FT_MealsBake.label>TODO</FT_MealsBake.label>
+  <FT_MealsBake.label>Flavor Text 焼き料理</FT_MealsBake.label>
   <!-- EN: haute meal -->
-  <FT_MealsBake.blacklist.1>TODO</FT_MealsBake.blacklist.1>
+  <FT_MealsBake.blacklist.1>オートミール</FT_MealsBake.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsBake.blacklist.3>TODO</FT_MealsBake.blacklist.3>
+  <FT_MealsBake.blacklist.3>乾パン</FT_MealsBake.blacklist.3>
 
   <!-- EN: Flavor Text deep fried -->
-  <FT_MealsDeepFry.label>TODO</FT_MealsDeepFry.label>
+  <FT_MealsDeepFry.label>Flavor Text 揚げ物料理</FT_MealsDeepFry.label>
   <!-- EN: haute meal -->
-  <FT_MealsDeepFry.blacklist.1>TODO</FT_MealsDeepFry.blacklist.1>
+  <FT_MealsDeepFry.blacklist.1>オートミール</FT_MealsDeepFry.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsDeepFry.blacklist.3>TODO</FT_MealsDeepFry.blacklist.3>
+  <FT_MealsDeepFry.blacklist.3>乾パン</FT_MealsDeepFry.blacklist.3>
   <!-- EN: deep fry -->
-  <FT_MealsDeepFry.keywords.0>TODO</FT_MealsDeepFry.keywords.0>
+  <FT_MealsDeepFry.keywords.0>揚げる</FT_MealsDeepFry.keywords.0>
   <!-- EN: deep fried -->
-  <FT_MealsDeepFry.keywords.2>TODO</FT_MealsDeepFry.keywords.2>
+  <FT_MealsDeepFry.keywords.2>揚げた</FT_MealsDeepFry.keywords.2>
 
   <!-- EN: Flavor Text desserts -->
-  <FT_MealsDessert.label>TODO</FT_MealsDessert.label>
+  <FT_MealsDessert.label>Flavor Text デザート</FT_MealsDessert.label>
   <!-- EN: haute meal -->
-  <FT_MealsDessert.blacklist.1>TODO</FT_MealsDessert.blacklist.1>
+  <FT_MealsDessert.blacklist.1>オートミール</FT_MealsDessert.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsDessert.blacklist.3>TODO</FT_MealsDessert.blacklist.3>
+  <FT_MealsDessert.blacklist.3>乾パン</FT_MealsDessert.blacklist.3>
 
   <!-- EN: Flavor Text drink meals -->
-  <FT_MealsDrink.label>TODO</FT_MealsDrink.label>
+  <FT_MealsDrink.label>Flavor Text 飲み物料理</FT_MealsDrink.label>
   <!-- EN: haute meal -->
-  <FT_MealsDrink.blacklist.1>TODO</FT_MealsDrink.blacklist.1>
+  <FT_MealsDrink.blacklist.1>オートミール</FT_MealsDrink.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsDrink.blacklist.3>TODO</FT_MealsDrink.blacklist.3>
+  <FT_MealsDrink.blacklist.3>乾パン</FT_MealsDrink.blacklist.3>
 
   <!-- EN: Flavor Text dumplings -->
-  <FT_MealsDumpling.label>TODO</FT_MealsDumpling.label>
+  <FT_MealsDumpling.label>Flavor Text 餃子・包子</FT_MealsDumpling.label>
   <!-- EN: haute meal -->
-  <FT_MealsDumpling.blacklist.1>TODO</FT_MealsDumpling.blacklist.1>
+  <FT_MealsDumpling.blacklist.1>オートミール</FT_MealsDumpling.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsDumpling.blacklist.3>TODO</FT_MealsDumpling.blacklist.3>
+  <FT_MealsDumpling.blacklist.3>乾パン</FT_MealsDumpling.blacklist.3>
 
   <!-- EN: Flavor Text gourmet meals -->
-  <FT_MealsGourmet.label>TODO</FT_MealsGourmet.label>
+  <FT_MealsGourmet.label>Flavor Text グルメ料理</FT_MealsGourmet.label>
   <!-- EN: nutrient paste -->
-  <FT_MealsGourmet.blacklist.1>TODO</FT_MealsGourmet.blacklist.1>
+  <FT_MealsGourmet.blacklist.1>栄養ペースト</FT_MealsGourmet.blacklist.1>
   <!-- EN: haute meal -->
-  <FT_MealsGourmet.blacklist.3>TODO</FT_MealsGourmet.blacklist.3>
+  <FT_MealsGourmet.blacklist.3>オートミール</FT_MealsGourmet.blacklist.3>
   <!-- EN: hard tack -->
-  <FT_MealsGourmet.blacklist.5>TODO</FT_MealsGourmet.blacklist.5>
+  <FT_MealsGourmet.blacklist.5>乾パン</FT_MealsGourmet.blacklist.5>
   <!-- EN: gourmet meal -->
-  <FT_MealsGourmet.keywords.1>TODO</FT_MealsGourmet.keywords.1>
+  <FT_MealsGourmet.keywords.1>グルメ料理</FT_MealsGourmet.keywords.1>
 
   <!-- EN: Flavor Text grills -->
-  <FT_MealsGrill.label>TODO</FT_MealsGrill.label>
+  <FT_MealsGrill.label>Flavor Text 焼き肉・グリル</FT_MealsGrill.label>
   <!-- EN: haute meal -->
-  <FT_MealsGrill.blacklist.1>TODO</FT_MealsGrill.blacklist.1>
+  <FT_MealsGrill.blacklist.1>オートミール</FT_MealsGrill.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsGrill.blacklist.3>TODO</FT_MealsGrill.blacklist.3>
+  <FT_MealsGrill.blacklist.3>乾パン</FT_MealsGrill.blacklist.3>
 
   <!-- EN: Flavor Text noodle/grain dishes -->
-  <FT_MealsNoodle.label>TODO</FT_MealsNoodle.label>
+  <FT_MealsNoodle.label>Flavor Text 麺・穀物料理</FT_MealsNoodle.label>
   <!-- EN: haute meal -->
-  <FT_MealsNoodle.blacklist.1>TODO</FT_MealsNoodle.blacklist.1>
+  <FT_MealsNoodle.blacklist.1>オートミール</FT_MealsNoodle.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsNoodle.blacklist.3>TODO</FT_MealsNoodle.blacklist.3>
+  <FT_MealsNoodle.blacklist.3>乾パン</FT_MealsNoodle.blacklist.3>
 
   <!-- EN: Flavor Text salads -->
-  <FT_MealsSalad.label>TODO</FT_MealsSalad.label>
+  <FT_MealsSalad.label>Flavor Text サラダ</FT_MealsSalad.label>
   <!-- EN: haute meal -->
-  <FT_MealsSalad.blacklist.1>TODO</FT_MealsSalad.blacklist.1>
+  <FT_MealsSalad.blacklist.1>オートミール</FT_MealsSalad.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsSalad.blacklist.3>TODO</FT_MealsSalad.blacklist.3>
+  <FT_MealsSalad.blacklist.3>乾パン</FT_MealsSalad.blacklist.3>
 
   <!-- EN: Flavor Text sandwiches -->
-  <FT_MealsSandwich.label>TODO</FT_MealsSandwich.label>
+  <FT_MealsSandwich.label>Flavor Text サンドイッチ</FT_MealsSandwich.label>
   <!-- EN: haute meal -->
-  <FT_MealsSandwich.blacklist.1>TODO</FT_MealsSandwich.blacklist.1>
+  <FT_MealsSandwich.blacklist.1>オートミール</FT_MealsSandwich.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsSandwich.blacklist.3>TODO</FT_MealsSandwich.blacklist.3>
+  <FT_MealsSandwich.blacklist.3>乾パン</FT_MealsSandwich.blacklist.3>
   <!-- EN: hot dog -->
-  <FT_MealsSandwich.keywords.1>TODO</FT_MealsSandwich.keywords.1>
+  <FT_MealsSandwich.keywords.1>ホットドッグ</FT_MealsSandwich.keywords.1>
 
   <!-- EN: Flavor Text snacks -->
-  <FT_MealsSnack.label>TODO</FT_MealsSnack.label>
+  <FT_MealsSnack.label>Flavor Text スナック</FT_MealsSnack.label>
   <!-- EN: haute meal -->
-  <FT_MealsSnack.blacklist.1>TODO</FT_MealsSnack.blacklist.1>
+  <FT_MealsSnack.blacklist.1>オートミール</FT_MealsSnack.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsSnack.blacklist.3>TODO</FT_MealsSnack.blacklist.3>
+  <FT_MealsSnack.blacklist.3>乾パン</FT_MealsSnack.blacklist.3>
 
   <!-- EN: Flavor Text soups -->
-  <FT_MealsSoup.label>TODO</FT_MealsSoup.label>
+  <FT_MealsSoup.label>Flavor Text スープ</FT_MealsSoup.label>
   <!-- EN: haute meal -->
-  <FT_MealsSoup.blacklist.1>TODO</FT_MealsSoup.blacklist.1>
+  <FT_MealsSoup.blacklist.1>オートミール</FT_MealsSoup.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsSoup.blacklist.3>TODO</FT_MealsSoup.blacklist.3>
+  <FT_MealsSoup.blacklist.3>乾パン</FT_MealsSoup.blacklist.3>
   <!-- EN: hot pot -->
-  <FT_MealsSoup.keywords.2>TODO</FT_MealsSoup.keywords.2>
+  <FT_MealsSoup.keywords.2>鍋料理</FT_MealsSoup.keywords.2>
 
   <!-- EN: Flavor Text stir fries -->
-  <FT_MealsStirFry.label>TODO</FT_MealsStirFry.label>
+  <FT_MealsStirFry.label>Flavor Text 炒め物</FT_MealsStirFry.label>
   <!-- EN: haute meal -->
-  <FT_MealsStirFry.blacklist.1>TODO</FT_MealsStirFry.blacklist.1>
+  <FT_MealsStirFry.blacklist.1>オートミール</FT_MealsStirFry.blacklist.1>
   <!-- EN: hard tack -->
-  <FT_MealsStirFry.blacklist.3>TODO</FT_MealsStirFry.blacklist.3>
+  <FT_MealsStirFry.blacklist.3>乾パン</FT_MealsStirFry.blacklist.3>
   <!-- EN: stir fry -->
-  <FT_MealsStirFry.keywords.0>TODO</FT_MealsStirFry.keywords.0>
+  <FT_MealsStirFry.keywords.0>炒め物</FT_MealsStirFry.keywords.0>
   <!-- EN: stir fried -->
-  <FT_MealsStirFry.keywords.2>TODO</FT_MealsStirFry.keywords.2>
+  <FT_MealsStirFry.keywords.2>炒めた</FT_MealsStirFry.keywords.2>
   <!-- EN: chow mein -->
-  <FT_MealsStirFry.keywords.5>TODO</FT_MealsStirFry.keywords.5>
+  <FT_MealsStirFry.keywords.5>チャウメン</FT_MealsStirFry.keywords.5>
   <!-- EN: lo mein -->
-  <FT_MealsStirFry.keywords.6>TODO</FT_MealsStirFry.keywords.6>
+  <FT_MealsStirFry.keywords.6>ローメン</FT_MealsStirFry.keywords.6>
   <!-- EN: wok fry -->
-  <FT_MealsStirFry.keywords.7>TODO</FT_MealsStirFry.keywords.7>
+  <FT_MealsStirFry.keywords.7>中華鍋炒め</FT_MealsStirFry.keywords.7>
   <!-- EN: wok fried -->
-  <FT_MealsStirFry.keywords.8>TODO</FT_MealsStirFry.keywords.8>
+  <FT_MealsStirFry.keywords.8>中華鍋で炒めた</FT_MealsStirFry.keywords.8>
 
   <!-- EN: Flavor Text cow meat -->
-  <FT_Meat_Cow.label>TODO</FT_Meat_Cow.label>
+  <FT_Meat_Cow.label>Flavor Text 牛肉</FT_Meat_Cow.label>
 
   <!-- EN: Flavor Text dryad -->
-  <FT_Meat_Dryad.label>TODO</FT_Meat_Dryad.label>
+  <FT_Meat_Dryad.label>Flavor Text ドライアドの肉</FT_Meat_Dryad.label>
   <!-- EN: {0} meat -->
-  <FT_Meat_Dryad.inflectionsOverride.0>TODO</FT_Meat_Dryad.inflectionsOverride.0>
+  <FT_Meat_Dryad.inflectionsOverride.0>{0}の肉</FT_Meat_Dryad.inflectionsOverride.0>
   <!-- EN: clawer dryad -->
-  <FT_Meat_Dryad.keywords.1>TODO</FT_Meat_Dryad.keywords.1>
+  <FT_Meat_Dryad.keywords.1>爪持ちドライアド</FT_Meat_Dryad.keywords.1>
   <!-- EN: barkskin dryad -->
-  <FT_Meat_Dryad.keywords.2>TODO</FT_Meat_Dryad.keywords.2>
+  <FT_Meat_Dryad.keywords.2>樹皮肌ドライアド</FT_Meat_Dryad.keywords.2>
   <!-- EN: berrymaker dryad -->
-  <FT_Meat_Dryad.keywords.3>TODO</FT_Meat_Dryad.keywords.3>
+  <FT_Meat_Dryad.keywords.3>実生りドライアド</FT_Meat_Dryad.keywords.3>
   <!-- EN: carrier dryad -->
-  <FT_Meat_Dryad.keywords.4>TODO</FT_Meat_Dryad.keywords.4>
+  <FT_Meat_Dryad.keywords.4>運び屋ドライアド</FT_Meat_Dryad.keywords.4>
   <!-- EN: gaumaker dryad -->
-  <FT_Meat_Dryad.keywords.5>TODO</FT_Meat_Dryad.keywords.5>
+  <FT_Meat_Dryad.keywords.5>樹液造りドライアド</FT_Meat_Dryad.keywords.5>
   <!-- EN: immature dryad -->
-  <FT_Meat_Dryad.keywords.6>TODO</FT_Meat_Dryad.keywords.6>
+  <FT_Meat_Dryad.keywords.6>幼若ドライアド</FT_Meat_Dryad.keywords.6>
   <!-- EN: medicinemaker dryad -->
-  <FT_Meat_Dryad.keywords.7>TODO</FT_Meat_Dryad.keywords.7>
+  <FT_Meat_Dryad.keywords.7>薬造りドライアド</FT_Meat_Dryad.keywords.7>
 
   <!-- EN: Flavor Text fish -->
-  <FT_Meat_Fish.label>TODO</FT_Meat_Fish.label>
+  <FT_Meat_Fish.label>Flavor Text 魚</FT_Meat_Fish.label>
   <!-- EN: canned fish -->
-  <FT_Meat_Fish.keywords.1>TODO</FT_Meat_Fish.keywords.1>
+  <FT_Meat_Fish.keywords.1>缶詰の魚</FT_Meat_Fish.keywords.1>
   <!-- EN: pickled fish -->
-  <FT_Meat_Fish.keywords.2>TODO</FT_Meat_Fish.keywords.2>
+  <FT_Meat_Fish.keywords.2>漬け魚</FT_Meat_Fish.keywords.2>
   <!-- EN: deep fried fish -->
-  <FT_Meat_Fish.keywords.3>TODO</FT_Meat_Fish.keywords.3>
+  <FT_Meat_Fish.keywords.3>揚げ魚</FT_Meat_Fish.keywords.3>
   <!-- EN: garden fish -->
-  <FT_Meat_Fish.keywords.5>TODO</FT_Meat_Fish.keywords.5>
+  <FT_Meat_Fish.keywords.5>庭園魚</FT_Meat_Fish.keywords.5>
   <!-- EN: human surimi -->
-  <FT_Meat_Fish.keywords.29>TODO</FT_Meat_Fish.keywords.29>
+  <FT_Meat_Fish.keywords.29>人間のすり身</FT_Meat_Fish.keywords.29>
 
   <!-- EN: Flavor Text reptile and amphibian meat -->
-  <FT_Meat_Herp.label>TODO</FT_Meat_Herp.label>
+  <FT_Meat_Herp.label>Flavor Text 爬虫類・両生類の肉</FT_Meat_Herp.label>
   <!-- EN: {0} meat -->
-  <FT_Meat_Herp.inflectionsOverride.0>TODO</FT_Meat_Herp.inflectionsOverride.0>
+  <FT_Meat_Herp.inflectionsOverride.0>{0}の肉</FT_Meat_Herp.inflectionsOverride.0>
   <!-- EN: komodo dragon -->
-  <FT_Meat_Herp.keywords.13>TODO</FT_Meat_Herp.keywords.13>
+  <FT_Meat_Herp.keywords.13>コモドドラゴン</FT_Meat_Herp.keywords.13>
 
   <!-- EN: Flavor Text hoofed mammal meat -->
-  <FT_Meat_Hoofed.label>TODO</FT_Meat_Hoofed.label>
+  <FT_Meat_Hoofed.label>Flavor Text 有蹄類の肉</FT_Meat_Hoofed.label>
 
   <!-- EN: Flavor Text human meat -->
-  <FT_Meat_Human.label>TODO</FT_Meat_Human.label>
+  <FT_Meat_Human.label>Flavor Text 人肉</FT_Meat_Human.label>
   <!-- EN: human egg -->
-  <FT_Meat_Human.blacklist.0>TODO</FT_Meat_Human.blacklist.0>
+  <FT_Meat_Human.blacklist.0>人間の卵</FT_Meat_Human.blacklist.0>
   <!-- EN: {0} meat -->
-  <FT_Meat_Human.inflectionsOverride.0>TODO</FT_Meat_Human.inflectionsOverride.0>
+  <FT_Meat_Human.inflectionsOverride.0>{0}の肉</FT_Meat_Human.inflectionsOverride.0>
   <!-- EN: long pork -->
-  <FT_Meat_Human.keywords.1>TODO</FT_Meat_Human.keywords.1>
+  <FT_Meat_Human.keywords.1>ロングポーク</FT_Meat_Human.keywords.1>
   <!-- EN: long pig -->
-  <FT_Meat_Human.keywords.3>TODO</FT_Meat_Human.keywords.3>
+  <FT_Meat_Human.keywords.3>ロングピッグ</FT_Meat_Human.keywords.3>
   <!-- EN: human meat -->
-  <FT_Meat_Human.keywords.4>TODO</FT_Meat_Human.keywords.4>
+  <FT_Meat_Human.keywords.4>人肉</FT_Meat_Human.keywords.4>
 
   <!-- EN: Flavor Text insect meat -->
-  <FT_Meat_Insect.label>TODO</FT_Meat_Insect.label>
+  <FT_Meat_Insect.label>Flavor Text 昆虫の肉</FT_Meat_Insect.label>
   <!-- EN: insect jelly -->
-  <FT_Meat_Insect.blacklist.0>TODO</FT_Meat_Insect.blacklist.0>
+  <FT_Meat_Insect.blacklist.0>昆虫ゼリー</FT_Meat_Insect.blacklist.0>
   <!-- EN: {0} guts -->
-  <FT_Meat_Insect.inflectionsOverride.0>TODO</FT_Meat_Insect.inflectionsOverride.0>
+  <FT_Meat_Insect.inflectionsOverride.0>{0}の内臓</FT_Meat_Insect.inflectionsOverride.0>
   <!-- EN: {0} gut -->
-  <FT_Meat_Insect.inflectionsOverride.2>TODO</FT_Meat_Insect.inflectionsOverride.2>
+  <FT_Meat_Insect.inflectionsOverride.2>{0}の腸</FT_Meat_Insect.inflectionsOverride.2>
   <!-- EN: insect meat -->
-  <FT_Meat_Insect.keywords.1>TODO</FT_Meat_Insect.keywords.1>
+  <FT_Meat_Insect.keywords.1>昆虫の肉</FT_Meat_Insect.keywords.1>
 
   <!-- EN: Flavor Text mammal meat -->
-  <FT_Meat_Mammal.label>TODO</FT_Meat_Mammal.label>
+  <FT_Meat_Mammal.label>Flavor Text 哺乳類の肉</FT_Meat_Mammal.label>
   <!-- EN: {0} meat -->
-  <FT_Meat_Mammal.inflectionsOverride.0>TODO</FT_Meat_Mammal.inflectionsOverride.0>
+  <FT_Meat_Mammal.inflectionsOverride.0>{0}の肉</FT_Meat_Mammal.inflectionsOverride.0>
 
   <!-- EN: Flavor Text mutton -->
-  <FT_Meat_Mutton.label>TODO</FT_Meat_Mutton.label>
+  <FT_Meat_Mutton.label>Flavor Text マトン</FT_Meat_Mutton.label>
   <!-- EN: goat milk -->
-  <FT_Meat_Mutton.blacklist.1>TODO</FT_Meat_Mutton.blacklist.1>
+  <FT_Meat_Mutton.blacklist.1>ヤギのミルク</FT_Meat_Mutton.blacklist.1>
 
   <!-- EN: Flavor Text pork -->
-  <FT_Meat_Pig.label>TODO</FT_Meat_Pig.label>
+  <FT_Meat_Pig.label>Flavor Text 豚肉</FT_Meat_Pig.label>
   <!-- EN: guinea pig -->
-  <FT_Meat_Pig.blacklist.0>TODO</FT_Meat_Pig.blacklist.0>
+  <FT_Meat_Pig.blacklist.0>モルモット</FT_Meat_Pig.blacklist.0>
   <!-- EN: pork belly -->
-  <FT_Meat_Pig.keywords.7>TODO</FT_Meat_Pig.keywords.7>
+  <FT_Meat_Pig.keywords.7>豚バラ肉</FT_Meat_Pig.keywords.7>
 
   <!-- EN: Flavor Text poultry -->
-  <FT_Meat_Poultry.label>TODO</FT_Meat_Poultry.label>
+  <FT_Meat_Poultry.label>Flavor Text 家禽</FT_Meat_Poultry.label>
 
   <!-- EN: Flavor Text rabbit meat -->
-  <FT_Meat_Rabbit.label>TODO</FT_Meat_Rabbit.label>
+  <FT_Meat_Rabbit.label>Flavor Text ウサギ肉</FT_Meat_Rabbit.label>
 
   <!-- EN: Flavor Text seafood -->
-  <FT_Meat_Seafood.label>TODO</FT_Meat_Seafood.label>
+  <FT_Meat_Seafood.label>Flavor Text 海産物</FT_Meat_Seafood.label>
 
   <!-- EN: Flavor Text sheep meat -->
-  <FT_Meat_Sheep.label>TODO</FT_Meat_Sheep.label>
+  <FT_Meat_Sheep.label>Flavor Text 羊肉</FT_Meat_Sheep.label>
   <!-- EN: goat milk -->
-  <FT_Meat_Sheep.blacklist.1>TODO</FT_Meat_Sheep.blacklist.1>
+  <FT_Meat_Sheep.blacklist.1>ヤギのミルク</FT_Meat_Sheep.blacklist.1>
 
   <!-- EN: Flavor Text shellfish -->
-  <FT_Meat_Shellfish.label>TODO</FT_Meat_Shellfish.label>
+  <FT_Meat_Shellfish.label>Flavor Text 貝類</FT_Meat_Shellfish.label>
 
   <!-- EN: Flavor Text snake meat -->
-  <FT_Meat_Snake.label>TODO</FT_Meat_Snake.label>
+  <FT_Meat_Snake.label>Flavor Text ヘビ肉</FT_Meat_Snake.label>
   <!-- EN: {0} meat -->
-  <FT_Meat_Snake.inflectionsOverride.0>TODO</FT_Meat_Snake.inflectionsOverride.0>
+  <FT_Meat_Snake.inflectionsOverride.0>{0}の肉</FT_Meat_Snake.inflectionsOverride.0>
   <!-- EN: boa constrictor -->
-  <FT_Meat_Snake.keywords.5>TODO</FT_Meat_Snake.keywords.5>
+  <FT_Meat_Snake.keywords.5>ボアコンストリクター</FT_Meat_Snake.keywords.5>
 
   <!-- EN: Flavor Text twisted meat -->
-  <FT_Meat_Twisted.label>TODO</FT_Meat_Twisted.label>
+  <FT_Meat_Twisted.label>Flavor Text 歪んだ肉</FT_Meat_Twisted.label>
   <!-- EN: {0} flesh -->
-  <FT_Meat_Twisted.inflectionsOverride.0>TODO</FT_Meat_Twisted.inflectionsOverride.0>
+  <FT_Meat_Twisted.inflectionsOverride.0>{0}の肉塊</FT_Meat_Twisted.inflectionsOverride.0>
   <!-- EN: twisted meat -->
-  <FT_Meat_Twisted.keywords.1>TODO</FT_Meat_Twisted.keywords.1>
+  <FT_Meat_Twisted.keywords.1>歪んだ肉</FT_Meat_Twisted.keywords.1>
 
   <!-- EN: Flavor Text melon -->
-  <FT_Melon.label>TODO</FT_Melon.label>
+  <FT_Melon.label>Flavor Text メロン</FT_Melon.label>
   <!-- EN: cashew nut -->
-  <FT_Melon.blacklist.0>TODO</FT_Melon.blacklist.0>
+  <FT_Melon.blacklist.0>カシューナッツ</FT_Melon.blacklist.0>
 
   <!-- EN: Flavor Text millet -->
-  <FT_Millet.label>TODO</FT_Millet.label>
+  <FT_Millet.label>Flavor Text アワ</FT_Millet.label>
 
   <!-- EN: Flavor Text nut -->
-  <FT_Nut.label>TODO</FT_Nut.label>
+  <FT_Nut.label>Flavor Text ナッツ</FT_Nut.label>
   <!-- EN: brazil nut -->
-  <FT_Nut.keywords.7>TODO</FT_Nut.keywords.7>
+  <FT_Nut.keywords.7>ブラジルナッツ</FT_Nut.keywords.7>
   <!-- EN: tiger nut -->
-  <FT_Nut.keywords.9>TODO</FT_Nut.keywords.9>
+  <FT_Nut.keywords.9>タイガーナッツ</FT_Nut.keywords.9>
   <!-- EN: beech nut -->
-  <FT_Nut.keywords.11>TODO</FT_Nut.keywords.11>
+  <FT_Nut.keywords.11>ブナの実</FT_Nut.keywords.11>
   <!-- EN: cashew nut -->
-  <FT_Nut.keywords.14>TODO</FT_Nut.keywords.14>
+  <FT_Nut.keywords.14>カシューナッツ</FT_Nut.keywords.14>
   <!-- EN: bread nut -->
-  <FT_Nut.keywords.16>TODO</FT_Nut.keywords.16>
+  <FT_Nut.keywords.16>ブレッドナッツ</FT_Nut.keywords.16>
   <!-- EN: ginkgo nut -->
-  <FT_Nut.keywords.18>TODO</FT_Nut.keywords.18>
+  <FT_Nut.keywords.18>銀杏</FT_Nut.keywords.18>
   <!-- EN: pine nut -->
-  <FT_Nut.keywords.20>TODO</FT_Nut.keywords.20>
+  <FT_Nut.keywords.20>松の実</FT_Nut.keywords.20>
 
   <!-- EN: Flavor Text oat -->
-  <FT_Oat.label>TODO</FT_Oat.label>
+  <FT_Oat.label>Flavor Text オーツ麦</FT_Oat.label>
 
   <!-- EN: Flavor Text offal -->
-  <FT_Offal.label>TODO</FT_Offal.label>
+  <FT_Offal.label>Flavor Text 内臓</FT_Offal.label>
   <!-- EN: swim bladder -->
-  <FT_Offal.keywords.27>TODO</FT_Offal.keywords.27>
+  <FT_Offal.keywords.27>浮き袋</FT_Offal.keywords.27>
   <!-- EN: pork rind -->
-  <FT_Offal.keywords.29>TODO</FT_Offal.keywords.29>
+  <FT_Offal.keywords.29>豚の皮</FT_Offal.keywords.29>
 
   <!-- EN: Flavor Text okra -->
-  <FT_Okra.label>TODO</FT_Okra.label>
+  <FT_Okra.label>Flavor Text オクラ</FT_Okra.label>
 
   <!-- EN: Flavor Text olive -->
-  <FT_Olive.label>TODO</FT_Olive.label>
+  <FT_Olive.label>Flavor Text オリーブ</FT_Olive.label>
   <!-- EN: cashew nut -->
-  <FT_Olive.blacklist.0>TODO</FT_Olive.blacklist.0>
+  <FT_Olive.blacklist.0>カシューナッツ</FT_Olive.blacklist.0>
 
   <!-- EN: Flavor Text onion -->
-  <FT_Onion.label>TODO</FT_Onion.label>
+  <FT_Onion.label>Flavor Text タマネギ</FT_Onion.label>
   <!-- EN: green onion -->
-  <FT_Onion.keywords.2>TODO</FT_Onion.keywords.2>
+  <FT_Onion.keywords.2>ネギ</FT_Onion.keywords.2>
   <!-- EN: spring onion -->
-  <FT_Onion.keywords.3>TODO</FT_Onion.keywords.3>
+  <FT_Onion.keywords.3>春ネギ</FT_Onion.keywords.3>
 
   <!-- EN: Flavor Text orange -->
-  <FT_Orange.label>TODO</FT_Orange.label>
+  <FT_Orange.label>Flavor Text オレンジ</FT_Orange.label>
   <!-- EN: cashew nut -->
-  <FT_Orange.blacklist.0>TODO</FT_Orange.blacklist.0>
+  <FT_Orange.blacklist.0>カシューナッツ</FT_Orange.blacklist.0>
 
   <!-- EN: Flavor Text pea -->
-  <FT_Pea.label>TODO</FT_Pea.label>
+  <FT_Pea.label>Flavor Text エンドウ豆</FT_Pea.label>
   <!-- EN: snap pea -->
-  <FT_Pea.keywords.1>TODO</FT_Pea.keywords.1>
+  <FT_Pea.keywords.1>スナップエンドウ</FT_Pea.keywords.1>
   <!-- EN: sugar snap -->
-  <FT_Pea.keywords.2>TODO</FT_Pea.keywords.2>
+  <FT_Pea.keywords.2>シュガースナップ</FT_Pea.keywords.2>
 
   <!-- EN: Flavor Text peach -->
-  <FT_Peach.label>TODO</FT_Peach.label>
+  <FT_Peach.label>Flavor Text モモ</FT_Peach.label>
   <!-- EN: cashew nut -->
-  <FT_Peach.blacklist.0>TODO</FT_Peach.blacklist.0>
+  <FT_Peach.blacklist.0>カシューナッツ</FT_Peach.blacklist.0>
 
   <!-- EN: Flavor Text peanut -->
-  <FT_Peanut.label>TODO</FT_Peanut.label>
+  <FT_Peanut.label>Flavor Text ピーナッツ</FT_Peanut.label>
 
   <!-- EN: Flavor Text pear -->
-  <FT_Pear.label>TODO</FT_Pear.label>
+  <FT_Pear.label>Flavor Text ナシ</FT_Pear.label>
   <!-- EN: cashew nut -->
-  <FT_Pear.blacklist.0>TODO</FT_Pear.blacklist.0>
+  <FT_Pear.blacklist.0>カシューナッツ</FT_Pear.blacklist.0>
 
   <!-- EN: Flavor Text pineapple -->
-  <FT_Pineapple.label>TODO</FT_Pineapple.label>
+  <FT_Pineapple.label>Flavor Text パイナップル</FT_Pineapple.label>
   <!-- EN: cashew nut -->
-  <FT_Pineapple.blacklist.0>TODO</FT_Pineapple.blacklist.0>
+  <FT_Pineapple.blacklist.0>カシューナッツ</FT_Pineapple.blacklist.0>
 
   <!-- EN: Flavor Text pistachio -->
-  <FT_Pistachio.label>TODO</FT_Pistachio.label>
+  <FT_Pistachio.label>Flavor Text ピスタチオ</FT_Pistachio.label>
 
   <!-- EN: Flavor Text plum -->
-  <FT_Plum.label>TODO</FT_Plum.label>
+  <FT_Plum.label>Flavor Text プラム</FT_Plum.label>
   <!-- EN: cashew nut -->
-  <FT_Plum.blacklist.0>TODO</FT_Plum.blacklist.0>
+  <FT_Plum.blacklist.0>カシューナッツ</FT_Plum.blacklist.0>
 
   <!-- EN: Flavor Text pomegranate -->
-  <FT_Pomegranate.label>TODO</FT_Pomegranate.label>
+  <FT_Pomegranate.label>Flavor Text ザクロ</FT_Pomegranate.label>
   <!-- EN: cashew nut -->
-  <FT_Pomegranate.blacklist.0>TODO</FT_Pomegranate.blacklist.0>
+  <FT_Pomegranate.blacklist.0>カシューナッツ</FT_Pomegranate.blacklist.0>
 
   <!-- EN: Flavor Text pumpkin -->
-  <FT_Pumpkin.label>TODO</FT_Pumpkin.label>
+  <FT_Pumpkin.label>Flavor Text カボチャ</FT_Pumpkin.label>
   <!-- EN: mammoth gold -->
-  <FT_Pumpkin.keywords.2>TODO</FT_Pumpkin.keywords.2>
+  <FT_Pumpkin.keywords.2>マンモスゴールド</FT_Pumpkin.keywords.2>
 
   <!-- EN: Flavor Text quinoa -->
-  <FT_Quinoa.label>TODO</FT_Quinoa.label>
+  <FT_Quinoa.label>Flavor Text キヌア</FT_Quinoa.label>
 
   <!-- EN: Flavor Text red bean -->
-  <FT_RedBean.label>TODO</FT_RedBean.label>
+  <FT_RedBean.label>Flavor Text 小豆</FT_RedBean.label>
   <!-- EN: red bean -->
-  <FT_RedBean.keywords.0>TODO</FT_RedBean.keywords.0>
+  <FT_RedBean.keywords.0>小豆</FT_RedBean.keywords.0>
   <!-- EN: sweet bean -->
-  <FT_RedBean.keywords.5>TODO</FT_RedBean.keywords.5>
+  <FT_RedBean.keywords.5>甘い豆</FT_RedBean.keywords.5>
   <!-- EN: red mung bean -->
-  <FT_RedBean.keywords.6>TODO</FT_RedBean.keywords.6>
+  <FT_RedBean.keywords.6>赤緑豆</FT_RedBean.keywords.6>
   <!-- EN: bean paste -->
-  <FT_RedBean.keywords.7>TODO</FT_RedBean.keywords.7>
+  <FT_RedBean.keywords.7>あんこ</FT_RedBean.keywords.7>
 
   <!-- EN: Flavor Text rye -->
-  <FT_Rye.label>TODO</FT_Rye.label>
+  <FT_Rye.label>Flavor Text ライ麦</FT_Rye.label>
 
   <!-- EN: Flavor Text seeds -->
-  <FT_Seed.label>TODO</FT_Seed.label>
+  <FT_Seed.label>Flavor Text 種子</FT_Seed.label>
   <!-- EN: pumpkin seed -->
-  <FT_Seed.keywords.6>TODO</FT_Seed.keywords.6>
+  <FT_Seed.keywords.6>カボチャの種</FT_Seed.keywords.6>
 
   <!-- EN: Flavor Text sesame -->
-  <FT_Sesame.label>TODO</FT_Sesame.label>
+  <FT_Sesame.label>Flavor Text ゴマ</FT_Sesame.label>
 
   <!-- EN: Flavor Text sorghum -->
-  <FT_Sorghum.label>TODO</FT_Sorghum.label>
+  <FT_Sorghum.label>Flavor Text ソルガム</FT_Sorghum.label>
 
   <!-- EN: Flavor Text sorrel -->
-  <FT_Sorrel.label>TODO</FT_Sorrel.label>
+  <FT_Sorrel.label>Flavor Text スイバ</FT_Sorrel.label>
 
   <!-- EN: Flavor Text soy -->
-  <FT_Soy.label>TODO</FT_Soy.label>
+  <FT_Soy.label>Flavor Text 醤油・大豆製品</FT_Soy.label>
 
   <!-- EN: Flavor Text soybean -->
-  <FT_Soybean.label>TODO</FT_Soybean.label>
+  <FT_Soybean.label>Flavor Text 大豆</FT_Soybean.label>
   <!-- EN: soy bean -->
-  <FT_Soybean.keywords.1>TODO</FT_Soybean.keywords.1>
+  <FT_Soybean.keywords.1>大豆</FT_Soybean.keywords.1>
 
   <!-- EN: Flavor Text spices -->
-  <FT_Spice.label>TODO</FT_Spice.label>
+  <FT_Spice.label>Flavor Text スパイス</FT_Spice.label>
   <!-- EN: juniper berry -->
-  <FT_Spice.keywords.5>TODO</FT_Spice.keywords.5>
+  <FT_Spice.keywords.5>ジュニパーベリー</FT_Spice.keywords.5>
   <!-- EN: juniper berries -->
-  <FT_Spice.keywords.6>TODO</FT_Spice.keywords.6>
+  <FT_Spice.keywords.6>ジュニパーベリー（複数）</FT_Spice.keywords.6>
   <!-- EN: bay leaf -->
-  <FT_Spice.keywords.12>TODO</FT_Spice.keywords.12>
+  <FT_Spice.keywords.12>ローリエ</FT_Spice.keywords.12>
   <!-- EN: bay leaves -->
-  <FT_Spice.keywords.13>TODO</FT_Spice.keywords.13>
+  <FT_Spice.keywords.13>ローリエ（複数）</FT_Spice.keywords.13>
   <!-- EN: black pepper -->
-  <FT_Spice.keywords.16>TODO</FT_Spice.keywords.16>
+  <FT_Spice.keywords.16>黒コショウ</FT_Spice.keywords.16>
   <!-- EN: cayenne pepper -->
-  <FT_Spice.keywords.23>TODO</FT_Spice.keywords.23>
+  <FT_Spice.keywords.23>カイエンペッパー</FT_Spice.keywords.23>
   <!-- EN: celery seed -->
-  <FT_Spice.keywords.24>TODO</FT_Spice.keywords.24>
+  <FT_Spice.keywords.24>セロリシード</FT_Spice.keywords.24>
   <!-- EN: chili pepper -->
-  <FT_Spice.keywords.29>TODO</FT_Spice.keywords.29>
+  <FT_Spice.keywords.29>チリペッパー</FT_Spice.keywords.29>
   <!-- EN: garam masala -->
-  <FT_Spice.keywords.44>TODO</FT_Spice.keywords.44>
+  <FT_Spice.keywords.44>ガラムマサラ</FT_Spice.keywords.44>
   <!-- EN: grains of paradise -->
-  <FT_Spice.keywords.45>TODO</FT_Spice.keywords.45>
+  <FT_Spice.keywords.45>天国の粒（複数）</FT_Spice.keywords.45>
   <!-- EN: grain of paradise -->
-  <FT_Spice.keywords.46>TODO</FT_Spice.keywords.46>
+  <FT_Spice.keywords.46>天国の粒</FT_Spice.keywords.46>
   <!-- EN: holy basil -->
-  <FT_Spice.keywords.47>TODO</FT_Spice.keywords.47>
+  <FT_Spice.keywords.47>ホーリーバジル</FT_Spice.keywords.47>
   <!-- EN: lemon balm -->
-  <FT_Spice.keywords.52>TODO</FT_Spice.keywords.52>
+  <FT_Spice.keywords.52>レモンバーム</FT_Spice.keywords.52>
   <!-- EN: lemon grass -->
-  <FT_Spice.keywords.53>TODO</FT_Spice.keywords.53>
+  <FT_Spice.keywords.53>レモングラス</FT_Spice.keywords.53>
   <!-- EN: lemon verbena -->
-  <FT_Spice.keywords.55>TODO</FT_Spice.keywords.55>
+  <FT_Spice.keywords.55>レモンバーベナ</FT_Spice.keywords.55>
   <!-- EN: poppy seed -->
-  <FT_Spice.keywords.67>TODO</FT_Spice.keywords.67>
+  <FT_Spice.keywords.67>ポピーシード</FT_Spice.keywords.67>
   <!-- EN: smoked paprika -->
-  <FT_Spice.keywords.73>TODO</FT_Spice.keywords.73>
+  <FT_Spice.keywords.73>スモークパプリカ</FT_Spice.keywords.73>
   <!-- EN: star anise -->
-  <FT_Spice.keywords.75>TODO</FT_Spice.keywords.75>
+  <FT_Spice.keywords.75>八角</FT_Spice.keywords.75>
 
   <!-- EN: Flavor Text squash -->
-  <FT_Squash.label>TODO</FT_Squash.label>
+  <FT_Squash.label>Flavor Text スカッシュ</FT_Squash.label>
   <!-- EN: butternut squash -->
-  <FT_Squash.keywords.1>TODO</FT_Squash.keywords.1>
+  <FT_Squash.keywords.1>バターナッツスカッシュ</FT_Squash.keywords.1>
   <!-- EN: spaghetti squash -->
-  <FT_Squash.keywords.3>TODO</FT_Squash.keywords.3>
+  <FT_Squash.keywords.3>スパゲッティスカッシュ</FT_Squash.keywords.3>
   <!-- EN: summer squash -->
-  <FT_Squash.keywords.5>TODO</FT_Squash.keywords.5>
+  <FT_Squash.keywords.5>夏カボチャ</FT_Squash.keywords.5>
   <!-- EN: figleaf gourd -->
-  <FT_Squash.keywords.7>TODO</FT_Squash.keywords.7>
+  <FT_Squash.keywords.7>フィグリーフゴード</FT_Squash.keywords.7>
   <!-- EN: stinking gourd -->
-  <FT_Squash.keywords.8>TODO</FT_Squash.keywords.8>
+  <FT_Squash.keywords.8>臭いゴード</FT_Squash.keywords.8>
   <!-- EN: winter squash -->
-  <FT_Squash.keywords.9>TODO</FT_Squash.keywords.9>
+  <FT_Squash.keywords.9>冬カボチャ</FT_Squash.keywords.9>
   <!-- EN: vegetable marrow -->
-  <FT_Squash.keywords.13>TODO</FT_Squash.keywords.13>
+  <FT_Squash.keywords.13>ベジタブルマロウ</FT_Squash.keywords.13>
   <!-- EN: acorn squash -->
-  <FT_Squash.keywords.14>TODO</FT_Squash.keywords.14>
+  <FT_Squash.keywords.14>どんぐり形カボチャ</FT_Squash.keywords.14>
   <!-- EN: fingerleaf gourd -->
-  <FT_Squash.keywords.15>TODO</FT_Squash.keywords.15>
+  <FT_Squash.keywords.15>フィンガーリーフゴード</FT_Squash.keywords.15>
   <!-- EN: bitter melon -->
-  <FT_Squash.keywords.16>TODO</FT_Squash.keywords.16>
+  <FT_Squash.keywords.16>ゴーヤ</FT_Squash.keywords.16>
 
   <!-- EN: Flavor Text animal sugar -->
-  <FT_SugarFromAnimals.label>TODO</FT_SugarFromAnimals.label>
+  <FT_SugarFromAnimals.label>Flavor Text 動物由来の砂糖</FT_SugarFromAnimals.label>
 
   <!-- EN: Flavor Text taro -->
-  <FT_Taro.label>TODO</FT_Taro.label>
+  <FT_Taro.label>Flavor Text タロイモ</FT_Taro.label>
   <!-- EN: achu coco -->
-  <FT_Taro.keywords.2>TODO</FT_Taro.keywords.2>
+  <FT_Taro.keywords.2>アチュココ</FT_Taro.keywords.2>
   <!-- EN: old cocoyam -->
-  <FT_Taro.keywords.4>TODO</FT_Taro.keywords.4>
+  <FT_Taro.keywords.4>オールドココヤム</FT_Taro.keywords.4>
   <!-- EN: new cocoyam -->
-  <FT_Taro.keywords.5>TODO</FT_Taro.keywords.5>
+  <FT_Taro.keywords.5>ニューココヤム</FT_Taro.keywords.5>
 
   <!-- EN: Flavor Text tea -->
-  <FT_Tea.label>TODO</FT_Tea.label>
+  <FT_Tea.label>Flavor Text お茶</FT_Tea.label>
   <!-- EN: tea leaf -->
-  <FT_Tea.keywords.1>TODO</FT_Tea.keywords.1>
+  <FT_Tea.keywords.1>茶葉</FT_Tea.keywords.1>
   <!-- EN: tea leaves -->
-  <FT_Tea.keywords.2>TODO</FT_Tea.keywords.2>
+  <FT_Tea.keywords.2>茶葉（複数）</FT_Tea.keywords.2>
 
   <!-- EN: Flavor Text tomato -->
-  <FT_Tomato.label>TODO</FT_Tomato.label>
+  <FT_Tomato.label>Flavor Text トマト</FT_Tomato.label>
 
   <!-- EN: Flavor Text turnip -->
-  <FT_Turnip.label>TODO</FT_Turnip.label>
+  <FT_Turnip.label>Flavor Text カブ</FT_Turnip.label>
 
   <!-- EN: Flavor Text water chestnut -->
-  <FT_WaterChestnut.label>TODO</FT_WaterChestnut.label>
+  <FT_WaterChestnut.label>Flavor Text クワイ</FT_WaterChestnut.label>
   <!-- EN: water chestnut -->
-  <FT_WaterChestnut.keywords.0>TODO</FT_WaterChestnut.keywords.0>
+  <FT_WaterChestnut.keywords.0>クワイ</FT_WaterChestnut.keywords.0>
 
   <!-- EN: Flavor Text wheat -->
   <FT_Wheat.label>Flavor Text 小麦</FT_Wheat.label>
 
   <!-- EN: Flavor Text yam -->
-  <FT_Yam.label>TODO</FT_Yam.label>
+  <FT_Yam.label>Flavor Text ヤムイモ</FT_Yam.label>
   <!-- EN: sweet potato -->
-  <FT_Yam.keywords.0>TODO</FT_Yam.keywords.0>
+  <FT_Yam.keywords.0>サツマイモ</FT_Yam.keywords.0>
 
   <!-- EN: Flavor Text yogurt -->
   <FT_Yogurt.label>Flavor Text ヨーグルト</FT_Yogurt.label>
   <!-- EN: sour cream -->
-  <FT_Yogurt.keywords.3>TODO</FT_Yogurt.keywords.3>
+  <FT_Yogurt.keywords.3>サワークリーム</FT_Yogurt.keywords.3>
   <!-- EN: creme fraiche -->
-  <FT_Yogurt.keywords.4>TODO</FT_Yogurt.keywords.4>
+  <FT_Yogurt.keywords.4>クレームフレッシュ</FT_Yogurt.keywords.4>
 
 </LanguageData>
