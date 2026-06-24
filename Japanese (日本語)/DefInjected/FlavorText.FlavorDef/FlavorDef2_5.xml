@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- EN: ginataang mais -->
+    <FlavorText_GinataangMais.label>ギナタアン・マイス</FlavorText_GinataangMais.label>
+    <!-- EN: a Filipino sweet gruel made by boiling glutinous {1_coll} until almost completely cooked, then adding {0_coll} milk, sugar, and {2_coll}. -->
+    <FlavorText_GinataangMais.description>もち{1_coll}をほぼ完全に火が通るまで煮た後、{0_coll}のミルク、砂糖、{2_coll}を加えて作るフィリピンの甘い粥。</FlavorText_GinataangMais.description>
+
+    <!-- EN: gising-gising -->
+    <FlavorText_Gising-Gising.label>ギシン・ギシン</FlavorText_Gising-Gising.label>
+    <!-- EN: a spicy Filipino vegetable stew with chopped {0_coll} in {1_adj} milk, along with a large amount of {2_adj} paste which gives the dish its name that means "wake up, wake up". -->
+    <FlavorText_Gising-Gising.description>{1_adj}ミルクで刻んだ{0_coll}を煮て、大量の{2_adj}ペーストを加えた辛いフィリピン野菜煮込み。「目を覚ませ、目を覚ませ」を意味するその名の通り刺激的な一皿。</FlavorText_Gising-Gising.description>
+
+    <!-- EN: glazed {0_coll} -->
+    <FlavorText_Glazed_PlantFoodRaw.label>グレーズド{0_coll}</FlavorText_Glazed_PlantFoodRaw.label>
+    <!-- EN: baked {0_coll} covered in a {1_adj} glaze. -->
+    <FlavorText_Glazed_PlantFoodRaw.description>{1_adj}グレーズをかけて焼き上げた{0_coll}。</FlavorText_Glazed_PlantFoodRaw.description>
+
+    <!-- EN: golden sops -->
+    <FlavorText_GoldenSops.label>ゴールデン・ソップス</FlavorText_GoldenSops.label>
+    <!-- EN: a medieval breakfast dish of {0_adj} bread soaked in spiced {2_adj} wine and {1_adj} milk. -->
+    <FlavorText_GoldenSops.description>スパイスを効かせた{2_adj}ワインと{1_adj}ミルクに{0_adj}パンを浸した中世の朝食料理。</FlavorText_GoldenSops.description>
+
+    <!-- EN: gomguk -->
+    <FlavorText_Gomguk.label>コムグク</FlavorText_Gomguk.label>
+    <!-- EN: a Korean traditional soup made with various cuts of {0_coll}, offal and bones. -->
+    <FlavorText_Gomguk.description>{0_coll}の様々な部位、内臓、骨を煮込んだ韓国の伝統的なスープ。</FlavorText_Gomguk.description>
+
+    <!-- EN: goulash -->
+    <FlavorText_Goulash.label>グーラッシュ</FlavorText_Goulash.label>
+    <!-- EN: a Hungarian soup of {0_coll}, {1_coll}, and {2_coll}, seased heavily with paprika and other spices. -->
+    <FlavorText_Goulash.description>{0_coll}、{1_coll}、{2_coll}をパプリカとその他のスパイスでたっぷり味付けしたハンガリーのスープ。</FlavorText_Goulash.description>
+
+    <!-- EN: gözleme -->
+    <FlavorText_Gozleme.label>ギョズレメ</FlavorText_Gozleme.label>
+    <!-- EN: a Turkish flatbread made of {0_adj} flour and yogurt, stuffed with {2_coll} and baked on a dome-shaped griddle. -->
+    <FlavorText_Gozleme.description>{0_adj}小麦粉とヨーグルトで作られ、{2_coll}を詰めてドーム型の鉄板で焼いたトルコのフラットブレッド。</FlavorText_Gozleme.description>
+
+    <!-- EN: {0_adj} bread -->
+    <FlavorText_Grain_Bread.label>{0_adj}パン</FlavorText_Grain_Bread.label>
+    <!-- EN: a simple loaf of leavened {0_adj} dough, baked in an oven with a crispy golden crust and served warm. -->
+    <FlavorText_Grain_Bread.description>サクサクのきつね色のクラストに焼き上げた{0_adj}生地のシンプルなパン一斤。温かいうちに供される。</FlavorText_Grain_Bread.description>
+
+    <!-- EN: {0_adj} sponge -->
+    <FlavorText_Grain_Sponge.label>{0_adj}スポンジ</FlavorText_Grain_Sponge.label>
+    <!-- EN: an airy creation of {0_adj} dough fermented in the nutrient processor until much of the starch is digested and a light sponge is formed. This can then be piped directly into a bowl and eaten with a spoon. -->
+    <FlavorText_Grain_Sponge.description>栄養プロセッサーでデンプンが分解されるまで発酵させた{0_adj}生地の軽やかな産物。そのままボウルに注いでスプーンで食べられる。</FlavorText_Grain_Sponge.description>
+
+    <!-- EN: {0_adj} starch with {1_adj} glaze -->
+    <FlavorText_Grain_StarchWith_Fruit_Glaze.label>{0_adj}でんぷん{1_adj}グレーズがけ</FlavorText_Grain_StarchWith_Fruit_Glaze.label>
+    <!-- EN: {0_adj} nodules coated with a sweet glaze based on {1_coll}. -->
+    <FlavorText_Grain_StarchWith_Fruit_Glaze.description>{1_coll}ベースの甘いグレーズをまとわせた{0_adj}の粒。</FlavorText_Grain_StarchWith_Fruit_Glaze.description>
+
+    <!-- EN: grilled {0_coll} -->
+    <FlavorText_Grilled_Meat_Seafood.label>グリルド{0_coll}</FlavorText_Grilled_Meat_Seafood.label>
+    <!-- EN: whole {0_coll} cooked on a griddle with rosemary and thyme. -->
+    <FlavorText_Grilled_Meat_Seafood.description>ローズマリーとタイムと共に鉄板で焼いた{0_coll}の丸ごと一尾。</FlavorText_Grilled_Meat_Seafood.description>
+
+    <!-- EN: grilled cheese -->
+    <FlavorText_GrilledCheese.label>グリルドチーズ</FlavorText_GrilledCheese.label>
+    <!-- EN: a sandwich of cheese and sliced {1_adj} bread. The whole affair is fried until the cheese is melted and crispy. -->
+    <FlavorText_GrilledCheese.description>チーズとスライスした{1_adj}パンのサンドイッチ。チーズが溶けてカリカリになるまで全体を焼いたもの。</FlavorText_GrilledCheese.description>
+
+    <!-- EN: groundnut soup -->
+    <FlavorText_GroundnutSoup.label>グラウンドナッツスープ</FlavorText_GroundnutSoup.label>
+    <!-- EN: a soup made from {1_coll} and {0_coll}. It is a staple in African cuisine but is also eaten in East Asia, the United States and other areas around the world. -->
+    <FlavorText_GroundnutSoup.description>{1_coll}と{0_coll}で作るスープ。アフリカ料理の定番だが、東アジアやアメリカ合衆国など世界各地でも食べられている。</FlavorText_GroundnutSoup.description>
+
+    <!-- EN: guacamole -->
+    <FlavorText_Guacamole.label>ワカモレ</FlavorText_Guacamole.label>
+    <!-- EN: Mashed {0_coll} combined with cilantro, lime, and salt in a thick dip. -->
+    <FlavorText_Guacamole.description>潰した{0_coll}にコリアンダー、ライム、塩を混ぜ合わせた濃厚なディップ。</FlavorText_Guacamole.description>
+
+    <!-- EN: guanimes con bacalao -->
+    <FlavorText_GuanimesConBacalao.label>グアニメス・コン・バカラオ</FlavorText_GuanimesConBacalao.label>
+    <!-- EN: cornmeal dumplings served with a stew of salted {0_coll} and {1_coll}. -->
+    <FlavorText_GuanimesConBacalao.description>塩漬けの{0_coll}と{1_coll}の煮込みを添えたコーンミールのダンプリング。</FlavorText_GuanimesConBacalao.description>
+
+    <!-- EN: gumbo -->
+    <FlavorText_Gumbo.label>ガンボ</FlavorText_Gumbo.label>
+    <!-- EN: a stew with Native American origins that has become popular in the US Gulf Coast community, made of a stock of {0_coll} thickened with {2_coll} and a base of {1_coll}. -->
+    <FlavorText_Gumbo.description>ネイティブ・アメリカン起源でアメリカ湾岸地域で広まったシチュー。{0_coll}のストックを{2_coll}でとろみをつけ、{1_coll}をベースに仕上げる。</FlavorText_Gumbo.description>
+
+    <!-- EN: hachée -->
+    <FlavorText_Hachee.label>ハシェ</FlavorText_Hachee.label>
+    <!-- EN: a traditional Dutch stew based on cubes of {0_coll} tossed in flour and browned in a pan, then combined with soft slow-cooked {1_coll} and a souring agent such as wine vinegar. This hachée is served atop a {2_adj} casserole. -->
+    <FlavorText_Hachee.description>小麦粉をまぶしてフライパンで焦げ目をつけた{0_coll}の角切りを、柔らかくじっくり煮た{1_coll}とワインビネガーなどの酸味料と合わせたオランダの伝統的なシチュー。この料理は{2_adj}キャセロールの上に盛って供される。</FlavorText_Hachee.description>
+
+    <!-- EN: halka tatlisi -->
+    <FlavorText_HalkaTatlisi.label>ハルカ・タトゥルス</FlavorText_HalkaTatlisi.label>
+    <!-- EN: a deep-fried Turkish dessert of {0_adj} semolina dough and starch dipped in {1_adj} syrup. -->
+    <FlavorText_HalkaTatlisi.description>{0_adj}セモリナ生地とでんぷんを揚げて{1_adj}シロップに浸したトルコの揚げ菓子。</FlavorText_HalkaTatlisi.description>
+
+    <!-- EN: halo-halo -->
+    <FlavorText_Halo-Halo.label>ハロハロ</FlavorText_Halo-Halo.label>
+    <!-- EN: a Filipino dessert concocted with a wide array of toppings, in this case {1_coll} and {2_coll}. Crushed ice forms the base, atop which is poured condensed {0_adj} milk. -->
+    <FlavorText_Halo-Halo.description>様々なトッピングを乗せるフィリピンのデザート。この場合は{1_coll}と{2_coll}を使用。かき氷をベースに、{0_adj}練乳をかけて仕上げる。</FlavorText_Halo-Halo.description>
+
+    <!-- EN: hamburger steak -->
+    <FlavorText_HamburgerSteak.label>ハンバーグステーキ</FlavorText_HamburgerSteak.label>
+    <!-- EN: ground {0_coll} patties grilled and served with a {1_adj} gravy. -->
+    <FlavorText_HamburgerSteak.description>挽いた{0_coll}のパティをグリルして{1_adj}グレービーソースと共に供したもの。</FlavorText_HamburgerSteak.description>
+
+    <!-- EN: happy animal gravy -->
+    <FlavorText_HappyAnimalGravy.label>ハッピーアニマルグレービー</FlavorText_HappyAnimalGravy.label>
+    <!-- EN: a chunky gravy made from end pieces of {0_plur} and {1_plur} in a liquid made out of {2_plur}. -->
+    <FlavorText_HappyAnimalGravy.description>{0_plur}と{1_plur}の端切れを{2_plur}から作った液体で煮込んだ具だくさんのグレービーソース。</FlavorText_HappyAnimalGravy.description>
+
+    <!-- EN: hard-boiled {0_coll} -->
+    <FlavorText_Hard-Boiled_Egg.label>固茹で{0_coll}</FlavorText_Hard-Boiled_Egg.label>
+    <!-- EN: {0_plur} boiled in their shells until the yolk is firm. Can be eaten whole, topped with spices, or made into {0_adj} salad. -->
+    <FlavorText_Hard-Boiled_Egg.description>黄身が固くなるまで殻ごと茹でた{0_plur}。そのまま食べても、スパイスをかけても、{0_adj}サラダにしても美味しい。</FlavorText_Hard-Boiled_Egg.description>
+
+    <!-- EN: harissa -->
+    <FlavorText_Harissa.label>ハリッサ</FlavorText_Harissa.label>
+    <!-- EN: a hot pepper dip from the Maghreb of Northwestern Africa, made from blended {0_coll} and {1_coll}, along with a spice mix and olive oil. -->
+    <FlavorText_Harissa.description>北西アフリカのマグレブ地方発祥の唐辛子ディップ。{0_coll}と{1_coll}をブレンドし、スパイスミックスとオリーブオイルで仕上げる。</FlavorText_Harissa.description>
+
+    <!-- EN: hash -->
+    <FlavorText_Hash.label>ハッシュ</FlavorText_Hash.label>
+    <!-- EN: a basic dish consisting of chopped {0_coll}, {2_coll}, and fried {1_coll}. -->
+    <FlavorText_Hash.description>刻んだ{0_coll}、{2_coll}、炒めた{1_coll}からなるシンプルな料理。</FlavorText_Hash.description>
+
+    <!-- EN: hash browns -->
+    <FlavorText_HashBrowns.label>ハッシュブラウン</FlavorText_HashBrowns.label>
+    <!-- EN: shredded {0_coll} formed into a thin patty and fried until crispy. -->
+    <FlavorText_HashBrowns.description>千切りにした{0_coll}を薄いパティ状にしてカリカリになるまで揚げたもの。</FlavorText_HashBrowns.description>
+
+    <!-- EN: Hasselback potatoes -->
+    <FlavorText_HasselbackPotatoes.label>ハッセルバックポテト</FlavorText_HasselbackPotatoes.label>
+    <!-- EN: an upgraded spin on baked potatoes and french fries, made by slicing whole {0_coll} nearly completely through, then fanning out the slices to create a ridged pattern and baking. The result is very crispy and is often seasoned with butter, oil, garlic, and herbs. -->
+    <FlavorText_HasselbackPotatoes.description>ベイクドポテトとフライドポテトを進化させた一品。{0_coll}を丸ごと切れ目を入れてスライスを扇状に広げ、蛇腹模様を作ってオーブンで焼く。仕上がりはとてもカリカリで、バター、オイル、ニンニク、ハーブで味付けされることが多い。</FlavorText_HasselbackPotatoes.description>
+
+    <!-- EN: healthy plant tray -->
+    <FlavorText_HealthyPlantTray.label>ヘルシー野菜トレイ</FlavorText_HealthyPlantTray.label>
+    <!-- EN: soft cubes of thickened {0_adj}, {1_adj}, and {2_adj} puree, each colored brightly to represent its high nutritional value. -->
+    <FlavorText_HealthyPlantTray.description>とろみをつけた{0_adj}、{1_adj}、{2_adj}のピュレをやわらかい立方体に切り分けたもの。それぞれ高い栄養価を示す鮮やかな色をしている。</FlavorText_HealthyPlantTray.description>
+
+    <!-- EN: herbs and stewed {0_coll} -->
+    <FlavorText_HerbsAndStewed_Meat_Rabbit.label>ハーブと煮込み{0_coll}</FlavorText_HerbsAndStewed_Meat_Rabbit.label>
+    <!-- EN: PO-TAY-TOES. Boil 'em mash'em stick 'em in a stew. -->
+    <FlavorText_HerbsAndStewed_Meat_Rabbit.description>じゃが芋だよ。茹でてもよし、潰してもよし、シチューに入れてもよし。</FlavorText_HerbsAndStewed_Meat_Rabbit.description>
+
+    <!-- EN: horchata -->
+    <FlavorText_Horchata.label>オルチャタ</FlavorText_Horchata.label>
+    <!-- EN: a refreshing drink of soaked ground {1_coll}, sweetened to taste with {0_coll}. -->
+    <FlavorText_Horchata.description>浸水させた挽き{1_coll}に{0_coll}で甘みをつけた爽やかな飲み物。</FlavorText_Horchata.description>
+
+    <!-- EN: hot and sour {0_adj} soup -->
+    <FlavorText_HotAndSour_Ingredients_Soup.label>{0_adj}酸辣湯</FlavorText_HotAndSour_Ingredients_Soup.label>
+    <!-- EN: a Chinese dish found across Asia, consisting of {1_coll} simmered in a {0_adj} broth along with a souring agent such as vinegar. -->
+    <FlavorText_HotAndSour_Ingredients_Soup.description>アジア全域で食べられている中国料理。{0_adj}スープで{1_coll}を煮込み、酢などの酸味料を加えたもの。</FlavorText_HotAndSour_Ingredients_Soup.description>
+
+    <!-- EN: hot dog -->
+    <FlavorText_HotDog.label>ホットドッグ</FlavorText_HotDog.label>
+    <!-- EN: pureed {0_coll} mixed with a binder, formed into sausages, which are then boiled and smoked. Served on a split {1_adj} bun. -->
+    <FlavorText_HotDog.description>ピューレ状にした{0_coll}につなぎを混ぜてソーセージ型に成形し、茹でてから燻製にしたもの。割り開いた{1_adj}バンズに挟んで供される。</FlavorText_HotDog.description>
+
+    <!-- EN: huitlacoche ice cream -->
+    <FlavorText_HuitlacocheIceCream.label>ウイトラコチェアイスクリーム</FlavorText_HuitlacocheIceCream.label>
+    <!-- EN: dark, funky ice cream flavored with a fungus that grows on corn. -->
+    <FlavorText_HuitlacocheIceCream.description>トウモロコシに生えるキノコで風味をつけた、色が濃くクセのあるアイスクリーム。</FlavorText_HuitlacocheIceCream.description>
+
+    <!-- EN: huitlacoche quesadillas -->
+    <FlavorText_HuitlacocheQuesadillas.label>ウイトラコチェケサディーヤ</FlavorText_HuitlacocheQuesadillas.label>
+    <!-- EN: a {1_adj} tortilla folded in half over cheese and corn fungus. The whole affair is then fried until crispy. -->
+    <FlavorText_HuitlacocheQuesadillas.description>チーズとトウモロコシのキノコを包んで二つ折りにした{1_adj}トルティーヤ。全体がカリカリになるまで揚げる。</FlavorText_HuitlacocheQuesadillas.description>
+
+    <!-- EN: huitlacoche tamales -->
+    <FlavorText_HuitlacocheTamales.label>ウイトラコチェタマレ</FlavorText_HuitlacocheTamales.label>
+    <!-- EN: a fungus that grows on corn, spiced, wrapped in {0_adj} dough and steamed inside a {0_adj} husk. -->
+    <FlavorText_HuitlacocheTamales.description>トウモロコシに生えるキノコにスパイスを加え、{0_adj}生地で包み、{0_adj}の皮の中で蒸したもの。</FlavorText_HuitlacocheTamales.description>
+
+    <!-- EN: hulatang -->
+    <FlavorText_Hulatang.label>胡辣湯</FlavorText_Hulatang.label>
+    <!-- EN: a Chinese {0_adj} soup heavily seasoned with {1_coll}. -->
+    <FlavorText_Hulatang.description>{1_coll}をたっぷり使った{0_adj}の中国スープ。</FlavorText_Hulatang.description>
+
+    <!-- EN: hushpuppies -->
+    <FlavorText_Hushpuppies.label>ハッシュパピー</FlavorText_Hushpuppies.label>
+    <!-- EN: a small, savory, deep-fried ball of cornmeal-based batter. Hushpuppies are frequently served as a side dish with seafood and other deep-fried foods. -->
+    <FlavorText_Hushpuppies.description>コーンミールベースの生地を小さく丸めて揚げた塩味のおやつ。シーフードや他の揚げ物の付け合わせとして頻繁に供される。</FlavorText_Hushpuppies.description>
+
+    <!-- EN: hutspot -->
+    <FlavorText_Hutspot.label>ハッツポット</FlavorText_Hutspot.label>
+    <!-- EN: a dish of boiled and mashed {2_coll}, {0_coll}, and {1_coll} with a long history in traditional Dutch cuisine. -->
+    <FlavorText_Hutspot.description>オランダの伝統料理に長い歴史を持つ、茹でて潰した{2_coll}、{0_coll}、{1_coll}の料理。</FlavorText_Hutspot.description>
+
+    <!-- EN: ice cream -->
+    <FlavorText_IceCream.label>アイスクリーム</FlavorText_IceCream.label>
+    <!-- EN: a fatty custard of cream sweetened with {2_coll}, frozen while being stirred to create a smooth texture. -->
+    <FlavorText_IceCream.description>{2_coll}で甘みをつけたクリームの濃厚なカスタード。かき混ぜながら凍らせてなめらかな食感に仕上げる。</FlavorText_IceCream.description>
+
+    <!-- EN: idli -->
+    <FlavorText_Idli.label>イドゥリ</FlavorText_Idli.label>
+    <!-- EN: a type of savoury rice cake, originating from South India. The cakes are made by steaming a batter consisting of fermented de-husked {0_coll} and {1_coll}. -->
+    <FlavorText_Idli.description>南インド発祥の塩味の米ケーキ。皮を取り除いた発酵{0_coll}と{1_coll}の生地を蒸して作る。</FlavorText_Idli.description>
+
+    <!-- EN: İmam bayıldı -->
+    <FlavorText_ImamBayildi.label>イマム・バユルドゥ</FlavorText_ImamBayildi.label>
+    <!-- EN: an Ottoman dish consisting of a whole {0_sing} stuffed with {1_coll}, garlic and {2_plur}, and simmered in olive oil. -->
+    <FlavorText_ImamBayildi.description>{1_coll}、ニンニク、{2_plur}を詰めた{0_sing}の丸ごとをオリーブオイルで煮込んだオスマン料理。</FlavorText_ImamBayildi.description>
+
+    <!-- EN: {1_coll} and {0_coll} in {2_adj} syrup -->
+    <FlavorText_Ingredients_And_Ingredients_In_Sugar_Syrup.label>{2_adj}シロップの{1_coll}と{0_coll}</FlavorText_Ingredients_And_Ingredients_In_Sugar_Syrup.label>
+    <!-- EN: {1_coll} and {0_coll} preserved in a heavy {2_adj} syrup. -->
+    <FlavorText_Ingredients_And_Ingredients_In_Sugar_Syrup.description>濃厚な{2_adj}シロップで漬け込んだ{1_coll}と{0_coll}。</FlavorText_Ingredients_And_Ingredients_In_Sugar_Syrup.description>
+
+    <!-- EN: {0_adj} arepas -->
+    <FlavorText_Ingredients_Arepas.label>{0_adj}アレパス</FlavorText_Ingredients_Arepas.label>
+    <!-- EN: a quick bread eaten since pre-Columbian times in South America, made of a dough of pre-cooked cornmeal which shaped into thick discs. The cakes are fried in a pan and then split and stuffed with {0_coll} and ground {1_coll}. -->
+    <FlavorText_Ingredients_Arepas.description>南米でコロンブス以前の時代から食べられてきた素早く作れるパン。事前に調理したコーンミールの生地を厚い円盤状に成形したもの。フライパンで焼いた後、割り開いて{0_coll}と挽いた{1_coll}を詰める。</FlavorText_Ingredients_Arepas.description>
+
+    <!-- EN: {1_adj} au gratin -->
+    <FlavorText_Ingredients_AuGratin.label>{1_adj}グラタン</FlavorText_Ingredients_AuGratin.label>
+    <!-- EN: thinly sliced {0_coll} and {1_coll} layered in a pan and topped with shredded cheese. The entire dish is then baked in the oven until a crispy crust forms. -->
+    <FlavorText_Ingredients_AuGratin.description>薄切りにした{0_coll}と{1_coll}を鍋に層状に並べ、シュレッドチーズをのせてオーブンでカリカリのクラストができるまで焼いた料理。</FlavorText_Ingredients_AuGratin.description>
+
+    <!-- EN: {0_adj} bake -->
+    <FlavorText_Ingredients_Bake.label>{0_adj}ベイク</FlavorText_Ingredients_Bake.label>
+    <!-- EN: a basic casserole made of {0_coll} topped with {1_adj} soup and baked in the oven until a crispy golden crust forms. -->
+    <FlavorText_Ingredients_Bake.description>{0_coll}に{1_adj}スープをかけてオーブンで焼き、カリカリのきつね色のクラストを作ったシンプルなキャセロール。</FlavorText_Ingredients_Bake.description>
+
+    <!-- EN: {0_adj} balls -->
+    <FlavorText_Ingredients_Balls.label>{0_adj}ボール</FlavorText_Ingredients_Balls.label>
+    <!-- EN: the most basic of dishes: {0_coll} hand-rolled into balls and steamed or grilled. -->
+    <FlavorText_Ingredients_Balls.description>最もシンプルな料理：{0_coll}を手で丸めて蒸すか焼いたもの。</FlavorText_Ingredients_Balls.description>
+
+    <!-- EN: {0_adj} baozi -->
+    <FlavorText_Ingredients_Baozi.label>{0_adj}包子</FlavorText_Ingredients_Baozi.label>
+    <!-- EN: a type of yeast-leavened filled {1_adj} bun in various Chinese cuisines. There are many variations in fillings and preparations, with these buns being filled with {0_coll}. -->
+    <FlavorText_Ingredients_Baozi.description>様々な中国料理に見られる酵母で膨らませた{1_adj}の具入り饅頭。具や作り方には多くのバリエーションがあり、この包子には{0_coll}が詰められている。</FlavorText_Ingredients_Baozi.description>
+
+    <!-- EN: {0_adj} bauernfrühstück -->
+    <FlavorText_Ingredients_Bauernfruhstuck.label>{0_adj}バウエルンフリュシュトゥック</FlavorText_Ingredients_Bauernfruhstuck.label>
+    <!-- EN: a warm dish made from fried {2_coll}, {0_coll}, and scrambled {1_plur}. -->
+    <FlavorText_Ingredients_Bauernfruhstuck.description>炒めた{2_coll}、{0_coll}、スクランブル{1_plur}で作る温かい料理。</FlavorText_Ingredients_Bauernfruhstuck.description>
+
+    <!-- EN: {0_adj} bisque -->
+    <FlavorText_Ingredients_Bisque.label>{0_adj}ビスク</FlavorText_Ingredients_Bisque.label>
+    <!-- EN: a smooth soup of French origin made of strained {0_coll} broth thickened with {1_coll}. -->
+    <FlavorText_Ingredients_Bisque.description>こし取った{0_coll}のブロスを{1_coll}でとろみをつけたフランス発祥のなめらかなスープ。</FlavorText_Ingredients_Bisque.description>
+
+    <!-- EN: {0_adj} bouillon -->
+    <FlavorText_Ingredients_Bouillon.label>{0_adj}ブイヨン</FlavorText_Ingredients_Bouillon.label>
+    <!-- EN: a simple broth made by boiling {0_coll} in a pot for a few hours. -->
+    <FlavorText_Ingredients_Bouillon.description>{0_coll}を鍋で数時間煮込んで作るシンプルなブロス。</FlavorText_Ingredients_Bouillon.description>
+
+    <!-- EN: {0_adj} brick -->
+    <FlavorText_Ingredients_Brick.label>{0_adj}ブリック</FlavorText_Ingredients_Brick.label>
+    <!-- EN: pounded {0_plur} with shredded {1_plur} and fortified {2_plur}, shaped into a brick for a quick and convenient meal -->
+    <FlavorText_Ingredients_Brick.description>砕いた{0_plur}と細切りにした{1_plur}、栄養強化した{2_plur}をレンガ状に成形した素早く手軽な食事。</FlavorText_Ingredients_Brick.description>
+
+    <!-- EN: {0_adj} buchimgae -->
+    <FlavorText_Ingredients_Buchimgae.label>{0_adj}チヂミ</FlavorText_Ingredients_Buchimgae.label>
+    <!-- EN: a Korean pancake of made of a batter of {0_coll} and {1_coll} soaked in {2_coll}. -->
+    <FlavorText_Ingredients_Buchimgae.description>{2_coll}に浸した{0_coll}と{1_coll}の生地で作る韓国のパンケーキ。</FlavorText_Ingredients_Buchimgae.description>
+
+    <!-- EN: {0_adj} burek -->
+    <FlavorText_Ingredients_Burek.label>{0_adj}ブレク</FlavorText_Ingredients_Burek.label>
+    <!-- EN: a pastry found in Ottoman cuisine, made of a thin flaky {2_adj} dough with a filling of {1_coll} and {0_coll}. -->
+    <FlavorText_Ingredients_Burek.description>オスマン料理のパイ。{1_coll}と{0_coll}を詰めた薄くてサクサクの{2_adj}生地で作る。</FlavorText_Ingredients_Burek.description>
+
+    <!-- EN: {0_adj} burger -->
+    <FlavorText_Ingredients_Burger.label>{0_adj}バーガー</FlavorText_Ingredients_Burger.label>
+    <!-- EN: ground {0_coll} and minced {1_coll} pressed into patties and fried. Served wrapped in {2_coll}. -->
+    <FlavorText_Ingredients_Burger.description>挽いた{0_coll}とミンチにした{1_coll}をパティ状にプレスして揚げたもの。{2_coll}で包んで供される。</FlavorText_Ingredients_Burger.description>
+
+    <!-- EN: {0_adj} casserole -->
+    <FlavorText_Ingredients_Casserole.label>{0_adj}キャセロール</FlavorText_Ingredients_Casserole.label>
+    <!-- EN: a large dish of {0_coll} and {1_coll}, topped with a layer of {2_coll} and baked in the oven. -->
+    <FlavorText_Ingredients_Casserole.description>{0_coll}と{1_coll}を大皿に盛り、{2_coll}をのせてオーブンで焼いた料理。</FlavorText_Ingredients_Casserole.description>
+
+    <!-- EN: {0_adj} casserole -->
+    <FlavorText_Ingredients_Casserole_2.label>{0_adj}キャセロール</FlavorText_Ingredients_Casserole_2.label>
+    <!-- EN: a near-universal dish in some form from Old Earth, casserole is any variety of ingredients layered in a deep dish and baked in the oven. This casserole consists of a base of {0_adj} soup covered with crumbled {1_coll} and topped with a fine layer of {2_coll}. -->
+    <FlavorText_Ingredients_Casserole_2.description>旧地球でほぼ普遍的に見られた料理。キャセロールとは深い皿に様々な食材を層状に重ねてオーブンで焼いたもの全般を指す。このキャセロールは{0_adj}スープをベースに砕いた{1_coll}をのせ、上から薄く{2_coll}を散らしたもの。</FlavorText_Ingredients_Casserole_2.description>
+
+    <!-- EN: {0_adj} casserole -->
+    <FlavorText_Ingredients_Casserole_3.label>{0_adj}キャセロール</FlavorText_Ingredients_Casserole_3.label>
+    <!-- EN: a large dish of {0_coll} and {1_coll}, topped with a layer of {2_coll} and baked in the oven. -->
+    <FlavorText_Ingredients_Casserole_3.description>{0_coll}と{1_coll}を大皿に盛り、{2_coll}をのせてオーブンで焼いた料理。</FlavorText_Ingredients_Casserole_3.description>
+
+    <!-- EN: {0_adj} chips -->
+    <FlavorText_Ingredients_Chips.label>{0_adj}チップス</FlavorText_Ingredients_Chips.label>
+    <!-- EN: {0_coll} cut into very thin slices and fried to a crisp in oil. -->
+    <FlavorText_Ingredients_Chips.description>{0_coll}を極薄にスライスして油でカリカリに揚げたもの。</FlavorText_Ingredients_Chips.description>
+
+    <!-- EN: {0_adj} chor muang -->
+    <FlavorText_Ingredients_ChorMuang.label>{0_adj}チョーム・アン</FlavorText_Ingredients_ChorMuang.label>
+    <!-- EN: also known as Thai flower dumplings. A steamed {2_adj} dumpling made into a delicate flower design, filled with {0_coll} and {1_coll}. -->
+    <FlavorText_Ingredients_ChorMuang.description>タイの花型餃子とも呼ばれる。{0_coll}と{1_coll}を詰め、繊細な花の形に成形した{2_adj}の蒸し餃子。</FlavorText_Ingredients_ChorMuang.description>
+
+    <!-- EN: {0_adj} chowder -->
+    <FlavorText_Ingredients_Chowder.label>{0_adj}チャウダー</FlavorText_Ingredients_Chowder.label>
+    <!-- EN: a {0_sing} based soup thickened with {1_coll}. -->
+    <FlavorText_Ingredients_Chowder.description>{1_coll}でとろみをつけた{0_sing}ベースのスープ。</FlavorText_Ingredients_Chowder.description>
+
+    <!-- EN: {0_adj} chowder -->
+    <FlavorText_Ingredients_Chowder_2.label>{0_adj}チャウダー</FlavorText_Ingredients_Chowder_2.label>
+    <!-- EN: a {0_sing} based soup thickened with {2_coll} and added chunks of {1_coll}. -->
+    <FlavorText_Ingredients_Chowder_2.description>{2_coll}でとろみをつけ、{1_coll}の角切りを加えた{0_sing}ベースのスープ。</FlavorText_Ingredients_Chowder_2.description>
+
+    <!-- EN: {0_adj} chow mein -->
+    <FlavorText_Ingredients_ChowMein.label>{0_adj}焼きそば</FlavorText_Ingredients_ChowMein.label>
+    <!-- EN: a versatile Chinese dish of {0_coll} stir-fried with round {1_adj} noodles. Little sauce is used and the result is dry and somewhat crispy. -->
+    <FlavorText_Ingredients_ChowMein.description>{0_coll}と丸い{1_adj}麺を炒め合わせた汎用性の高い中国料理。ソースは少なめで、仕上がりは乾いたやや香ばしい食感。</FlavorText_Ingredients_ChowMein.description>
+
+    <!-- EN: {0_adj} congee -->
+    <FlavorText_Ingredients_Congee.label>{0_adj}お粥</FlavorText_Ingredients_Congee.label>
+    <!-- EN: a savoury {1_adj} porridge topped with diced {0_coll}. -->
+    <FlavorText_Ingredients_Congee.description>刻んだ{0_coll}をのせた塩味の{1_adj}お粥。</FlavorText_Ingredients_Congee.description>
+
+    <!-- EN: {0_adj} curry -->
+    <FlavorText_Ingredients_Curry.label>{0_adj}カレー</FlavorText_Ingredients_Curry.label>
+    <!-- EN: {0_coll} cooked in a creamy sauce heavily spiced with {2_coll} and other spices. -->
+    <FlavorText_Ingredients_Curry.description>{2_coll}とその他のスパイスをたっぷり使ったクリーミーなソースで煮込んだ{0_coll}。</FlavorText_Ingredients_Curry.description>
+
+    <!-- EN: {1_adj} drunken noodles -->
+    <FlavorText_Ingredients_DrunkenNoodles.label>{1_adj}ドランクンヌードル</FlavorText_Ingredients_DrunkenNoodles.label>
+    <!-- EN: also known as pad ke mao, originating from Thai cuisine. Stir-fried {1_coll} and {0_coll} with soy sauce, served atop a helping of wide {2_adj} noodles. -->
+    <FlavorText_Ingredients_DrunkenNoodles.description>パッキーマオとも呼ばれるタイ料理。{1_coll}と{0_coll}を醤油で炒め、幅広の{2_adj}麺の上に盛る。</FlavorText_Ingredients_DrunkenNoodles.description>
+
+    <!-- EN: {0_adj} dumplings -->
+    <FlavorText_Ingredients_Dumplings.label>{0_adj}餃子</FlavorText_Ingredients_Dumplings.label>
+    <!-- EN: minced {0_coll} coated in ground {1_coll} and fried in a pan. -->
+    <FlavorText_Ingredients_Dumplings.description>ミンチにした{0_coll}に挽いた{1_coll}をまぶしてフライパンで焼いたもの。</FlavorText_Ingredients_Dumplings.description>
+
+    <!-- EN: {0_adj} dumplings -->
+    <FlavorText_Ingredients_Dumplings_2.label>{0_adj}餃子</FlavorText_Ingredients_Dumplings_2.label>
+    <!-- EN: minced {0_coll} with chunks of {1_coll}, wrapped up in a layer of ground {2_coll} and steamed in a basket. -->
+    <FlavorText_Ingredients_Dumplings_2.description>ミンチにした{0_coll}と{1_coll}の角切りを挽いた{2_coll}で包み、蒸篭で蒸したもの。</FlavorText_Ingredients_Dumplings_2.description>
+
+    <!-- EN: {0_adj} egg powder -->
+    <FlavorText_Ingredients_EggPowder.label>{0_adj}エッグパウダー</FlavorText_Ingredients_EggPowder.label>
+    <!-- EN: a nifty creation made by sifting powdered {1_plur} and {0_coll} together. The result can be easily rehydrated at the tap to create a thick and filling drink. -->
+    <FlavorText_Ingredients_EggPowder.description>粉末にした{1_plur}と{0_coll}をふるい合わせた便利な食品。水道水で簡単に再水和させて濃厚で腹持ちの良い飲み物にできる。</FlavorText_Ingredients_EggPowder.description>
+
+    <!-- EN: {0_adj} empanadas -->
+    <FlavorText_Ingredients_Empanadas.label>{0_adj}エンパナーダ</FlavorText_Ingredients_Empanadas.label>
+    <!-- EN: a Mexican pastry made by wrapping {0_coll} in a buttery dough and baking it in the oven. -->
+    <FlavorText_Ingredients_Empanadas.description>{0_coll}をバター風味の生地で包んでオーブンで焼いたメキシコのパイ料理。</FlavorText_Ingredients_Empanadas.description>
+
+    <!-- EN: {0_adj} enchiladas -->
+    <FlavorText_Ingredients_Enchiladas.label>{0_adj}エンチラーダ</FlavorText_Ingredients_Enchiladas.label>
+    <!-- EN: a {1_adj} tortilla wrapped around a filling of fried {0_coll} and served covered with a savory sauce based on {2_plur}. This dish originated from Mexican street food and is now popular across cultures. -->
+    <FlavorText_Ingredients_Enchiladas.description>炒めた{0_coll}を詰めた{1_adj}トルティーヤを{2_plur}ベースの旨味あるソースをかけて供する料理。メキシコのストリートフードが起源で、今や様々な文化圏で人気を博している。</FlavorText_Ingredients_Enchiladas.description>
+
+    <!-- EN: {0_adj} esquites -->
+    <FlavorText_Ingredients_Esquites.label>{0_adj}エスキテス</FlavorText_Ingredients_Esquites.label>
+    <!-- EN: a cup of {1_coll} topped with {0_coll}. -->
+    <FlavorText_Ingredients_Esquites.description>{0_coll}をのせた{1_coll}入りのカップ。</FlavorText_Ingredients_Esquites.description>
+
+    <!-- EN: {0_adj} flan -->
+    <FlavorText_Ingredients_Flan.label>{0_adj}フラン</FlavorText_Ingredients_Flan.label>
+    <!-- EN: not to be confused with "flan de leche", this is a British pie based on {2_plur} baked with chunks of {0_coll} on a {1_adj} pastry or sponge crust. -->
+    <FlavorText_Ingredients_Flan.description>「フラン・デ・レチェ」と混同しないこと。これは{1_adj}のパイ生地またはスポンジクラストの上に{0_coll}の角切りと{2_plur}をのせて焼いたイギリスのパイ料理。</FlavorText_Ingredients_Flan.description>
+
+    <!-- EN: {0_adj} fondue -->
+    <FlavorText_Ingredients_Fondue.label>{0_adj}フォンデュ</FlavorText_Ingredients_Fondue.label>
+    <!-- EN: small pieces of {0_sing}, dipped individually into a pot of melted cheese and {2_adj} wine before consumption. -->
+    <FlavorText_Ingredients_Fondue.description>小さく切った{0_sing}を、溶かしたチーズと{2_adj}ワインの鍋に一つずつ浸して食べる料理。</FlavorText_Ingredients_Fondue.description>
+
+    <!-- EN: {0_adj} fricot -->
+    <FlavorText_Ingredients_Fricot.label>{0_adj}フリコ</FlavorText_Ingredients_Fricot.label>
+    <!-- EN: a fundamental stew of Acadian cooking, consisting of {2_coll} and {1_coll}, and may or may not include meat depending on scarcity. In this case the fricot includes {0_coll}. Summer savory gives this dish its classic peppery earthy flavor. -->
+    <FlavorText_Ingredients_Fricot.description>アカディア料理の基本的なシチュー。{2_coll}と{1_coll}で構成され、食材の入手状況によって肉を入れることも入れないこともある。このフリコには{0_coll}が含まれている。サマーセイボリーがこの料理にクラシックな胡椒のような土っぽい風味を与えている。</FlavorText_Ingredients_Fricot.description>
+
+    <!-- EN: {0_adj} fried {2_coll} -->
+    <FlavorText_Ingredients_Fried_Rice.label>{0_adj}炒め{2_coll}</FlavorText_Ingredients_Fried_Rice.label>
+    <!-- EN: {0_coll} and {1_coll} stir-fried together with {2_coll} in a wok. -->
+    <FlavorText_Ingredients_Fried_Rice.description>{0_coll}と{1_coll}を{2_coll}と一緒に中華鍋で炒め合わせたもの。</FlavorText_Ingredients_Fried_Rice.description>
+
+    <!-- EN: {0_adj} frittata -->
+    <FlavorText_Ingredients_Frittata.label>{0_adj}フリッタータ</FlavorText_Ingredients_Frittata.label>
+    <!-- EN: a casserole of scrambled {2_plur} enriched with chunks of {0_sing} and diced {1_sing}, fried in a large pan, then finished in the oven. -->
+    <FlavorText_Ingredients_Frittata.description>スクランブル{2_plur}に{0_sing}の角切りとダイスにした{1_sing}を加えたキャセロール。大きなフライパンで炒めた後、オーブンで仕上げる。</FlavorText_Ingredients_Frittata.description>
+
+    <!-- EN: {1_adj} {2_adj} crisp -->
+    <FlavorText_Ingredients_Fruit_Crisp.label>{1_adj}{2_adj}クリスプ</FlavorText_Ingredients_Fruit_Crisp.label>
+    <!-- EN: a sweet casserole made of {1_coll} and {2_coll} mixed together with a crispy topping of {0_coll}. -->
+    <FlavorText_Ingredients_Fruit_Crisp.description>{1_coll}と{2_coll}を混ぜ合わせ、{0_coll}のカリカリのトッピングをのせた甘いキャセロール。</FlavorText_Ingredients_Fruit_Crisp.description>
+
+    <!-- EN: {0_adj} goo -->
+    <FlavorText_Ingredients_Goo.label>{0_adj}グー</FlavorText_Ingredients_Goo.label>
+    <!-- EN: a tasty drink made by gelatinizing {0_coll} and sprinkling it with {1_adj} powder. -->
+    <FlavorText_Ingredients_Goo.description>{0_coll}をゼラチン状にして{1_adj}パウダーをふりかけた美味しい飲み物。</FlavorText_Ingredients_Goo.description>
+
+    <!-- EN: {0_adj} hand pies -->
+    <FlavorText_Ingredients_HandPies.label>{0_adj}ハンドパイ</FlavorText_Ingredients_HandPies.label>
+    <!-- EN: diced sweetened {0_coll} wrapped up in ground {1_coll}, then fried with powdered sugar. -->
+    <FlavorText_Ingredients_HandPies.description>甘みをつけてダイスに切った{0_coll}を挽いた{1_coll}で包み、粉砂糖をまぶして揚げたもの。</FlavorText_Ingredients_HandPies.description>
+
+    <!-- EN: {0_adj} health drink -->
+    <FlavorText_Ingredients_HealthDrink.label>{0_adj}ヘルシードリンク</FlavorText_Ingredients_HealthDrink.label>
+    <!-- EN: a quick mix of {0_coll} and {1_adj} juice. -->
+    <FlavorText_Ingredients_HealthDrink.description>{0_coll}と{1_adj}ジュースをさっと混ぜ合わせたもの。</FlavorText_Ingredients_HealthDrink.description>
+
+    <!-- EN: {0_adj} {1_adj} curry -->
+    <FlavorText_Ingredients_Ingredients_Curry.label>{0_adj}{1_adj}カレー</FlavorText_Ingredients_Ingredients_Curry.label>
+    <!-- EN: a mix of {0_coll} and {2_coll}, chopped up small and fried over high heat in a wok. A curry based on {1_coll} is added at the end. -->
+    <FlavorText_Ingredients_Ingredients_Curry.description>{0_coll}と{2_coll}を細かく刻んで中華鍋で強火で炒め合わせたもの。最後に{1_coll}ベースのカレーを加える。</FlavorText_Ingredients_Ingredients_Curry.description>
+
+    <!-- EN: {0_adj} {1_adj} fritters -->
+    <FlavorText_Ingredients_Ingredients_Fritters.label>{0_adj}{1_adj}フリッター</FlavorText_Ingredients_Ingredients_Fritters.label>
+    <!-- EN: a finely diced mixture of {0_coll} and {1_coll} bound together with {2_adj} paste and dropped by spoonfulls into boiling oil. -->
+    <FlavorText_Ingredients_Ingredients_Fritters.description>細かくダイスにした{0_coll}と{1_coll}を{2_adj}ペーストでまとめてスプーンで沸騰した油に落として揚げたもの。</FlavorText_Ingredients_Ingredients_Fritters.description>
+
+    <!-- EN: {0_adj} {1_adj} mash -->
+    <FlavorText_Ingredients_Ingredients_Mash.label>{0_adj}{1_adj}マッシュ</FlavorText_Ingredients_Ingredients_Mash.label>
+    <!-- EN: a jar of well-mashed {0_coll} and {1_coll}, for babies. -->
+    <FlavorText_Ingredients_Ingredients_Mash.description>よく潰した{0_coll}と{1_coll}の瓶詰め。赤ちゃん向け。</FlavorText_Ingredients_Ingredients_Mash.description>
+
+    <!-- EN: {0_adj} {1_adj} mash -->
+    <FlavorText_Ingredients_Ingredients_Mash_2.label>{0_adj}{1_adj}マッシュ</FlavorText_Ingredients_Ingredients_Mash_2.label>
+    <!-- EN: a jar of well-mashed {0_coll}, {1_coll}, and {2_coll}, for babies. -->
+    <FlavorText_Ingredients_Ingredients_Mash_2.description>よく潰した{0_coll}、{1_coll}、{2_coll}の瓶詰め。赤ちゃん向け。</FlavorText_Ingredients_Ingredients_Mash_2.description>
+
+    <!-- EN: {0_adj} {1_adj} stir fry -->
+    <FlavorText_Ingredients_Ingredients_StirFry.label>{0_adj}{1_adj}炒め</FlavorText_Ingredients_Ingredients_StirFry.label>
+    <!-- EN: a mix of {0_coll} and {1_coll}, chopped up small and added to a wok in order of cooking time. High heat preserves vitamins and enhances flavor, but the dish must be stirred constantly to avoid burning. -->
+    <FlavorText_Ingredients_Ingredients_StirFry.description>{0_coll}と{1_coll}を細かく刻み、火の通り具合に合わせて順に中華鍋へ投入。強火でビタミンを逃さず風味を引き出すが、焦がさないよう常にかき混ぜ続けなければならない。</FlavorText_Ingredients_Ingredients_StirFry.description>
+
+    <!-- EN: {0_adj} jjigae -->
+    <FlavorText_Ingredients_Jjigae.label>{0_adj}チゲ</FlavorText_Ingredients_Jjigae.label>
+    <!-- EN: a staple Korean soup made of a fermented {1_adj} base and {0_coll}. There are many varieties. -->
+    <FlavorText_Ingredients_Jjigae.description>発酵させた{1_adj}ベースと{0_coll}で作る韓国の定番スープ。バリエーションは多岐にわたる。</FlavorText_Ingredients_Jjigae.description>
+
+    <!-- EN: {0_adj} juice -->
+    <FlavorText_Ingredients_Juice.label>{0_adj}ジュース</FlavorText_Ingredients_Juice.label>
+    <!-- EN: shredded {0_coll} pressed firmly until all the liquid is extracted. -->
+    <FlavorText_Ingredients_Juice.description>千切りにした{0_coll}を液体がすべて出るまでしっかり搾ったもの。</FlavorText_Ingredients_Juice.description>
+
+    <!-- EN: {0_adj} korma -->
+    <FlavorText_Ingredients_Korma.label>{0_adj}コルマ</FlavorText_Ingredients_Korma.label>
+    <!-- EN: a dish with its origin in the Indian subcontinent, consisting of {1_coll} and {0_coll}, braised with yogurt and spices which produces a thick sauce or gravy. -->
+    <FlavorText_Ingredients_Korma.description>インド亜大陸発祥の料理。{1_coll}と{0_coll}をヨーグルトとスパイスで煮込み、濃厚なソースやグレービーを作る。</FlavorText_Ingredients_Korma.description>
+
+    <!-- EN: {0_adj} loaded fries -->
+    <FlavorText_Ingredients_LoadedFries.label>{0_adj}ロードドフライ</FlavorText_Ingredients_LoadedFries.label>
+    <!-- EN: strips of {2_sing} deep-fried then covered in {1_coll} and topped with {0_coll}. -->
+    <FlavorText_Ingredients_LoadedFries.description>{2_sing}を細切りにして揚げ、{1_coll}をかけて{0_coll}をトッピングしたもの。</FlavorText_Ingredients_LoadedFries.description>
+
+    <!-- EN: {0_adj} mash -->
+    <FlavorText_Ingredients_Mash.label>{0_adj}マッシュ</FlavorText_Ingredients_Mash.label>
+    <!-- EN: ground {0_plur} mixed in a machine until it comes together into a mass. -->
+    <FlavorText_Ingredients_Mash.description>挽いた{0_plur}を機械でまとまりが出るまで混ぜ合わせたもの。</FlavorText_Ingredients_Mash.description>
+
+    <!-- EN: {0_adj} mash -->
+    <FlavorText_Ingredients_Mash_2.label>{0_adj}マッシュ</FlavorText_Ingredients_Mash_2.label>
+    <!-- EN: a jar of well-mashed {0_coll} for babies. -->
+    <FlavorText_Ingredients_Mash_2.description>よく潰した{0_coll}の瓶詰め。赤ちゃん向け。</FlavorText_Ingredients_Mash_2.description>
+
+    <!-- EN: {0_adj} {1_adj} sautee -->
+    <FlavorText_Ingredients_MeatRaw_Sautee.label>{0_adj}{1_adj}ソテー</FlavorText_Ingredients_MeatRaw_Sautee.label>
+    <!-- EN: a cut of {1_coll} fried in a small amount of oil with chopped {0_coll} while stirring over relatively high heat. -->
+    <FlavorText_Ingredients_MeatRaw_Sautee.description>{1_coll}の切り身を少量の油で刻んだ{0_coll}と共に比較的強火でかき混ぜながら炒めたもの。</FlavorText_Ingredients_MeatRaw_Sautee.description>
+
+    <!-- EN: {0_adj} mix -->
+    <FlavorText_Ingredients_Mix.label>{0_adj}ミックス</FlavorText_Ingredients_Mix.label>
+    <!-- EN: a mound of {0_sing} paste spotted with chunks of {1_coll} for flavor purposes. -->
+    <FlavorText_Ingredients_Mix.description>風味付けのために{1_coll}の角切りを散らした{0_sing}ペーストの山。</FlavorText_Ingredients_Mix.description>
+
+    <!-- EN: {0_adj} momo with {1_adj} achar -->
+    <FlavorText_Ingredients_MomoWith_Ingredients_Achar.label>{0_adj}モモと{1_adj}アチャール</FlavorText_Ingredients_MomoWith_Ingredients_Achar.label>
+    <!-- EN: small {2_adj} dumplings filled with {0_coll}, served with a sauce known as achar made of pickled {1_coll}. -->
+    <FlavorText_Ingredients_MomoWith_Ingredients_Achar.description>{0_coll}を詰めた小さな{2_adj}の餃子。漬け込んだ{1_coll}で作るアチャールと呼ばれるソースと共に供される。</FlavorText_Ingredients_MomoWith_Ingredients_Achar.description>
+
+    <!-- EN: {0_adj} noodles -->
+    <FlavorText_Ingredients_Noodles.label>{0_adj}麺</FlavorText_Ingredients_Noodles.label>
+    <!-- EN: a simple dish of ground {0_coll} stretched into thin noodles and boiled. -->
+    <FlavorText_Ingredients_Noodles.description>挽いた{0_coll}を細い麺状に延ばして茹でたシンプルな料理。</FlavorText_Ingredients_Noodles.description>
+
+    <!-- EN: {0_adj} noodle soup -->
+    <FlavorText_Ingredients_NoodleSoup.label>{0_adj}麺スープ</FlavorText_Ingredients_NoodleSoup.label>
+    <!-- EN: a simple soup made by boiling {1_adj} noodles with {0_adj} broth. -->
+    <FlavorText_Ingredients_NoodleSoup.description>{0_adj}ブロスで{1_adj}麺を煮込んだシンプルなスープ。</FlavorText_Ingredients_NoodleSoup.description>
+
+    <!-- EN: {0_adj} omlette -->
+    <FlavorText_Ingredients_Omlette.label>{0_adj}オムレツ</FlavorText_Ingredients_Omlette.label>
+    <!-- EN: {1_plur} fried in a thin round in a skillet, then folded over a filling of {0_coll}. -->
+    <FlavorText_Ingredients_Omlette.description>フライパンで{1_plur}を薄く丸く焼き、{0_coll}の具を包んで折りたたんだもの。</FlavorText_Ingredients_Omlette.description>
+
+    <!-- EN: {0_adj} orzotto -->
+    <FlavorText_Ingredients_Orzotto.label>{0_adj}オルゾット</FlavorText_Ingredients_Orzotto.label>
+    <!-- EN: an Italian dish similar to risotto, made with {1_coll} shaped into rice-sized pasta called orzo instead of rice. The orzo is cooked in a {2_adj} sauce until it becomes creamy, then topped with roasted {0_coll}. -->
+    <FlavorText_Ingredients_Orzotto.description>リゾットに似たイタリア料理。米の代わりに米粒状のパスタ（オルゾ）を使い、{1_coll}で作る。オルゾを{2_adj}ソースでクリーミーになるまで煮て、ローストした{0_coll}をのせて仕上げる。</FlavorText_Ingredients_Orzotto.description>
+
+    <!-- EN: {0_adj} pancit -->
+    <FlavorText_Ingredients_Pancit.label>{0_adj}パンシット</FlavorText_Ingredients_Pancit.label>
+    <!-- EN: a general term referring to various traditional noodle dishes in Filipino cuisine. This pancit consists of {1_adj} noodles stir-fried with {0_coll} and various vegetables. A sauce of sour {2_coll} adds the characteristic tangy profile typical of this dish. -->
+    <FlavorText_Ingredients_Pancit.description>フィリピン料理の様々な伝統的麺料理を指す総称。このパンシットは{0_coll}と様々な野菜を炒めた{1_adj}麺を使用。酸味のある{2_coll}のソースがこの料理特有の爽やかな風味を加えている。</FlavorText_Ingredients_Pancit.description>
+
+    <!-- EN: {0_adj} pancit bihon -->
+    <FlavorText_Ingredients_PancitBihon.label>{0_adj}パンシット・ビホン</FlavorText_Ingredients_PancitBihon.label>
+    <!-- EN: a general term referring to various traditional noodle dishes in Filipino cuisine made with thin {2_adj} noodles. This pancit bihon consists of {0_coll} stir fried with various vegetables. A sauce of sour {2_coll} adds the characteristic tangy profile typical of this dish. -->
+    <FlavorText_Ingredients_PancitBihon.description>細い{2_adj}麺を使ったフィリピンの伝統的麺料理の総称。このパンシット・ビホンは{0_coll}と様々な野菜を炒め合わせたもの。酸味のある{2_coll}のソースがこの料理特有の爽やかな風味を加えている。</FlavorText_Ingredients_PancitBihon.description>
+
+    <!-- EN: {0_adj} pancit canton -->
+    <FlavorText_Ingredients_PancitCanton.label>{0_adj}パンシット・カントン</FlavorText_Ingredients_PancitCanton.label>
+    <!-- EN: a general term referring to various traditional noodle dishes in Filipino cuisine made with thick {1_adj} noodles. This pancit canton consists of {0_coll} stir fried with various vegetables. A sauce of sour {2_coll} adds the characteristic tangy profile typical of this dish. -->
+    <FlavorText_Ingredients_PancitCanton.description>太い{1_adj}麺を使ったフィリピンの伝統的麺料理の総称。このパンシット・カントンは{0_coll}と様々な野菜を炒め合わせたもの。酸味のある{2_coll}のソースがこの料理特有の爽やかな風味を加えている。</FlavorText_Ingredients_PancitCanton.description>
+
+    <!-- EN: {0_adj} paratha -->
+    <FlavorText_Ingredients_Paratha.label>{0_adj}パラタ</FlavorText_Ingredients_Paratha.label>
+    <!-- EN: a popular flaky flatbread in India made by layering {2_adj} dough with clarified butter. This paratha is stuffed with spiced {0_coll}. -->
+    <FlavorText_Ingredients_Paratha.description>インドで人気の薄焼きパン。{2_adj}生地にギーを重ね塗りして作る。このパラタにはスパイスを効かせた{0_coll}が詰まっている。</FlavorText_Ingredients_Paratha.description>
+
+    <!-- EN: {2_adj} patina -->
+    <FlavorText_Ingredients_Patina.label>{2_adj}パティナ</FlavorText_Ingredients_Patina.label>
+    <!-- EN: a catchall term for various Roman-era dishes cooked in a large pan. This particular iteration is comprised of {2_coll} cooked with {1_coll} in its own juices, held together with a binder made of {0_coll}. -->
+    <FlavorText_Ingredients_Patina.description>大きなフライパンで調理する様々なローマ時代の料理の総称。この料理は{2_coll}を{1_coll}と共に自身の汁で煮て、{0_coll}で作ったつなぎでまとめたもの。</FlavorText_Ingredients_Patina.description>
+
+    <!-- EN: {0_adj} phở -->
+    <FlavorText_Ingredients_Ph.label>{0_adj}フォー</FlavorText_Ingredients_Ph.label>
+    <!-- EN: a well-spiced bowl of stock made from {1_adj} bones and scraps, served with {2_adj} noodles, {0_coll}, and herbs. -->
+    <FlavorText_Ingredients_Ph.description>{1_adj}の骨と切れ端から取ったスパイスたっぷりのスープ。{2_adj}麺、{0_coll}、ハーブと共に供される。</FlavorText_Ingredients_Ph.description>
+
+    <!-- EN: {0_adj} pickle -->
+    <FlavorText_Ingredients_Pickle.label>{0_adj}ピクルス</FlavorText_Ingredients_Pickle.label>
+    <!-- EN: whole {0_plur} quckly pickled in a brine of vinegar and spices. -->
+    <FlavorText_Ingredients_Pickle.description>{0_plur}を丸ごと酢とスパイスのブラインで素早く漬けたもの。</FlavorText_Ingredients_Pickle.description>
+
+    <!-- EN: {1_adj} pide -->
+    <FlavorText_Ingredients_Pide.label>{1_adj}ピデ</FlavorText_Ingredients_Pide.label>
+    <!-- EN: a Turkish boat-shaped flatbread of {0_adj} flour with an oval depression in the center which is filled with {1_coll}. -->
+    <FlavorText_Ingredients_Pide.description>{0_adj}小麦粉で作るボート型のトルコのフラットブレッド。中央の楕円形のくぼみに{1_coll}を詰める。</FlavorText_Ingredients_Pide.description>
+
+    <!-- EN: {0_adj} pie -->
+    <FlavorText_Ingredients_Pie.label>{0_adj}パイ</FlavorText_Ingredients_Pie.label>
+    <!-- EN: a pie made with a filling of sweetened {0_coll} with a {1_adj} pastry crust. -->
+    <FlavorText_Ingredients_Pie.description>甘みをつけた{0_coll}を詰め、{1_adj}パイ生地で包んだパイ。</FlavorText_Ingredients_Pie.description>
+
+    <!-- EN: {0_adj} pierogi -->
+    <FlavorText_Ingredients_Pierogi.label>{0_adj}ピエロギ</FlavorText_Ingredients_Pierogi.label>
+    <!-- EN: polish filled dumplings made by wrapping unleavened {2_adj} dough around a filling of {0_coll} and cooked in boiling water. These pierogi are served with sour cream. -->
+    <FlavorText_Ingredients_Pierogi.description>{0_coll}の具を無発酵の{2_adj}生地で包んで沸騰したお湯で茹でたポーランドの詰め物入り餃子。このピエロギはサワークリームと共に供される。</FlavorText_Ingredients_Pierogi.description>
+
+    <!-- EN: {0_adj} pilaf -->
+    <FlavorText_Ingredients_Pilaf.label>{0_adj}ピラフ</FlavorText_Ingredients_Pilaf.label>
+    <!-- EN: a dish found across the world distinguished by fluffy {2_sing} grains made by boiling them in {0_adj} broth. This pilaf is served with caramelized {1_coll}. -->
+    <FlavorText_Ingredients_Pilaf.description>{0_adj}ブロスで炊いたふっくらとした{2_sing}が特徴の世界各地で食べられる料理。このピラフはキャラメライズした{1_coll}と共に供される。</FlavorText_Ingredients_Pilaf.description>
+
+    <!-- EN: {0_adj} {1_adj} stir fry -->
+    <FlavorText_Ingredients_PlantFoodRaw_StirFry.label>{0_adj}{1_adj}炒め</FlavorText_Ingredients_PlantFoodRaw_StirFry.label>
+    <!-- EN: a mix of {0_coll} and {1_coll}, chopped up small and added to a wok in order of cooking time. High heat preserves vitamins and enhances flavor, but the dish must be stirred constantly to avoid burning. -->
+    <FlavorText_Ingredients_PlantFoodRaw_StirFry.description>{0_coll}と{1_coll}を細かく刻み、火の通り具合に合わせて順に中華鍋へ投入。強火でビタミンを逃さず風味を引き出すが、焦がさないよう常にかき混ぜ続けなければならない。</FlavorText_Ingredients_PlantFoodRaw_StirFry.description>
+
+    <!-- EN: {0_adj} poke bowl -->
+    <FlavorText_Ingredients_PokeBowl.label>{0_adj}ポケボウル</FlavorText_Ingredients_PokeBowl.label>
+    <!-- EN: diced {0_coll} and {1_coll} tossed with {2_coll}. Originating in Japan and made with raw fish, poke spread across the world and assumed a wide variety of derivations. -->
+    <FlavorText_Ingredients_PokeBowl.description>ダイスに切った{0_coll}と{1_coll}を{2_coll}と和えたもの。日本発祥で生魚を使うポケは世界に広まり、多様なバリエーションが生まれた。</FlavorText_Ingredients_PokeBowl.description>
+
+    <!-- EN: {0_adj} popcorn -->
+    <FlavorText_Ingredients_Popcorn.label>{0_adj}ポップコーン</FlavorText_Ingredients_Popcorn.label>
+    <!-- EN: popcorn that has been coated in {0_adj} powder and a fine spice mixture. -->
+    <FlavorText_Ingredients_Popcorn.description>{0_adj}パウダーと細かいスパイスミックスをまぶしたポップコーン。</FlavorText_Ingredients_Popcorn.description>
+
+    <!-- EN: {0_adj} pottage -->
+    <FlavorText_Ingredients_Pottage.label>{0_adj}ポタージュ</FlavorText_Ingredients_Pottage.label>
+    <!-- EN: a thick stew consisting of {0_coll} and {1_coll}, those easily available to peasants. It could be kept over the fire for a period of days, during which time some of it could be eaten, and more ingredients added. This pottage is enriched with chunks of {2_coll}. -->
+    <FlavorText_Ingredients_Pottage.description>農民が手に入れやすい{0_coll}と{1_coll}で作る濃いシチュー。数日間火にかけ続けて一部を食べながら、その都度食材を足していくことができた。このポタージュには{2_coll}の角切りを加えて風味を豊かにしている。</FlavorText_Ingredients_Pottage.description>
+
+    <!-- EN: {0_adj} power bar -->
+    <FlavorText_Ingredients_PowerBar.label>{0_adj}パワーバー</FlavorText_Ingredients_PowerBar.label>
+    <!-- EN: a "healthy" snack in bar form, made of chopped {0_coll} mixed with {1_adj} powder and chunks of {2_coll}. -->
+    <FlavorText_Ingredients_PowerBar.description>刻んだ{0_coll}に{1_adj}パウダーと{2_coll}の角切りを混ぜ合わせたバー状の「ヘルシー」なスナック。</FlavorText_Ingredients_PowerBar.description>
+
+    <!-- EN: {0_adj} pudding -->
+    <FlavorText_Ingredients_Pudding.label>{0_adj}プディング</FlavorText_Ingredients_Pudding.label>
+    <!-- EN: {0_coll} and {1_coll} combined into a batter and steamed. Best eaten with a spoon. -->
+    <FlavorText_Ingredients_Pudding.description>{0_coll}と{1_coll}を合わせて生地にして蒸したもの。スプーンで食べるのが最適。</FlavorText_Ingredients_Pudding.description>
+
+    <!-- EN: {0_adj} quiche -->
+    <FlavorText_Ingredients_Quiche.label>{0_adj}キッシュ</FlavorText_Ingredients_Quiche.label>
+    <!-- EN: a French tart consisting of a {2_adj} pastry crust filled with savoury custard and pieces of {0_sing}. -->
+    <FlavorText_Ingredients_Quiche.description>{2_adj}パイ生地に塩味のカスタードと{0_sing}の切り身を詰めたフランスのタルト。</FlavorText_Ingredients_Quiche.description>
+
+    <!-- EN: {0_adj} ragout -->
+    <FlavorText_Ingredients_Ragout.label>{0_adj}ラグー</FlavorText_Ingredients_Ragout.label>
+    <!-- EN: a French stew of {0_coll} and {1_coll} slow-cooked over low heat and served as a main course. -->
+    <FlavorText_Ingredients_Ragout.description>{0_coll}と{1_coll}を弱火でじっくり煮込んだフランスのシチュー。メインコースとして供される。</FlavorText_Ingredients_Ragout.description>
+</LanguageData>

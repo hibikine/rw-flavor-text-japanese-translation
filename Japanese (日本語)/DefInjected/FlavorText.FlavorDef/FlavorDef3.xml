@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: {0_adj} risotto -->
+    <FlavorText_Ingredients_Risotto.label>{0_adj}リゾット</FlavorText_Ingredients_Risotto.label>
+    <!-- EN: {1_coll} cooked in a {0_adj} broth until it reaches a creamy consistency. Often finished with butter or parmesan cheese. -->
+    <FlavorText_Ingredients_Risotto.description>{1_coll}を{0_adj}ブロスでクリーミーな状態になるまで煮込んだ料理。バターやパルメザンチーズで仕上げることが多い。</FlavorText_Ingredients_Risotto.description>
+
+    <!-- EN: {0_adj} roast -->
+    <FlavorText_Ingredients_Roast.label>{0_adj}ロースト</FlavorText_Ingredients_Roast.label>
+    <!-- EN: {0_coll} topped with {1_coll} and bits of {2_coll}, grilled over an open flame until tender. -->
+    <FlavorText_Ingredients_Roast.description>{0_coll}の上に{1_coll}と{2_coll}の切れ端をのせ、直火で柔らかくなるまで焼いた料理。</FlavorText_Ingredients_Roast.description>
+
+    <!-- EN: {0_adj} roll -->
+    <FlavorText_Ingredients_Roll.label>{0_adj}ロール</FlavorText_Ingredients_Roll.label>
+    <!-- EN: a thin pancake of {0_coll} rolled up and eaten with the hands. -->
+    <FlavorText_Ingredients_Roll.description>{0_coll}で作った薄いパンケーキを巻いて手で食べる料理。</FlavorText_Ingredients_Roll.description>
+
+    <!-- EN: {0_adj} salad -->
+    <FlavorText_Ingredients_Salad.label>{0_adj}サラダ</FlavorText_Ingredients_Salad.label>
+    <!-- EN: a bowl of diced {0_coll} and {1_coll} tossed in a simple dressing. -->
+    <FlavorText_Ingredients_Salad.description>さいの目切りにした{0_coll}と{1_coll}をシンプルなドレッシングで和えたサラダ。</FlavorText_Ingredients_Salad.description>
+
+    <!-- EN: {0_adj} salad -->
+    <FlavorText_Ingredients_Salad_2.label>{0_adj}サラダ</FlavorText_Ingredients_Salad_2.label>
+    <!-- EN: a cold salad from American cuisine, made by mixing shredded {1_coll} with a dressing based on mayonnaise along with {0_coll}. -->
+    <FlavorText_Ingredients_Salad_2.description>アメリカ料理のコールドサラダ。千切りにした{1_coll}と{0_coll}をマヨネーズベースのドレッシングで和えたもの。</FlavorText_Ingredients_Salad_2.description>
+
+    <!-- EN: {0_adj} samosas -->
+    <FlavorText_Ingredients_Samosas.label>{0_adj}サモサ</FlavorText_Ingredients_Samosas.label>
+    <!-- EN: a fried South and West Asian snack {2_adj} pastry with a savory filling of minced {1_coll} flavored with {0_coll}. -->
+    <FlavorText_Ingredients_Samosas.description>南アジア・西アジアの揚げ物スナック。{2_adj}生地に{0_coll}で風味付けした刻んだ{1_coll}を詰めたペイストリー。</FlavorText_Ingredients_Samosas.description>
+
+    <!-- EN: {0_adj} shaved ice -->
+    <FlavorText_Ingredients_ShavedIce.label>{0_adj}かき氷</FlavorText_Ingredients_ShavedIce.label>
+    <!-- EN: powdery shaved ice sweetened and topped with {0_adj} extract. -->
+    <FlavorText_Ingredients_ShavedIce.description>きめ細かく削った氷に甘みをつけ、{0_adj}エキスをかけたもの。</FlavorText_Ingredients_ShavedIce.description>
+
+    <!-- EN: {0_adj} smoothie -->
+    <FlavorText_Ingredients_Smoothie.label>{0_adj}スムージー</FlavorText_Ingredients_Smoothie.label>
+    <!-- EN: a blend of {0_coll}, {1_coll}, and {2_coll}. -->
+    <FlavorText_Ingredients_Smoothie.description>{0_coll}、{1_coll}、{2_coll}をブレンドしたもの。</FlavorText_Ingredients_Smoothie.description>
+
+    <!-- EN: {0_adj} spaghetti -->
+    <FlavorText_Ingredients_Spaghetti.label>{0_adj}スパゲッティ</FlavorText_Ingredients_Spaghetti.label>
+    <!-- EN: noodles made out of ground {0_coll} tossed with {1_coll} and served topped with a dressing of {2_adj} puree. -->
+    <FlavorText_Ingredients_Spaghetti.description>挽いた{0_coll}で作った麺を{1_coll}と和え、{2_adj}ピューレのドレッシングをかけて提供する料理。</FlavorText_Ingredients_Spaghetti.description>
+
+    <!-- EN: {0_adj} stuffed {1_coll} -->
+    <FlavorText_Ingredients_Stuffed_Fungus.label>{0_adj}詰め{1_coll}</FlavorText_Ingredients_Stuffed_Fungus.label>
+    <!-- EN: large {1_coll}, with the stems removed and {0_coll} stuffed into the caps. -->
+    <FlavorText_Ingredients_Stuffed_Fungus.description>大きな{1_coll}の軸を取り除き、傘の部分に{0_coll}を詰めた料理。</FlavorText_Ingredients_Stuffed_Fungus.description>
+
+    <!-- EN: {1_adj} szalot -->
+    <FlavorText_Ingredients_Szalot.label>{1_adj}シャロット</FlavorText_Ingredients_Szalot.label>
+    <!-- EN: a hearty {2_adj} salad with {1_coll} and {0_coll}, originating from the Selesian area of Poland. -->
+    <FlavorText_Ingredients_Szalot.description>ポーランドのシレジア地方発祥の、{1_coll}と{0_coll}を使ったボリュームたっぷりの{2_adj}サラダ。</FlavorText_Ingredients_Szalot.description>
+
+    <!-- EN: {0_adj} tacos -->
+    <FlavorText_Ingredients_Tacos.label>{0_adj}タコス</FlavorText_Ingredients_Tacos.label>
+    <!-- EN: a spiced mix of {0_coll} eaten inside a folded {1_adj} tortilla. -->
+    <FlavorText_Ingredients_Tacos.description>スパイスで味付けした{0_coll}を{1_adj}トルティーヤで包んで食べる料理。</FlavorText_Ingredients_Tacos.description>
+
+    <!-- EN: {0_adj} tart -->
+    <FlavorText_Ingredients_Tart.label>{0_adj}タルト</FlavorText_Ingredients_Tart.label>
+    <!-- EN: an open-top shortcrust pastry filled with {0_coll} and baked in the oven. -->
+    <FlavorText_Ingredients_Tart.description>{0_coll}を詰めてオーブンで焼いた、上蓋のないショートクラスト生地のタルト。</FlavorText_Ingredients_Tart.description>
+
+    <!-- EN: {0_adj} tempura -->
+    <FlavorText_Ingredients_Tempura.label>{0_adj}天ぷら</FlavorText_Ingredients_Tempura.label>
+    <!-- EN: Japanese deep-fried {0_coll} coated in a thin {1_adj} batter. -->
+    <FlavorText_Ingredients_Tempura.description>薄い{1_adj}衣をまとわせた{0_coll}を揚げた日本料理。</FlavorText_Ingredients_Tempura.description>
+
+    <!-- EN: {2_adj} thukpa -->
+    <FlavorText_Ingredients_Thukpa.label>{2_adj}トゥクパ</FlavorText_Ingredients_Thukpa.label>
+    <!-- EN: a Tibetan soup of {0_adj} noodles served in {2_adj} broth with {1_coll} and various vegetables. Ginger and garlic form the key aromatics, and spices such as cumin, turmeric, and chili powder may be added. -->
+    <FlavorText_Ingredients_Thukpa.description>{0_adj}麺を{2_adj}ブロスに入れ、{1_coll}と様々な野菜を添えたチベットのスープ。生姜とニンニクが主な香味野菜で、クミン、ターメリック、チリパウダーなどのスパイスが加えられることもある。</FlavorText_Ingredients_Thukpa.description>
+
+    <!-- EN: {0_adj} tikka masala -->
+    <FlavorText_Ingredients_TikkaMasala.label>{0_adj}ティッカマサラ</FlavorText_Ingredients_TikkaMasala.label>
+    <!-- EN: a dish consisting of roasted marinated {0_adj} chunks in a sauce of yogurt and {2_coll}. -->
+    <FlavorText_Ingredients_TikkaMasala.description>マリネした{0_adj}の塊を焼き、ヨーグルトと{2_coll}のソースで煮込んだ料理。</FlavorText_Ingredients_TikkaMasala.description>
+
+    <!-- EN: {0_adj} tong sui -->
+    <FlavorText_Ingredients_TongSui.label>{0_adj}糖水</FlavorText_Ingredients_TongSui.label>
+    <!-- EN: a sweetened {0_adj} soup served cold. -->
+    <FlavorText_Ingredients_TongSui.description>甘みをつけた{0_adj}のスープを冷やして提供するもの。</FlavorText_Ingredients_TongSui.description>
+
+    <!-- EN: {0_coll} with {1_adj} chutney -->
+    <FlavorText_Ingredients_With_Fruit_Chutney.label>{1_adj}チャツネ添え{0_coll}</FlavorText_Ingredients_With_Fruit_Chutney.label>
+    <!-- EN: sliced {0_coll} served with a bowl of {1_adj} chutney for dipping. -->
+    <FlavorText_Ingredients_With_Fruit_Chutney.description>スライスした{0_coll}に{1_adj}チャツネを添えてディップして食べる料理。</FlavorText_Ingredients_With_Fruit_Chutney.description>
+
+    <!-- EN: {0_coll} with {1_adj} dip -->
+    <FlavorText_Ingredients_With_Ingredients_Dip.label>{1_adj}ディップ添え{0_coll}</FlavorText_Ingredients_With_Ingredients_Dip.label>
+    <!-- EN: sliced {0_coll} arranged artistically around a central bowl of {1_adj} dip. -->
+    <FlavorText_Ingredients_With_Ingredients_Dip.description>スライスした{0_coll}を{1_adj}ディップの周りに芸術的に並べた料理。</FlavorText_Ingredients_With_Ingredients_Dip.description>
+
+    <!-- EN: {0_coll} with {1_adj} noodles -->
+    <FlavorText_Ingredients_With_Ingredients_Noodles.label>{1_adj}麺添え{0_coll}</FlavorText_Ingredients_With_Ingredients_Noodles.label>
+    <!-- EN: twisted {1_adj} noodles served in a fine sauce made out of boiled {0_coll}. -->
+    <FlavorText_Ingredients_With_Ingredients_Noodles.description>茹でた{0_coll}で作った上品なソースに{1_adj}の縒り麺を絡めた料理。</FlavorText_Ingredients_With_Ingredients_Noodles.description>
+
+    <!-- EN: {0_adj} wrap -->
+    <FlavorText_Ingredients_Wrap.label>{0_adj}ラップ</FlavorText_Ingredients_Wrap.label>
+    <!-- EN: fried {0_coll} wrapped up inside a thin tortilla made out of {1_coll}. -->
+    <FlavorText_Ingredients_Wrap.description>炒めた{0_coll}を{1_coll}で作った薄いトルティーヤで包んだ料理。</FlavorText_Ingredients_Wrap.description>
+
+    <!-- EN: {0_adj} zongzi -->
+    <FlavorText_Ingredients_Zongzi.label>{0_adj}ちまき</FlavorText_Ingredients_Zongzi.label>
+    <!-- EN: a traditional Chinese dumpling made of sticky {1_coll} wrapped around a {0_coll} filling. -->
+    <FlavorText_Ingredients_Zongzi.description>もち状の{1_coll}で{0_coll}の具を包んだ中国の伝統的な餃子。</FlavorText_Ingredients_Zongzi.description>
+
+    <!-- EN: {0_sing}-coated {1_adj} strips -->
+    <FlavorText_Ingredients-Coated_Ingredients_Strips.label>{0_sing}をまぶした{1_adj}ストリップ</FlavorText_Ingredients-Coated_Ingredients_Strips.label>
+    <!-- EN: strips of {1_coll} coated in crumbled {0_coll} and deep-fried. -->
+    <FlavorText_Ingredients-Coated_Ingredients_Strips.description>{1_coll}のストリップに砕いた{0_coll}をまぶして揚げたもの。</FlavorText_Ingredients-Coated_Ingredients_Strips.description>
+
+    <!-- EN: {0_sing}-coated {1_coll} -->
+    <FlavorText_Ingredients-Coated_LeafyVeg.label>{0_sing}をまぶした{1_coll}</FlavorText_Ingredients-Coated_LeafyVeg.label>
+    <!-- EN: delicate leaves of {1_coll} coated in a shell of quick-hardening {0_adj} paste. A simple and portable snack. -->
+    <FlavorText_Ingredients-Coated_LeafyVeg.description>{1_coll}の繊細な葉に素早く固まる{0_adj}ペーストをコーティングしたもの。シンプルで持ち運びやすいスナック。</FlavorText_Ingredients-Coated_LeafyVeg.description>
+
+    <!-- EN: instant {0_adj} ramen -->
+    <FlavorText_Instant_Ingredients_Ramen.label>インスタント{0_adj}ラーメン</FlavorText_Instant_Ingredients_Ramen.label>
+    <!-- EN: Japanese {1_adj} noodles boiled in alkaline water, then freeze-dried to be later reconsistuted for a quick snack. This instant ramen comes with a packet of {0_adj} powder for additional flavor. -->
+    <FlavorText_Instant_Ingredients_Ramen.description>アルカリ水で茹でた後にフリーズドライ加工し、手軽に食べられるよう後で戻す日本の{1_adj}麺。このインスタントラーメンには風味を加える{0_adj}粉末のパケットが付属している。</FlavorText_Instant_Ingredients_Ramen.description>
+
+    <!-- EN: irio -->
+    <FlavorText_Irio.label>イリオ</FlavorText_Irio.label>
+    <!-- EN: a Kenyan dish of mashed {2_coll}, {0_coll}, and {1_coll}. -->
+    <FlavorText_Irio.description>{2_coll}、{0_coll}、{1_coll}を潰して作るケニアの料理。</FlavorText_Irio.description>
+
+    <!-- EN: Irish stew -->
+    <FlavorText_IrishStew.label>アイリッシュシチュー</FlavorText_IrishStew.label>
+    <!-- EN: a stew from Old Earth Ireland, made with chunks of {0_coll} and {1_coll}, various vegetables, and parsley. Irish stew is simmered slowly for up to 2 hours, traditionally on an open fire. -->
+    <FlavorText_IrishStew.description>旧地球アイルランドのシチュー。{0_coll}と{1_coll}の塊、各種野菜、パセリで作られる。伝統的に直火でじっくり2時間煮込む。</FlavorText_IrishStew.description>
+
+    <!-- EN: islak burger -->
+    <FlavorText_IslakBurger.label>イスラクバーガー</FlavorText_IslakBurger.label>
+    <!-- EN: a popular Turkish burger consisting of a patty of ground {1_coll} that has been soaked in a {2_coll} and garlic sauce before being grilled. Served atop a {0_adj} bun. -->
+    <FlavorText_IslakBurger.description>トルコで人気のバーガー。挽いた{1_coll}のパティを{2_coll}とニンニクのソースに漬け込んでから焼き、{0_adj}バンズの上にのせたもの。</FlavorText_IslakBurger.description>
+
+    <!-- EN: jambalaya -->
+    <FlavorText_Jambalaya.label>ジャンバラヤ</FlavorText_Jambalaya.label>
+    <!-- EN: a savory rice dish that developed in the U.S. fusing together African, Spanish, and French influences, consisting mainly of {0_coll} and {2_coll} mixed with {1_coll} and spices. -->
+    <FlavorText_Jambalaya.description>アフリカ・スペイン・フランスの影響が融合してアメリカで発展した米料理。主に{0_coll}と{2_coll}を{1_coll}とスパイスで炒め合わせたもの。</FlavorText_Jambalaya.description>
+
+    <!-- EN: Jammy Dodgers -->
+    <FlavorText_JammyDodgers.label>ジャミードジャーズ</FlavorText_JammyDodgers.label>
+    <!-- EN: a classic British cookie made with two {0_adj} shortbread cookies sandwiching a {1_adj} jam filling. -->
+    <FlavorText_JammyDodgers.description>二枚の{0_adj}ショートブレッドクッキーで{1_adj}ジャムを挟んだイギリスの定番クッキー。</FlavorText_JammyDodgers.description>
+
+    <!-- EN: Janssons frestelse -->
+    <FlavorText_JanssonsFrestelse.label>ヤンソンの誘惑</FlavorText_JanssonsFrestelse.label>
+    <!-- EN: a traditional Swedish casserole made of {2_coll}, {1_coll}, pickled {0_coll}, bread crumbs and cream. -->
+    <FlavorText_JanssonsFrestelse.description>{2_coll}、{1_coll}、ピクルスにした{0_coll}、パン粉、クリームで作るスウェーデンの伝統的なキャセロール。</FlavorText_JanssonsFrestelse.description>
+
+    <!-- EN: Japanese hamburger steak -->
+    <FlavorText_JapaneseHamburgerSteak.label>ハンバーグステーキ</FlavorText_JapaneseHamburgerSteak.label>
+    <!-- EN: a Japanese variation of hamburger steak. Ground {0_coll} and {1_coll} are mixed together and grilled, then topped with a savory gravy. -->
+    <FlavorText_JapaneseHamburgerSteak.description>ハンバーグステーキの日本式アレンジ。挽いた{0_coll}と{1_coll}を混ぜ合わせて焼き、旨味たっぷりのグレービーソースをかけたもの。</FlavorText_JapaneseHamburgerSteak.description>
+
+    <!-- EN: jellied {0_coll} -->
+    <FlavorText_Jellied_AnimalProductRaw.label>ゼリー寄せ{0_coll}</FlavorText_Jellied_AnimalProductRaw.label>
+    <!-- EN: {0_plur} congealed and molded together into an appealing shape. -->
+    <FlavorText_Jellied_AnimalProductRaw.description>{0_plur}を固めて魅力的な形に成形したもの。</FlavorText_Jellied_AnimalProductRaw.description>
+
+    <!-- EN: jelly fungus -->
+    <FlavorText_JellyFungus.label>ゼリーきのこ</FlavorText_JellyFungus.label>
+    <!-- EN: a core of gelatinous {0_coll} holding together an artistic arrangement of {1_sing} arms. Prone to dropping bits of jelly {0_coll} on the floor when eating. -->
+    <FlavorText_JellyFungus.description>ゼラチン質の{0_coll}を芯として{1_sing}の腕を芸術的に並べた料理。食べる際にゼリー状の{0_coll}が床に落ちやすい。</FlavorText_JellyFungus.description>
+
+    <!-- EN: jerk {0_coll} -->
+    <FlavorText_Jerk_MeatRaw.label>ジャーク{0_coll}</FlavorText_Jerk_MeatRaw.label>
+    <!-- EN: an extremely spicy Jamaican dish made by grilling {0_coll} that has been soaked in a marinade that uses hot {1_coll}, {2_coll}, and other spices. -->
+    <FlavorText_Jerk_MeatRaw.description>辛口の{1_coll}、{2_coll}などのスパイスで作ったマリネに漬け込んだ{0_coll}を焼いた、極めて辛いジャマイカ料理。</FlavorText_Jerk_MeatRaw.description>
+
+    <!-- EN: Jerusalem bagels -->
+    <FlavorText_JerusalemBagels.label>エルサレムベーグル</FlavorText_JerusalemBagels.label>
+    <!-- EN: a derivation of ka'ak bagels found in Jerusalem of Old Earth, made into ring shapes, coated with a generous layer of {1_coll} that has been sweetened with {2_coll}, and baked rather than boiled to create a light and crusty bread. Popular toppings include za'atar spice, olive oil, labneh yogurt, hummus, or cheese. -->
+    <FlavorText_JerusalemBagels.description>旧地球エルサレムで見られるカアクベーグルの派生形。リング状に成形し、{2_coll}で甘みをつけた{1_coll}をたっぷりコーティングして、茹でずに焼くことで軽くサクサクのパンに仕上げる。ザアタルスパイス、オリーブオイル、ラブネヨーグルト、フムス、チーズなどがよく使われるトッピング。</FlavorText_JerusalemBagels.description>
+
+    <!-- EN: jeungpyeon -->
+    <FlavorText_Jeungpyeon.label>蒸餅（チュンピョン）</FlavorText_Jeungpyeon.label>
+    <!-- EN: a type of Korean tteok {0_adj} cake, distinguished by a dough made with {1_adj} wine which is then steamed. -->
+    <FlavorText_Jeungpyeon.description>{1_adj}酒で作った生地を蒸すことが特徴の、韓国の{0_adj}トック菓子の一種。</FlavorText_Jeungpyeon.description>
+
+    <!-- EN: jjim -->
+    <FlavorText_Jjim.label>チム</FlavorText_Jjim.label>
+    <!-- EN: a wide variety of Korean dishes made by steaming or boiling {0_coll} in a {1_adj} soup with chunks of {2_coll}. -->
+    <FlavorText_Jjim.description>{0_coll}を{2_coll}の塊と一緒に{1_adj}スープで蒸したり煮たりする、多種多様な韓国料理。</FlavorText_Jjim.description>
+
+    <!-- EN: Jollof rice -->
+    <FlavorText_JollofRice.label>ジョロフライス</FlavorText_JollofRice.label>
+    <!-- EN: a rice dish from West Africa. The dish is typically made with {0_coll}, {1_coll}, chilis, onions, spices, and sometimes other vegetables and/or meat in a single pot. -->
+    <FlavorText_JollofRice.description>西アフリカの米料理。一つの鍋で{0_coll}、{1_coll}、チリ、玉ねぎ、スパイス、そして時には他の野菜や肉を加えて作る。</FlavorText_JollofRice.description>
+
+    <!-- EN: jumeok-bap -->
+    <FlavorText_Jumeok-Bap.label>주먹밥</FlavorText_Jumeok-Bap.label>
+    <!-- EN: translating to "fist rice", jumeok-bap originate from Korean cuisine and are commonly found in packed meals. Short-grain {1_coll} is fried in a pan with a sweet soy sauce, then stirred with finely diced {0_coll} and squeezed in the fist into balls. They may be eaten as-is or coated with sesame seeds or seaweed flakes. -->
+    <FlavorText_Jumeok-Bap.description>「握り飯」を意味する韓国料理で、弁当によく入っている。短粒の{1_coll}を甘い醤油で炒め、細かく刻んだ{0_coll}と混ぜて握り飯にしたもの。そのまま食べるほか、ごまや海苔フレークをまぶすこともある。</FlavorText_Jumeok-Bap.description>
+
+    <!-- EN: ka'ak -->
+    <FlavorText_Kaak.label>カアク</FlavorText_Kaak.label>
+    <!-- EN: a type of bagel produced throughout the Middle East of Old Earth, distinguished by the use of fermented {2_coll} batter as a leavening agent. They are formed into a ring shape and baked rather than boiled, then coated with a generous layer of {1_coll}. Popular toppings include za'atar spice, cheese, labneh yogurt, eggs, falafel, or date paste. -->
+    <FlavorText_Kaak.description>旧地球中東全域で作られるベーグルの一種。発酵させた{2_coll}生地を膨張剤として使うのが特徴。リング状に成形して茹でずに焼き、{1_coll}をたっぷりコーティングする。ザアタルスパイス、チーズ、ラブネヨーグルト、卵、ファラフェル、デーツペーストなどがよく使われるトッピング。</FlavorText_Kaak.description>
+
+    <!-- EN: kabak tatlısı -->
+    <FlavorText_KabakTatlisi.label>カバクタトゥルス</FlavorText_KabakTatlisi.label>
+    <!-- EN: a dessert of Old Earth Turkish origin, made by baking {0_coll} with {1_coll} until it softens in its own juices. It is then topped with {2_coll} and cinnamon sticks or cloves. -->
+    <FlavorText_KabakTatlisi.description>旧地球トルコ起源のデザート。{0_coll}と{1_coll}を自身の汁気で柔らかくなるまでオーブンで焼いたもの。仕上げに{2_coll}とシナモンスティックまたはクローブをのせる。</FlavorText_KabakTatlisi.description>
+
+    <!-- EN: kalamar tava -->
+    <FlavorText_KalamarTava.label>カラマルタヴァ</FlavorText_KalamarTava.label>
+    <!-- EN: a Turkish street food of battered and deep-fried {0_coll} rings. -->
+    <FlavorText_KalamarTava.description>{0_coll}のリングに衣をつけて揚げたトルコのストリートフード。</FlavorText_KalamarTava.description>
+
+    <!-- EN: kalops -->
+    <FlavorText_Kalops.label>カロプス</FlavorText_Kalops.label>
+    <!-- EN: a hearty {0_adj} stew from the Old Earth country of Sweden, spiced with bay leaf and allspice, and stewed with {1_coll} until it is thick and rich. -->
+    <FlavorText_Kalops.description>旧地球スウェーデン発祥の{0_adj}の具だくさんシチュー。ローリエとオールスパイスで味付けし、{1_coll}とともにとろみが出るまで煮込む。</FlavorText_Kalops.description>
+
+    <!-- EN: kalops -->
+    <FlavorText_Kalops_2.label>カロプス</FlavorText_Kalops_2.label>
+    <!-- EN: a hearty {0_adj} stew from the Old Earth country of Sweden, spiced with bay leaf and allspice, and stewed with {1_coll} and {2_coll} until it is thick and rich. -->
+    <FlavorText_Kalops_2.description>旧地球スウェーデン発祥の{0_adj}の具だくさんシチュー。ローリエとオールスパイスで味付けし、{1_coll}と{2_coll}をとろみが出るまで煮込む。</FlavorText_Kalops_2.description>
+
+    <!-- EN: kastane -->
+    <FlavorText_Kastane.label>カスタネ</FlavorText_Kastane.label>
+    <!-- EN: {0_coll} freshly roasted over a grill. -->
+    <FlavorText_Kastane.description>グリルで焼きたての{0_coll}。</FlavorText_Kastane.description>
+
+    <!-- EN: {0_adj} salad -->
+    <FlavorText_Kelp_Salad.label>{0_adj}サラダ</FlavorText_Kelp_Salad.label>
+    <!-- EN: a Japanese salad made of {0_coll} cut into slivers and marinated in a {1_adj} dressing. -->
+    <FlavorText_Kelp_Salad.description>{0_coll}を細切りにして{1_adj}ドレッシングに漬け込んだ日本のサラダ。</FlavorText_Kelp_Salad.description>
+
+    <!-- EN: kettle corn -->
+    <FlavorText_KettleCorn.label>ケトルコーン</FlavorText_KettleCorn.label>
+    <!-- EN: popcorn that has been coated with a thick caramel sauce and left to harden until crunchy and chewy. -->
+    <FlavorText_KettleCorn.description>ポップコーンに濃厚なキャラメルソースをコーティングして固め、サクサクもちもちに仕上げたもの。</FlavorText_KettleCorn.description>
+
+    <!-- EN: khabisa -->
+    <FlavorText_Khabisa.label>ハビサ</FlavorText_Khabisa.label>
+    <!-- EN: a Lebanese dessert with a jelly-like consistency which comes from the addition of aromatic mastic gum. {0_coll} and {2_adj} starch is dissolved in water and boiled until thick, then {1_coll}, orange blossom water, and grains of ground mastic gum are added. -->
+    <FlavorText_Khabisa.description>芳香性のマスティックガムを加えることでゼリー状の食感になるレバノンのデザート。{0_coll}と{2_adj}デンプンを水に溶かしてとろみがつくまで煮詰め、{1_coll}、オレンジブロッサムウォーター、挽いたマスティックガムを加える。</FlavorText_Khabisa.description>
+
+    <!-- EN: khanum krok -->
+    <FlavorText_KhanumKrok.label>カノムクロック</FlavorText_KhanumKrok.label>
+    <!-- EN: small {0_coll} and {1_coll} pancakes that are fried in a large griddle with divots for each pancake. Two batters are made, one savory and one sweetened with {2_coll} syrup. Each khanum krok is made by putting together a savory and sweet half to form a whole ball. -->
+    <FlavorText_KhanumKrok.description>くぼみのある大きな鉄板で焼く{0_coll}と{1_coll}の小さなパンケーキ。生地は二種類作り、一つは塩味、もう一つは{2_coll}シロップで甘くしたもの。塩味と甘口の半球を合わせて一つの球にする。</FlavorText_KhanumKrok.description>
+
+    <!-- EN: kheer -->
+    <FlavorText_Kheer.label>キール</FlavorText_Kheer.label>
+    <!-- EN: a pudding made by boiling {2_coll} in sweetened {0_coll}. -->
+    <FlavorText_Kheer.description>甘くした{0_coll}で{2_coll}を煮て作るプディング。</FlavorText_Kheer.description>
+
+    <!-- EN: khinkali -->
+    <FlavorText_Khinkali.label>ヒンカリ</FlavorText_Khinkali.label>
+    <!-- EN: dumplings from Georgian cuisine with a characteristic twisted knob shape, made with a {0_adj} wrapper. These khinkali are stuffed with coarsely chopped {1_coll}. Traditionally the knob of khinkali is only used as a handle and is discarded after eating the main body. -->
+    <FlavorText_Khinkali.description>特徴的なねじれたつまみ形が印象的なジョージア料理の餃子。{0_adj}の皮で作られる。このヒンカリには粗みじんにした{1_coll}が詰められている。伝統的にヒンカリのつまみは持ち手として使われ、本体を食べた後に捨てる。</FlavorText_Khinkali.description>
+
+    <!-- EN: khoresh karafs -->
+    <FlavorText_KhoreshKarafs.label>ホレシュ・カラフス</FlavorText_KhoreshKarafs.label>
+    <!-- EN: a traditional Iranian stew. The main part of this dish is comprised of {1_coll}, with the secondary ingredient here being {0_coll}. -->
+    <FlavorText_KhoreshKarafs.description>イランの伝統的なシチュー。この料理の主な食材は{1_coll}で、副食材は{0_coll}。</FlavorText_KhoreshKarafs.description>
+
+    <!-- EN: khua kling -->
+    <FlavorText_KhuaKling.label>クアクリン</FlavorText_KhuaKling.label>
+    <!-- EN: a Thai dry curry made of stir-fried minced {0_coll} with spices. -->
+    <FlavorText_KhuaKling.description>スパイスと一緒にひき肉にした{0_coll}を炒めたタイのドライカレー。</FlavorText_KhuaKling.description>
+
+    <!-- EN: kibbeh -->
+    <FlavorText_Kibbeh.label>キッベ</FlavorText_Kibbeh.label>
+    <!-- EN: a Middle-Eastern food made of grilled or boiled football-shaped dumplings of parboiled crushed {1_adj} kernels mixed with minced {0_coll}, and local herbs and spices. May be served boiled, grilled, deep-fried, or raw. -->
+    <FlavorText_Kibbeh.description>半茹でにして砕いた{1_adj}の粒に挽いた{0_coll}と地域のハーブやスパイスを混ぜ合わせて楕円形に成形した中東料理。茹でる、焼く、揚げる、生のまま食べる、などの調理法がある。</FlavorText_Kibbeh.description>
+
+    <!-- EN: kig ha farz -->
+    <FlavorText_KigHaFarz.label>キグ・ア・ファルズ</FlavorText_KigHaFarz.label>
+    <!-- EN: a cooked dish consisting of various meats simmered in a broth with a {2_adj} flour based pudding. -->
+    <FlavorText_KigHaFarz.description>様々な肉を{2_adj}小麦粉ベースのプディングとともにブロスで煮込んだ料理。</FlavorText_KigHaFarz.description>
+
+    <!-- EN: kimchi -->
+    <FlavorText_Kimchi.label>キムチ</FlavorText_Kimchi.label>
+    <!-- EN: a traditional Korean side dish consisting of salted and fermented {0_coll}, seasoned with {1_adj} powder. -->
+    <FlavorText_Kimchi.description>塩漬けにして発酵させた{0_coll}に{1_adj}粉をまぶした韓国の伝統的な副菜。</FlavorText_Kimchi.description>
+
+    <!-- EN: kısır -->
+    <FlavorText_Kisir.label>クスル</FlavorText_Kisir.label>
+    <!-- EN: a vibrant Turkish cold salad made with cracked parboiled {0_coll} grains, too which is added {1_adj} paste, sour {2_adj} molasses, and a variety of vegetables, commonly onion, garlic, cucumber, and small pickles. -->
+    <FlavorText_Kisir.description>半茹でにして砕いた{0_coll}の粒で作る色鮮やかなトルコのコールドサラダ。{1_adj}ペースト、酸っぱい{2_adj}モラセス、玉ねぎ・ニンニク・きゅうり・小さなピクルスなどの野菜を加える。</FlavorText_Kisir.description>
+
+    <!-- EN: knafeh -->
+    <FlavorText_Knafeh.label>クナーフェ</FlavorText_Knafeh.label>
+    <!-- EN: an Arab dessert made with thin fried noodles of {0_adj} dough layered with cheese and soaked in a {1_adj} syrup. -->
+    <FlavorText_Knafeh.description>{0_adj}生地の細い揚げ麺とチーズを重ねて{1_adj}シロップに浸したアラブのデザート。</FlavorText_Knafeh.description>
+
+    <!-- EN: köfte ekmek -->
+    <FlavorText_KofteEkmek.label>キョフテ・エキメキ</FlavorText_KofteEkmek.label>
+    <!-- EN: a Turkish sandwich made of grilled {0_adj} meatballs served atop a {1_adj} roll with vegetables and a yogurt-based sauce. -->
+    <FlavorText_KofteEkmek.description>焼いた{0_adj}ミートボールを{1_adj}ロールパンにのせ、野菜とヨーグルトベースのソースを添えたトルコのサンドイッチ。</FlavorText_KofteEkmek.description>
+
+    <!-- EN: kokorec -->
+    <FlavorText_Kokorec.label>ココレチ</FlavorText_Kokorec.label>
+    <!-- EN: a Turkish street food of {0_coll} cooked on a griddle and served on a half or quarter loaf of {1_adj} bread. -->
+    <FlavorText_Kokorec.description>鉄板で焼いた{0_coll}を{1_adj}パンの半切りまたは四分の一にのせたトルコのストリートフード。</FlavorText_Kokorec.description>
+
+    <!-- EN: koldil {0_coll} -->
+    <FlavorText_Koldil_Meat_Poultry.label>コルディル{0_coll}</FlavorText_Koldil_Meat_Poultry.label>
+    <!-- EN: an Assamese curry of {0_coll} cooked with {1_adj} flower. -->
+    <FlavorText_Koldil_Meat_Poultry.description>{0_coll}を{1_adj}の花とともに煮込んだアッサムのカレー。</FlavorText_Koldil_Meat_Poultry.description>
+
+    <!-- EN: kumpir -->
+    <FlavorText_Kumpir.label>クンピル</FlavorText_Kumpir.label>
+    <!-- EN: a Turkish food of a baked {1_coll} with a topping, in this case one consisting of {0_coll}. -->
+    <FlavorText_Kumpir.description>焼いた{1_coll}にトッピングをのせたトルコ料理。この場合のトッピングは{0_coll}。</FlavorText_Kumpir.description>
+
+    <!-- EN: kumru -->
+    <FlavorText_Kumru.label>クムル</FlavorText_Kumru.label>
+    <!-- EN: a Turkish sandwich on a roll flavored with fermented {0_adj} starter, filled with spicy sucuk {1_adj} sausage, kasar cheese, and tomato. -->
+    <FlavorText_Kumru.description>発酵した{0_adj}スターターで風味をつけたロールパンに、スパイシーなスジュク{1_adj}ソーセージ、カシャルチーズ、トマトを挟んだトルコのサンドイッチ。</FlavorText_Kumru.description>
+
+    <!-- EN: kush -->
+    <FlavorText_Kush.label>クッシュ</FlavorText_Kush.label>
+    <!-- EN: a dish originating from the cuisine of American slaves, made using chunks of day-old cornbread fried with {2_coll} and leftover {0_adj} stock. -->
+    <FlavorText_Kush.description>アメリカの奴隷の料理に由来する料理。前日のコーンブレッドの塊を{2_coll}と残り物の{0_adj}スープで炒めたもの。</FlavorText_Kush.description>
+
+    <!-- EN: kutya -->
+    <FlavorText_Kutya.label>クチャ</FlavorText_Kutya.label>
+    <!-- EN: a dish of boiled {2_coll} and dried {1_coll} soaked in a sweet {0_adj} sauce. -->
+    <FlavorText_Kutya.description>茹でた{2_coll}と乾燥させた{1_coll}を甘い{0_adj}ソースに浸した料理。</FlavorText_Kutya.description>
+
+    <!-- EN: lablabi -->
+    <FlavorText_Lablabi.label>ラブラビ</FlavorText_Lablabi.label>
+    <!-- EN: a traditional Tunisian dish based on {0_coll} in a thin garlic and cumin-flavored broth, served over small pieces of stale crusty {1_adj} bread. -->
+    <FlavorText_Lablabi.description>{0_coll}をニンニクとクミン風味の薄いブロスで煮た伝統的なチュニジア料理。固くなった{1_adj}パンの小片の上にかけて提供する。</FlavorText_Lablabi.description>
+
+    <!-- EN: lahmacun -->
+    <FlavorText_Lahmacun.label>ラフマジュン</FlavorText_Lahmacun.label>
+    <!-- EN: also known as "Turkish pizza", a thin flabread of {0_adj} flour served topped with minced {1_coll} and {2_coll}. Popular in Turkey, Armenia, and most Middle Eastern countries. -->
+    <FlavorText_Lahmacun.description>「トルコのピザ」とも呼ばれる{0_adj}小麦粉の薄いフラットブレッド。挽いた{1_coll}と{2_coll}をのせて提供する。トルコ、アルメニア、中東諸国で広く親しまれている。</FlavorText_Lahmacun.description>
+
+    <!-- EN: lángos -->
+    <FlavorText_Langos.label>ラーンゴシュ</FlavorText_Langos.label>
+    <!-- EN: a quick deep-fried {0_adj} bread popular in Hungary, originally made from scraps of dough for breakfast. This serving incorporates {1_coll} to enrich the dough, and is eaten plain or with garlic. -->
+    <FlavorText_Langos.description>ハンガリーで人気の手軽な{0_adj}揚げパン。元々は朝食用の生地の切れ端で作られていた。この一品には{1_coll}を加えて生地をリッチに仕上げており、そのままかニンニクをつけて食べる。</FlavorText_Langos.description>
+
+    <!-- EN: laplap -->
+    <FlavorText_Laplap.label>ラプラプ</FlavorText_Laplap.label>
+    <!-- EN: {0_coll} grated into a paste. The paste is then wrapped in banana leaves and cooked in an underground stone oven, with fresh {1_adj} cream. -->
+    <FlavorText_Laplap.description>{0_coll}をすりおろしてペースト状にしたもの。バナナの葉に包んで地下の石窯で焼き、新鮮な{1_adj}クリームを添える。</FlavorText_Laplap.description>
+
+    <!-- EN: lapsi -->
+    <FlavorText_Lapsi.label>ラプシ</FlavorText_Lapsi.label>
+    <!-- EN: an Indian sweet dish made using {0_adj} flour and clarified butter, along with {1_coll}, {2_coll}, and other dried fruits. -->
+    <FlavorText_Lapsi.description>{0_adj}小麦粉と澄ましバターを使い、{1_coll}、{2_coll}、その他のドライフルーツとともに作るインドの甘い料理。</FlavorText_Lapsi.description>
+
+    <!-- EN: latke -->
+    <FlavorText_Latke.label>ラトケ</FlavorText_Latke.label>
+    <!-- EN: a {2_adj} and {1_adj} pancake of Jewish origin, traditionally prepared to celebrate Hanukkah. -->
+    <FlavorText_Latke.description>ハヌカのお祝いに伝統的に作られる、{2_adj}と{1_adj}のユダヤ起源のパンケーキ。</FlavorText_Latke.description>
+
+    <!-- EN: laulau -->
+    <FlavorText_Laulau.label>ラウラウ</FlavorText_Laulau.label>
+    <!-- EN: a dish originating in Polynesia, made by wrapping chopped {1_coll} in {0_adj} leaves and roasting over an open flame. -->
+    <FlavorText_Laulau.description>ポリネシア発祥の料理。刻んだ{1_coll}を{0_adj}の葉で包んで直火で焼いたもの。</FlavorText_Laulau.description>
+
+    <!-- EN: {1_adj} pies -->
+    <FlavorText_LeafyVeg_Pies.label>{1_adj}パイ</FlavorText_LeafyVeg_Pies.label>
+    <!-- EN: small Lebanese triangular hand pies of {0_adj} dough filled with {1_coll}, onion, pine nuts, and spices. -->
+    <FlavorText_LeafyVeg_Pies.description>{1_coll}、玉ねぎ、松の実、スパイスを詰めた{0_adj}生地の小さな三角形のレバノンのハンドパイ。</FlavorText_LeafyVeg_Pies.description>
+
+    <!-- EN: {0_adj} ravioli -->
+    <FlavorText_LeafyVeg_Ravioli.label>{0_adj}ラビオリ</FlavorText_LeafyVeg_Ravioli.label>
+    <!-- EN: an Italian stuffed pasta made of flat dumplings of pasta dough with a filling of ricotta cheese and {0_coll}. -->
+    <FlavorText_LeafyVeg_Ravioli.description>リコッタチーズと{0_coll}を詰めた平たい生地のイタリアの詰め物パスタ。</FlavorText_LeafyVeg_Ravioli.description>
+
+    <!-- EN: {0_adj} wafers -->
+    <FlavorText_LeafyVeg_Wafers.label>{0_adj}ウエハース</FlavorText_LeafyVeg_Wafers.label>
+    <!-- EN: {0_adj} leaves which have been mashed into a paste then shaped into thin wafers and dehydrated. -->
+    <FlavorText_LeafyVeg_Wafers.description>{0_adj}の葉をすりつぶしてペースト状にし、薄いウエハース型に成形して乾燥させたもの。</FlavorText_LeafyVeg_Wafers.description>
+
+    <!-- EN: lefse -->
+    <FlavorText_Lefse.label>レフセ</FlavorText_Lefse.label>
+    <!-- EN: a traditional soft Norwegian flatbread made with riced {0_coll}, {1_adj} flour, and butter, cream, {2_coll}, or lard. -->
+    <FlavorText_Lefse.description>裏ごしした{0_coll}、{1_adj}小麦粉、バター、クリーム、{2_coll}、またはラードで作るノルウェーの伝統的な柔らかいフラットブレッド。</FlavorText_Lefse.description>
+
+    <!-- EN: liquid {0_coll} -->
+    <FlavorText_Liquid_Meat_Seafood.label>液状{0_coll}</FlavorText_Liquid_Meat_Seafood.label>
+    <!-- EN: whole {0_coll} which has been liquified with enzymes in order to not clog up the paste dispenser. -->
+    <FlavorText_Liquid_Meat_Seafood.description>ペーストディスペンサーを詰まらせないよう、酵素で液状化した丸ごとの{0_coll}。</FlavorText_Liquid_Meat_Seafood.description>
+
+    <!-- EN: loco moco -->
+    <FlavorText_LocoMoco.label>ロコモコ</FlavorText_LocoMoco.label>
+    <!-- EN: a dish featured in contemporary Hawaiian cuisine. This loco moco consists of {0_coll}, topped with a ground {1_adj} patty and brown gravy, and a sunny-side-up fried {2_coll}. -->
+    <FlavorText_LocoMoco.description>現代ハワイ料理の定番料理。{0_coll}の上に挽いた{1_adj}のパティとブラウングレービー、そして目玉焼きの{2_coll}をのせたもの。</FlavorText_LocoMoco.description>
+
+    <!-- EN: lokma -->
+    <FlavorText_Lokma.label>ロクマ</FlavorText_Lokma.label>
+    <!-- EN: a Turkish dessert of deep-fried {0_adj} dough dipped in a {1_adj} and {2_adj} syrup. -->
+    <FlavorText_Lokma.description>{0_adj}生地を揚げて{1_adj}と{2_adj}のシロップに浸したトルコのデザート。</FlavorText_Lokma.description>
+
+    <!-- EN: lolli con {2_sing} -->
+    <FlavorText_LolliCon_Bean.label>ロッリ・コン・{2_sing}</FlavorText_LolliCon_Bean.label>
+    <!-- EN: a rustic vegetable pasta dish from Sicily, made of {1_adj} pasta cooked with {0_coll} and {2_coll} until it forms a creamy sauce. -->
+    <FlavorText_LolliCon_Bean.description>シチリアの素朴な野菜パスタ料理。{1_adj}パスタを{0_coll}と{2_coll}とともにクリーミーなソース状になるまで煮込んだもの。</FlavorText_LolliCon_Bean.description>
+
+    <!-- EN: lo mein -->
+    <FlavorText_LoMein.label>ロー・メイン</FlavorText_LoMein.label>
+    <!-- EN: a versatile Chinese dish of steamed or boiled {2_adj} noodles tossed with stir-fried {0_coll} and {1_coll} and a thick soy sauce. -->
+    <FlavorText_LoMein.description>蒸したまたは茹でた{2_adj}麺に炒めた{0_coll}と{1_coll}、濃厚な醤油ソースを絡めた汎用性の高い中国料理。</FlavorText_LoMein.description>
+
+    <!-- EN: lū'au -->
+    <FlavorText_Luau.label>ルアウ</FlavorText_Luau.label>
+    <!-- EN: a soup originating in Polynesia, made of pureed {0_coll} cooked with {1_adj} milk and diced {2_coll}. -->
+    <FlavorText_Luau.description>ポリネシア発祥のスープ。ピューレにした{0_coll}を{1_adj}ミルクとさいの目切りの{2_coll}とともに煮込んだもの。</FlavorText_Luau.description>
+
+    <!-- EN: lū'au -->
+    <FlavorText_Luau_2.label>ルアウ</FlavorText_Luau_2.label>
+    <!-- EN: a soup originating in Polynesia, made of pureed {0_coll} cooked with diced {1_coll}. -->
+    <FlavorText_Luau_2.description>ポリネシア発祥のスープ。ピューレにした{0_coll}をさいの目切りの{1_coll}とともに煮込んだもの。</FlavorText_Luau_2.description>
+
+    <!-- EN: lung fung soup -->
+    <FlavorText_LungFungSoup.label>龍鳳湯</FlavorText_LungFungSoup.label>
+    <!-- EN: also known as dragon phoenix soup, this dish originates from a mixing of Chinese and Indian cuisines, with a strong base flavored with {0_coll}, ginger, garlic, and spicy chilies, with vegetables like {1_coll} added in. The dish acquires a distinct look by the addition of foamy {2_adj} whites, which float on top of the dark soup like icebergs. -->
+    <FlavorText_LungFungSoup.description>ドラゴンフェニックススープとも呼ばれる、中国とインドの料理が融合した一品。{0_coll}、生姜、ニンニク、辛いチリで風味をつけた濃いベースに{1_coll}などの野菜を加える。泡立てた{2_adj}の白身を加えることで独特の見た目になり、氷山のように暗いスープの上に浮かぶ。</FlavorText_LungFungSoup.description>
+
+    <!-- EN: maafe -->
+    <FlavorText_Maafe.label>マーフェ</FlavorText_Maafe.label>
+    <!-- EN: a stew that is a staple food in Western Africa. Recipes for the stew vary widely, with this one consisting of {0_coll} and {1_coll} in a sauce made of {2_coll}. -->
+    <FlavorText_Maafe.description>西アフリカの主食のシチュー。レシピは多様で、この一品は{2_coll}で作ったソースに{0_coll}と{1_coll}を煮込んだもの。</FlavorText_Maafe.description>
+
+    <!-- EN: macaroni and cheese -->
+    <FlavorText_MacaroniAndCheese.label>マカロニアンドチーズ</FlavorText_MacaroniAndCheese.label>
+    <!-- EN: pasta shaped like bent tubes made of semolina {0_adj} flour, cooked with {1_coll} and a cheddar cheese sauce. -->
+    <FlavorText_MacaroniAndCheese.description>セモリナ{0_adj}小麦粉で作った曲がった管状のパスタを{1_coll}とチェダーチーズソースで煮た料理。</FlavorText_MacaroniAndCheese.description>
+
+    <!-- EN: macarons -->
+    <FlavorText_Macarons.label>マカロン</FlavorText_Macarons.label>
+    <!-- EN: an delicate and airy cookie made by whipping {0_plur} into a meringue and folding with {1_adj} flour and {2_coll}. The batter is piped into rounds and baked until it is puffed up and a shell has formed on top. Usually eaten as two cookies with buttercream in the middle. -->
+    <FlavorText_Macarons.description>{0_plur}をメレンゲにしてから{1_adj}小麦粉と{2_coll}と合わせて作る繊細で軽いクッキー。生地を丸く絞り出して膨らんで表面に殻が形成されるまで焼く。通常はバタークリームを挟んだ2枚一組で食べる。</FlavorText_Macarons.description>
+
+    <!-- EN: macun -->
+    <FlavorText_Macun.label>マジュン</FlavorText_Macun.label>
+    <!-- EN: a colorful Turkish toffee paste made from {0_adj} molasses, and flavored with a variety of fruits or herbs. -->
+    <FlavorText_Macun.description>{0_adj}モラセスから作られた色とりどりのトルコのトフィーペースト。様々な果物やハーブで風味をつける。</FlavorText_Macun.description>
+
+    <!-- EN: madras lentils -->
+    <FlavorText_MadrasLentils.label>マドラスレンズ豆</FlavorText_MadrasLentils.label>
+    <!-- EN: {0_coll} and {1_coll} that are slow-cooked in a creamy {2_adj} sauce. Originating from Northern India, this dish carries spices of that region such as garlic, ginger, cumin, coriander, and paprika. Often found as a topping for rice. -->
+    <FlavorText_MadrasLentils.description>クリーミーな{2_adj}ソースでゆっくり煮込んだ{0_coll}と{1_coll}。北インド発祥のこの料理はニンニク、生姜、クミン、コリアンダー、パプリカなどその地域のスパイスを使う。ご飯のトッピングとしてよく食べられる。</FlavorText_MadrasLentils.description>
+
+    <!-- EN: malakoffs -->
+    <FlavorText_Malakoffs.label>マラコフ</FlavorText_Malakoffs.label>
+    <!-- EN: hard balls of cheese battered with {0_coll} and fried in a pot of oil until crispy. -->
+    <FlavorText_Malakoffs.description>固いチーズの球に{0_coll}で衣をつけて油でカリカリになるまで揚げたもの。</FlavorText_Malakoffs.description>
+
+    <!-- EN: Mămăligă în pături -->
+    <FlavorText_MamaligaInPaturi.label>ママリガ・イン・パトゥリ</FlavorText_MamaligaInPaturi.label>
+    <!-- EN: a traditional dish from the Maramureș region, in the north of Romania. The dish is made up of many layers of {2_adj} polenta alternating with layers of sour cream, butter, cheese and {1_plur}. -->
+    <FlavorText_MamaligaInPaturi.description>ルーマニア北部のマラムレシュ地方の伝統料理。{2_adj}ポレンタの層とサワークリーム・バター・チーズ・{1_plur}の層を交互に重ねた料理。</FlavorText_MamaligaInPaturi.description>
+
+    <!-- EN: manapua -->
+    <FlavorText_Manapua.label>マナプア</FlavorText_Manapua.label>
+    <!-- EN: a Hawai'ian dumpling inspired by Chinese baozi, made of leavened {1_adj} dough wrapped around a filling of shredded {0_coll} and then steamed or fried. -->
+    <FlavorText_Manapua.description>中国の包子にインスパイアされたハワイの饅頭。発酵させた{1_adj}生地に細切りの{0_coll}の具を包んで蒸すか揚げたもの。</FlavorText_Manapua.description>
+
+    <!-- EN: manti -->
+    <FlavorText_Manti.label>マントゥ</FlavorText_Manti.label>
+    <!-- EN: a Turkish dumpling made of minced {0_coll} contained in a wrapper of {1_adj} dough and served with a yogurt-based sauce. -->
+    <FlavorText_Manti.description>挽いた{0_coll}を{1_adj}生地の皮で包んだトルコの餃子。ヨーグルトベースのソースを添えて提供する。</FlavorText_Manti.description>
+
+    <!-- EN: maqluba -->
+    <FlavorText_Maqluba.label>マクルーバ</FlavorText_Maqluba.label>
+    <!-- EN: a subtype of pilaf originating in the Levant, made of layers of sliced and fried {2_coll} and other vegetables, {1_coll}, and {0_coll} which are submerged in a {0_adj} stock that has been spiced with cinnamon, green cardamom, bay leaf, allspice, turmeric, pepper, and salt. The name literally translates to "upside-down", as the pot is flipped over onto a dish before serving. -->
+    <FlavorText_Maqluba.description>レバント地方発祥のピラフの一種。スライスして揚げた{2_coll}などの野菜、{1_coll}、{0_coll}を層に重ね、シナモン・グリーンカルダモン・ローリエ・オールスパイス・ターメリック・胡椒・塩でスパイスした{0_adj}スープに浸す。名前は「逆さま」という意味で、提供前に鍋をひっくり返して皿に盛ることに由来する。</FlavorText_Maqluba.description>
+
+    <!-- EN: marmalade sandwich -->
+    <FlavorText_MarmaladeSandwich.label>マーマレードサンドイッチ</FlavorText_MarmaladeSandwich.label>
+    <!-- EN: a simple but satisfying sandwich made of {0_adj} marmalade between two slices of fresh {1_adj} bread. Best to always keep one on you for emergencies. -->
+    <FlavorText_MarmaladeSandwich.description>新鮮な{1_adj}パン二枚に{0_adj}マーマレードを挟んだシンプルで満足感のあるサンドイッチ。緊急時のために常に一つ持ち歩いておくのがベスト。</FlavorText_MarmaladeSandwich.description>
+
+    <!-- EN: marzipan -->
+    <FlavorText_Marzipan.label>マジパン</FlavorText_Marzipan.label>
+    <!-- EN: a confection consisting primarily of {0_adj} flour and {1_coll}, which may be eaten as is, sculpted and colored into a variety of shapes, or used as a component of other desserts. -->
+    <FlavorText_Marzipan.description>主に{0_adj}小麦粉と{1_coll}からなるお菓子。そのまま食べることも、様々な形に成形して色付けすることも、他のデザートの材料として使うこともできる。</FlavorText_Marzipan.description>
+
+    <!-- EN: mashed {1_coll} -->
+    <FlavorText_Mashed_Potato.label>マッシュ{1_coll}</FlavorText_Mashed_Potato.label>
+    <!-- EN: {1_coll} mashed well and blended with butter and cream. -->
+    <FlavorText_Mashed_Potato.description>よく潰した{1_coll}にバターとクリームを混ぜ込んだもの。</FlavorText_Mashed_Potato.description>
+
+    <!-- EN: masticated {0_coll} -->
+    <FlavorText_Masticated_Vegetable.label>咀嚼済み{0_coll}</FlavorText_Masticated_Vegetable.label>
+    <!-- EN: a mix of finely diced {0_coll} and {1_coll} that has been artificially chewed and combined with digestive enzymes for an on-the-go meal. -->
+    <FlavorText_Masticated_Vegetable.description>細かく刻んだ{0_coll}と{1_coll}を人工的に咀嚼して消化酵素と組み合わせた、持ち運びやすい食事。</FlavorText_Masticated_Vegetable.description>
+
+    <!-- EN: {0_adj} chow fun -->
+    <FlavorText_Meat_Cow_ChowFun.label>{0_adj}炒河粉</FlavorText_Meat_Cow_ChowFun.label>
+    <!-- EN: a Chinese dish characterized by wide {2_adj} noodles tossed with thin slices of stir-fried {0_coll} and {1_coll} and a soy sauce. -->
+    <FlavorText_Meat_Cow_ChowFun.description>幅広の{2_adj}麺に薄切りの炒めた{0_coll}と{1_coll}、醤油を絡めた中国料理。</FlavorText_Meat_Cow_ChowFun.description>
+
+    <!-- EN: {0_adj} wellington -->
+    <FlavorText_Meat_Cow_Wellington.label>{0_adj}ウェリントン</FlavorText_Meat_Cow_Wellington.label>
+    <!-- EN: a dish of English origin made of fillet {0_coll} coated in liver and {2_coll} and wrapped in puff pastry. -->
+    <FlavorText_Meat_Cow_Wellington.description>{0_coll}のフィレ肉をレバーと{2_coll}でコーティングしてパイ生地で包んだイギリス発祥の料理。</FlavorText_Meat_Cow_Wellington.description>
+
+    <!-- EN: {0_adj} amok -->
+    <FlavorText_Meat_Fish_Amok.label>{0_adj}アモック</FlavorText_Meat_Fish_Amok.label>
+    <!-- EN: a Khmer fish curry with a mousse-like consistency. Starting with filleted {0_coll}, a marinade of spices, {2_adj} cream and {1_coll} is spread over the top, and the dish is steamed in a container of large banana leaves. It is one of the national dishes of Cambodia. -->
+    <FlavorText_Meat_Fish_Amok.description>ムース状の食感が特徴のクメールの魚カレー。{0_coll}のフィレにスパイス、{2_adj}クリーム、{1_coll}のマリネを塗り、大きなバナナの葉の器で蒸す。カンボジアの国民食の一つ。</FlavorText_Meat_Fish_Amok.description>
+
+    <!-- EN: {0_adj} fillets -->
+    <FlavorText_Meat_Fish_Fillets.label>{0_adj}フィレ</FlavorText_Meat_Fish_Fillets.label>
+    <!-- EN: fillets of {0_coll} coated in breadcrumbs and deep-fried until crispy. -->
+    <FlavorText_Meat_Fish_Fillets.description>{0_coll}のフィレにパン粉をまぶしてカリカリになるまで揚げたもの。</FlavorText_Meat_Fish_Fillets.description>
+
+    <!-- EN: {0_adj} waterzooi -->
+    <FlavorText_Meat_Fish_Waterzooi.label>{0_adj}ワーテルゾーイ</FlavorText_Meat_Fish_Waterzooi.label>
+    <!-- EN: a rich soup from Belgium, consisting of a base of cream and thickened {2_adj} broth, with {0_coll} added. -->
+    <FlavorText_Meat_Fish_Waterzooi.description>クリームと濃厚な{2_adj}ブロスをベースに{0_coll}を加えたベルギーの濃厚スープ。</FlavorText_Meat_Fish_Waterzooi.description>
+
+    <!-- EN: {0_adj} egg soup -->
+    <FlavorText_Meat_Insect_EggSoup.label>{0_adj}卵スープ</FlavorText_Meat_Insect_EggSoup.label>
+    <!-- EN: a soup ported to the rimworlds from Lao cuisine of Old Earth. Originally made with weaver ant pupae, this version uses {0_adj} pupae, which are cooked in {1_adj} milk along with fish sauce, lemongrass, tamarind, chilies, and shallots. -->
+    <FlavorText_Meat_Insect_EggSoup.description>旧地球のラオス料理からリムワールドに持ち込まれたスープ。元々はアミメアリの蛹で作られていたが、この版では{0_adj}の蛹を使い、{1_adj}ミルクにナンプラー・レモングラス・タマリンド・チリ・シャロットとともに煮る。</FlavorText_Meat_Insect_EggSoup.description>
+
+    <!-- EN: {0_adj} soup -->
+    <FlavorText_Meat_Insect_Soup.label>{0_adj}スープ</FlavorText_Meat_Insect_Soup.label>
+    <!-- EN: {0_adj} soup originates from cockchafer soup of Old Europe, which was made when the cockchafer beetle was a common pest with recurring population explosions. This has been adapted to use {0_coll}, which is fried in butter and cooked in a {1_adj} broth, then served with croutons and slices of {1_adj} liver. -->
+    <FlavorText_Meat_Insect_Soup.description>{0_adj}スープは旧ヨーロッパのコガネムシスープに由来する。コガネムシが繰り返し大量発生した時代に作られていた料理をアレンジしたもので、{0_coll}をバターで炒めて{1_adj}ブロスで煮込み、クルトンと{1_adj}レバーのスライスを添えて提供する。</FlavorText_Meat_Insect_Soup.description>
+
+    <!-- EN: {0_adj} soup -->
+    <FlavorText_Meat_Insect_Soup_2.label>{0_adj}スープ</FlavorText_Meat_Insect_Soup_2.label>
+    <!-- EN: {0_adj} soup originates from cockchafer soup of Old Europe, which was made when the cockchafer beetle was a common pest with recurring population explosions. This has been adapted to use {0_coll}, which is fried in butter and cooked in a {1_adj} broth, thickened with a {2_coll} roux, then served with croutons and slices of {1_adj} liver, along with beaten {2_coll}. -->
+    <FlavorText_Meat_Insect_Soup_2.description>{0_adj}スープは旧ヨーロッパのコガネムシスープに由来する。コガネムシが繰り返し大量発生した時代に作られていた料理をアレンジしたもので、{0_coll}をバターで炒めて{1_adj}ブロスで煮込み、{2_coll}のルーでとろみをつけ、クルトンと{1_adj}レバーのスライス、溶いた{2_coll}を添えて提供する。</FlavorText_Meat_Insect_Soup_2.description>
+
+    <!-- EN: {0_adj} chorizo -->
+    <FlavorText_Meat_Pig_Chorizo.label>{0_adj}チョリソ</FlavorText_Meat_Pig_Chorizo.label>
+    <!-- EN: {0_adj} sausage spiced with {1_coll}. While the original version from Iberia is fermented, smoked, and cured, other variations may be fresh. -->
+    <FlavorText_Meat_Pig_Chorizo.description>{1_coll}でスパイスした{0_adj}ソーセージ。イベリア半島の原型は発酵・燻製・塩漬けしたものだが、他のバリエーションは新鮮なものもある。</FlavorText_Meat_Pig_Chorizo.description>
+
+    <!-- EN: {0_adj} gefillde -->
+    <FlavorText_Meat_Pig_Gefillde.label>{0_adj}ゲフィルデ</FlavorText_Meat_Pig_Gefillde.label>
+    <!-- EN: norwegian {2_adj} and {1_adj} flour dumplings filled with a mixture of {0_adj} sausage and liver. -->
+    <FlavorText_Meat_Pig_Gefillde.description>{0_adj}ソーセージとレバーを混ぜた具を詰めた、ノルウェーの{2_adj}と{1_adj}小麦粉の餃子。</FlavorText_Meat_Pig_Gefillde.description>
+
+    <!-- EN: {0_coll} and waffles -->
+    <FlavorText_Meat_Poultry_AndWaffles.label>{0_coll}とワッフル</FlavorText_Meat_Poultry_AndWaffles.label>
+    <!-- EN: breaded and deep-fried {0_coll} served atop thick cakes of {1_adj} batter that have been grilled between specially patterened plates to afford a high degree of crispiness. -->
+    <FlavorText_Meat_Poultry_AndWaffles.description>衣をつけて揚げた{0_coll}を、特殊な格子模様のプレートで焼いた高いサクサク感の{1_adj}バターの厚いケーキの上にのせたもの。</FlavorText_Meat_Poultry_AndWaffles.description>
+
+    <!-- EN: {0_adj} egg drop soup -->
+    <FlavorText_Meat_Poultry_EggDropSoup.label>{0_adj}かき玉スープ</FlavorText_Meat_Poultry_EggDropSoup.label>
+    <!-- EN: a bowl of {0_adj} broth. While still hot, the chef whisks in scrambled {1_coll} to form whispy strands. -->
+    <FlavorText_Meat_Poultry_EggDropSoup.description>{0_adj}ブロスのスープ。まだ熱いうちに溶いた{1_coll}を混ぜ入れてふわふわの細い筋状にする。</FlavorText_Meat_Poultry_EggDropSoup.description>
+
+    <!-- EN: {0_adj} boillabaisse -->
+    <FlavorText_Meat_Seafood_Boillabaisse.label>{0_adj}ブイヤベース</FlavorText_Meat_Seafood_Boillabaisse.label>
+    <!-- EN: a French seafood soup made out of {0_coll} stewed with Provencial herbs and spices and diced {1_coll}. -->
+    <FlavorText_Meat_Seafood_Boillabaisse.description>{0_coll}をプロヴァンスのハーブやスパイス、さいの目切りの{1_coll}とともに煮込んだフランスのシーフードスープ。</FlavorText_Meat_Seafood_Boillabaisse.description>
+
+    <!-- EN: {0_adj} sushi -->
+    <FlavorText_Meat_Seafood_Sushi.label>{0_adj}寿司</FlavorText_Meat_Seafood_Sushi.label>
+    <!-- EN: sweetened vinegared {2_coll} wrapped around a filling of carefully chosen raw {0_coll} and sliced {1_coll}, creating a dining experience of high-quality taste and texture. -->
+    <FlavorText_Meat_Seafood_Sushi.description>甘みをつけた酢飯の{2_coll}で、厳選した生の{0_coll}とスライスした{1_coll}を包んだもの。高品質な味と食感の食体験を生み出す。</FlavorText_Meat_Seafood_Sushi.description>
+
+    <!-- EN: {0_adj} sushi bake -->
+    <FlavorText_Meat_Seafood_SushiBake.label>{0_adj}焼き寿司</FlavorText_Meat_Seafood_SushiBake.label>
+    <!-- EN: a derivative of the Japanese sushi roll, this dish is made by laying down sweetened vinegared {2_coll} in a baking tray, followed by shredded {1_coll} and chunks of {0_coll}. The whole dish is topped with a sauce such as sriracha mayonnaise and baked in the oven. -->
+    <FlavorText_Meat_Seafood_SushiBake.description>日本の巻き寿司から派生した料理。甘みをつけた酢飯の{2_coll}をバットに敷き、細切りの{1_coll}と{0_coll}の塊をのせる。スリラチャマヨネーズなどのソースをかけてオーブンで焼いたもの。</FlavorText_Meat_Seafood_SushiBake.description>
+
+    <!-- EN: {0_adj} cakes -->
+    <FlavorText_Meat_Shellfish_Cakes.label>{0_adj}ケーキ</FlavorText_Meat_Shellfish_Cakes.label>
+    <!-- EN: fritters made of shredded {0_coll} mixed with a binder of bread crumbs and {1_coll}, then deep-fried until crispy. -->
+    <FlavorText_Meat_Shellfish_Cakes.description>細切りの{0_coll}にパン粉と{1_coll}のつなぎを混ぜてカリカリになるまで揚げたフリッター。</FlavorText_Meat_Shellfish_Cakes.description>
+
+    <!-- EN: meatloaf -->
+    <FlavorText_Meatloaf.label>ミートローフ</FlavorText_Meatloaf.label>
+    <!-- EN: ground {2_coll}, {1_coll} and {0_coll}, mixed and formed into a large loaf. Often made to use up leftovers. -->
+    <FlavorText_Meatloaf.description>挽いた{2_coll}、{1_coll}、{0_coll}を混ぜ合わせて大きなローフ状に成形したもの。残り物を使い切るためによく作られる。</FlavorText_Meatloaf.description>
+</LanguageData>

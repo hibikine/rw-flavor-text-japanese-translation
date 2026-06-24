@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: coleslaw -->
+    <FlavorText_Coleslaw.label>コールスロー</FlavorText_Coleslaw.label>
+    <!-- EN: finely shredded {0_coll} tossed with vinaigrette and served as a side dish. -->
+    <FlavorText_Coleslaw.description>細かく刻んだ{0_coll}をビネグレットソースで和えた副菜。</FlavorText_Coleslaw.description>
+
+    <!-- EN: compressed {0_coll} -->
+    <FlavorText_Compressed_PlantFoodRaw.label>圧縮{0_coll}</FlavorText_Compressed_PlantFoodRaw.label>
+    <!-- EN: whole raw {0_coll} that have been put under several hundred atmospheres of pressure to remove moisture and produce a dense and chewy stick that can be eaten on the go. -->
+    <FlavorText_Compressed_PlantFoodRaw.description>生の{0_coll}を数百気圧の圧力にかけて水分を除去し、密度が高く噛み応えのある携帯食にしたもの。</FlavorText_Compressed_PlantFoodRaw.description>
+
+    <!-- EN: {0_sing} and {1_sing} flavor cube -->
+    <FlavorText_Condiment_And_Condiment_FlavorCube.label>{0_sing}と{1_sing}のフレーバーキューブ</FlavorText_Condiment_And_Condiment_FlavorCube.label>
+    <!-- EN: a mix of ground {0_coll} and {1_coll} compressed into a convenient cube shape that can be dissolved in water or crushed directly onto food. -->
+    <FlavorText_Condiment_And_Condiment_FlavorCube.description>挽いた{0_coll}と{1_coll}を混ぜて便利なキューブ状に圧縮したもの。水に溶かしたり、食べ物に直接砕いてかけたりできる。</FlavorText_Condiment_And_Condiment_FlavorCube.description>
+
+    <!-- EN: {0_coll} {1_coll} sauce -->
+    <FlavorText_Condiment_Condiment_Sauce.label>{0_coll}{1_coll}ソース</FlavorText_Condiment_Condiment_Sauce.label>
+    <!-- EN: a rich sauce made by emulsifying {0_coll} in a stock of {1_coll}. -->
+    <FlavorText_Condiment_Condiment_Sauce.description>{1_coll}のスープに{0_coll}を乳化させて作った濃厚なソース。</FlavorText_Condiment_Condiment_Sauce.description>
+
+    <!-- EN: {0_coll} dressing -->
+    <FlavorText_Condiment_Dressing.label>{0_coll}ドレッシング</FlavorText_Condiment_Dressing.label>
+    <!-- EN: a complex dressing made by spicing a {0_coll} sauce with a mix of {1_coll} and sautéed {2_coll}. -->
+    <FlavorText_Condiment_Dressing.description>{0_coll}ソースに{1_coll}と炒めた{2_coll}を加えて風味を付けた複雑なドレッシング。</FlavorText_Condiment_Dressing.description>
+
+    <!-- EN: {0_adj} flavorant -->
+    <FlavorText_Condiment_Flavorant.label>{0_adj}フレーバラント</FlavorText_Condiment_Flavorant.label>
+    <!-- EN: refined and purified {0_adj} extract inside small dissolvable starch capsules. Tastes like {0_coll}, kind of. -->
+    <FlavorText_Condiment_Flavorant.description>小さな溶解性デンプンカプセルに入った精製・純化された{0_adj}エキス。なんとなく{0_coll}の味がする。</FlavorText_Condiment_Flavorant.description>
+
+    <!-- EN: {0_adj} garnish -->
+    <FlavorText_Condiment_Garnish.label>{0_adj}ガーニッシュ</FlavorText_Condiment_Garnish.label>
+    <!-- EN: a flavorful topping made with {0_coll} mixed with a {1_sing} sauce. -->
+    <FlavorText_Condiment_Garnish.description>{0_coll}と{1_sing}ソースを混ぜ合わせた風味豊かなトッピング。</FlavorText_Condiment_Garnish.description>
+
+    <!-- EN: {0_adj} reduction -->
+    <FlavorText_Condiment_Reduction.label>{0_adj}レダクション</FlavorText_Condiment_Reduction.label>
+    <!-- EN: a high-end condiment made by simmering {0_coll} in a pan until it thickens. -->
+    <FlavorText_Condiment_Reduction.description>{0_coll}をフライパンで煮詰めて作った高級調味料。</FlavorText_Condiment_Reduction.description>
+
+    <!-- EN: {0_adj} spread -->
+    <FlavorText_Condiment_Spread.label>{0_adj}スプレッド</FlavorText_Condiment_Spread.label>
+    <!-- EN: a spreadable paste made by blending {0_coll} with {1_coll} and {2_coll}. -->
+    <FlavorText_Condiment_Spread.description>{0_coll}と{1_coll}と{2_coll}を混ぜ合わせて作ったスプレッド可能なペースト。</FlavorText_Condiment_Spread.description>
+
+    <!-- EN: {0_adj}-{1_adj} stick -->
+    <FlavorText_Condiment-Condiment_Stick.label>{0_adj}-{1_adj}スティック</FlavorText_Condiment-Condiment_Stick.label>
+    <!-- EN: a straw molded out of powdered {0_coll} and {1_coll} bound together with {2_coll} puree. When nutrient paste is drunk through this, it imbues each sip with the combined taste experience. -->
+    <FlavorText_Condiment-Condiment_Stick.description>{0_coll}と{1_coll}の粉末を{2_coll}のピューレで固めて成形したストロー。これを通して栄養ペーストを飲むと、一口ごとに組み合わされた風味が味わえる。</FlavorText_Condiment-Condiment_Stick.description>
+
+    <!-- EN: confit byaldi -->
+    <FlavorText_ConfitByaldi.label>コンフィ・ビアルディ</FlavorText_ConfitByaldi.label>
+    <!-- EN: a variation of the French stew ratatouille prepared in an elegant manner. A thick reduction of {2_coll} is spread in a baking tray, then topped with slices of {0_coll}, {1_coll}, and more {2_coll} in an alternating pattern. After baking for several hours the {2_adj} reduction is placed in a small mound on a plate, then layered with the vegetable slices. Finally a balsamic vinaigrette is drizzed on as a garnish. -->
+    <FlavorText_ConfitByaldi.description>フランスのシチュー「ラタトゥイユ」を優雅に仕上げたバリエーション。{2_coll}の濃厚なレダクションを天板に広げ、{0_coll}、{1_coll}、さらに{2_coll}のスライスを交互に並べる。数時間焼いた後、{2_adj}レダクションを皿に小さく盛り、野菜のスライスを重ねる。最後にバルサミコビネグレットをガーニッシュとしてかける。</FlavorText_ConfitByaldi.description>
+
+    <!-- EN: {1_adj} cheese -->
+    <FlavorText_Corn_Cheese.label>{1_adj}チーズ</FlavorText_Corn_Cheese.label>
+    <!-- EN: a cup of {1_coll} in a creamy cheese sauce, evolving from American influence on Korean cuisine. -->
+    <FlavorText_Corn_Cheese.description>クリーミーなチーズソースに入った{1_coll}。アメリカの影響を受けた韓国料理から生まれた一品。</FlavorText_Corn_Cheese.description>
+
+    <!-- EN: {0_adj} pones -->
+    <FlavorText_Corn_Pones.label>{0_adj}ポーンズ</FlavorText_Corn_Pones.label>
+    <!-- EN: a type of cornbread in American cuisine, consisting of {0_adj} batter fried in a pan. -->
+    <FlavorText_Corn_Pones.description>アメリカ料理のコーンブレッドの一種。{0_adj}の生地をフライパンで焼いたもの。</FlavorText_Corn_Pones.description>
+
+    <!-- EN: corn dogs -->
+    <FlavorText_CornDogs.label>コーンドッグ</FlavorText_CornDogs.label>
+    <!-- EN: pureed {0_coll} mixed with a binder, formed into sausages, which are then boiled and smoked. The whole affair is breaded in a cornmeal batter and deep-fried. -->
+    <FlavorText_CornDogs.description>ピューレ状にした{0_coll}を結着剤と混ぜてソーセージ状にし、茹でてから燻製にしたもの。コーンミールの衣をつけて揚げる。</FlavorText_CornDogs.description>
+
+    <!-- EN: corned {0_coll} and {1_coll} -->
+    <FlavorText_Corned_Meat_Cow_And_Cabbage.label>コーンド{0_coll}と{1_coll}</FlavorText_Corned_Meat_Cow_And_Cabbage.label>
+    <!-- EN: an American Irish variation of bacon and {1_coll}, where the bacon has been substituted with cheaper salt-cured {0_coll}. -->
+    <FlavorText_Corned_Meat_Cow_And_Cabbage.description>ベーコンと{1_coll}のアメリカ・アイルランド風バリエーション。ベーコンの代わりに安価な塩漬け{0_coll}を使用したもの。</FlavorText_Corned_Meat_Cow_And_Cabbage.description>
+
+    <!-- EN: corned {0_coll} -->
+    <FlavorText_Corned_MeatRaw.label>コーンド{0_coll}</FlavorText_Corned_MeatRaw.label>
+    <!-- EN: a cut of {0_coll} cured with large "corns" of salt, that has been flavored with {1_coll} grains. -->
+    <FlavorText_Corned_MeatRaw.description>大粒の塩で塩漬けにした{0_coll}の切り身に、{1_coll}の粒で風味をつけたもの。</FlavorText_Corned_MeatRaw.description>
+
+    <!-- EN: cornflakes -->
+    <FlavorText_Cornflakes.label>コーンフレーク</FlavorText_Cornflakes.label>
+    <!-- EN: toasted flakes of {2_adj} dough served in a bowl of {0_coll}. -->
+    <FlavorText_Cornflakes.description>{2_adj}生地を焼いたフレークを{0_coll}のボウルに入れたもの。</FlavorText_Cornflakes.description>
+
+    <!-- EN: Cornish pasty -->
+    <FlavorText_CornishPasty.label>コーニッシュ・パスティ</FlavorText_CornishPasty.label>
+    <!-- EN: a traditional British pastry filled with {0_adj} skirt and diced {0_coll}. -->
+    <FlavorText_CornishPasty.description>{0_adj}のスカート肉とさいの目切りの{0_coll}を詰めた伝統的なイギリスのパイ。</FlavorText_CornishPasty.description>
+
+    <!-- EN: cotton candy -->
+    <FlavorText_CottonCandy.label>綿菓子</FlavorText_CottonCandy.label>
+    <!-- EN: {0_coll} syrup that has been heated and fed into a specialized machine that spins it into silk-like strands. Often colored and flavored in various ways. -->
+    <FlavorText_CottonCandy.description>{0_coll}のシロップを加熱し、専用の機械で絹のような細い糸状に紡いだもの。様々な色や風味が付けられることが多い。</FlavorText_CottonCandy.description>
+
+    <!-- EN: cou-cou -->
+    <FlavorText_Cou-Cou.label>クークー</FlavorText_Cou-Cou.label>
+    <!-- EN: also known as a fungie, cou-cou is an inexpensive dish of cornmeal and {1_coll}, and is part of the national dishes of several Carribean island nations. -->
+    <FlavorText_Cou-Cou.description>ファンジーとも呼ばれるクークーは、コーンミールと{1_coll}を使った安価な料理で、いくつかのカリブ海諸国の国民食の一つ。</FlavorText_Cou-Cou.description>
+
+    <!-- EN: couscous -->
+    <FlavorText_Couscous.label>クスクス</FlavorText_Couscous.label>
+    <!-- EN: a dish originally from North Africa consisting of small steamed granules of rolled {1_coll}, served with a {0_adj} stew. -->
+    <FlavorText_Couscous.description>北アフリカ原産の料理で、丸めた{1_coll}を蒸した小さな粒を{0_adj}のシチューと一緒に提供するもの。</FlavorText_Couscous.description>
+
+    <!-- EN: cracker jacks -->
+    <FlavorText_CrackerJacks.label>クラッカージャック</FlavorText_CrackerJacks.label>
+    <!-- EN: caramel popcorn mixed with salted {0_coll}. Traditionally served in a bag with a secret prize hidden inside. -->
+    <FlavorText_CrackerJacks.description>塩味の{0_coll}と混ぜたキャラメルポップコーン。伝統的に秘密のおまけが入った袋で提供される。</FlavorText_CrackerJacks.description>
+
+    <!-- EN: cream of {0_sing} soup -->
+    <FlavorText_CreamOf_Ingredients_Soup.label>{0_sing}のクリームスープ</FlavorText_CreamOf_Ingredients_Soup.label>
+    <!-- EN: {0_adj} stock enriched with heavy cream. -->
+    <FlavorText_CreamOf_Ingredients_Soup.description>生クリームでリッチにした{0_adj}のだし。</FlavorText_CreamOf_Ingredients_Soup.description>
+
+    <!-- EN: cream puffs -->
+    <FlavorText_CreamPuffs.label>シュークリーム</FlavorText_CreamPuffs.label>
+    <!-- EN: a French pastry made from baked balls of choux dough that have been filled with {0_coll}. -->
+    <FlavorText_CreamPuffs.description>{0_coll}を詰めたシュー生地の球を焼いて作るフランスのペストリー。</FlavorText_CreamPuffs.description>
+
+    <!-- EN: cream stew -->
+    <FlavorText_CreamStew.label>クリームシチュー</FlavorText_CreamStew.label>
+    <!-- EN: a Western-inspired Japanese dish consisting of {0_coll} and {2_coll} cooked in a broth thickened with {1_coll}. -->
+    <FlavorText_CreamStew.description>{0_coll}と{2_coll}を{1_coll}でとろみをつけたスープで煮込んだ西洋風の日本料理。</FlavorText_CreamStew.description>
+
+    <!-- EN: creme brulee -->
+    <FlavorText_CremeBrulee.label>クレームブリュレ</FlavorText_CremeBrulee.label>
+    <!-- EN: a {0_coll} and {1_adj} custard which has been baked before being topped with sugar and blasted with a blowtorch to create a crispy caramelized crust. -->
+    <FlavorText_CremeBrulee.description>{0_coll}と{1_adj}のカスタードを焼き、砂糖をかけてバーナーで炙りキャラメル化した香ばしい表面を作ったもの。</FlavorText_CremeBrulee.description>
+
+    <!-- EN: crepes -->
+    <FlavorText_Crepes.label>クレープ</FlavorText_Crepes.label>
+    <!-- EN: a very thin pancake made with {0_adj} flour, mixed with whole {1_coll} and {2_coll} to create a pourable batter that is spread on a flat griddle, then rolled up. -->
+    <FlavorText_Crepes.description>{0_adj}の小麦粉に{1_coll}と{2_coll}を混ぜて注げる生地を作り、平らな鉄板に薄く広げて焼き、巻いた非常に薄いパンケーキ。</FlavorText_Crepes.description>
+
+    <!-- EN: crispy {0_coll} -->
+    <FlavorText_Crispy_Soy.label>カリカリ{0_coll}</FlavorText_Crispy_Soy.label>
+    <!-- EN: deep-fried {0_coll} with a light and crispy exterior. Will soak up the flavor of any sauce. -->
+    <FlavorText_Crispy_Soy.description>軽くカリカリとした外側に揚げた{0_coll}。どんなソースの風味も吸収する。</FlavorText_Crispy_Soy.description>
+
+    <!-- EN: croffle -->
+    <FlavorText_Croffle.label>クロッフル</FlavorText_Croffle.label>
+    <!-- EN: a variation of the traditional waffle which is made with croissant dough. A whole slab of butter is laid atop a layer of {0_adj} dough, then folded repeatedly until dozens of thin layers form. This is then cooked in a special griddle with upper and lower portions that creates a pattern of deep indendations on the croffle. -->
+    <FlavorText_Croffle.description>クロワッサン生地で作る伝統的なワッフルのバリエーション。{0_adj}生地の上にバターを一枚置き、何十もの薄い層ができるまで繰り返し折り畳む。その後、上下に深い溝のパターンを作る特別な型で焼く。</FlavorText_Croffle.description>
+
+    <!-- EN: croissant -->
+    <FlavorText_Croissant.label>クロワッサン</FlavorText_Croissant.label>
+    <!-- EN: a flaky French pastry made by folding yeasted dough many times with a slab of {1_coll}. -->
+    <FlavorText_Croissant.description>{1_coll}を一枚重ねながら発酵生地を何度も折り畳んで作るサクサクのフランスのペストリー。</FlavorText_Croissant.description>
+
+    <!-- EN: croissant {2_adj} sandwich -->
+    <FlavorText_Croissant_Ingredients_Sandwich.label>クロワッサン{2_adj}サンドイッチ</FlavorText_Croissant_Ingredients_Sandwich.label>
+    <!-- EN: a sandwich made with flaky croissant pastry instead of bread. This serving uses a {0_adj} croissant with {2_coll} as the filling. -->
+    <FlavorText_Croissant_Ingredients_Sandwich.description>パンの代わりにサクサクのクロワッサンで作ったサンドイッチ。この一品は{0_adj}クロワッサンに{2_coll}を挟んだもの。</FlavorText_Croissant_Ingredients_Sandwich.description>
+
+    <!-- EN: cubed {0_coll} -->
+    <FlavorText_Cubed_Egg.label>キューブ状{0_coll}</FlavorText_Cubed_Egg.label>
+    <!-- EN: boiled {0_plur} compressed into easy-to-eat cubes that can be stacked. -->
+    <FlavorText_Cubed_Egg.description>茹でた{0_plur}を積み重ねられる食べやすいキューブ状に圧縮したもの。</FlavorText_Cubed_Egg.description>
+
+    <!-- EN: curdled {0_adj} -->
+    <FlavorText_Curdled_Dairy.label>凝固{0_adj}</FlavorText_Curdled_Dairy.label>
+    <!-- EN: filtered and purified {0_plur} that has been coagulated to streamline the digestion process. -->
+    <FlavorText_Curdled_Dairy.description>消化を促進するために凝固させた、濾過・精製した{0_plur}。</FlavorText_Curdled_Dairy.description>
+
+    <!-- EN: curried egg sandwich -->
+    <FlavorText_CurriedEggSandwich.label>カレーエッグサンドイッチ</FlavorText_CurriedEggSandwich.label>
+    <!-- EN: a fusion of British {0_adj} salad and Indian {2_coll}, combined into a sandwich on {1_adj} bread. -->
+    <FlavorText_CurriedEggSandwich.description>イギリスの{0_adj}サラダとインドの{2_coll}を組み合わせ、{1_adj}パンに挟んだフュージョンサンドイッチ。</FlavorText_CurriedEggSandwich.description>
+
+    <!-- EN: {0_adj} pavlova -->
+    <FlavorText_Dairy_Pavlova.label>{0_adj}パブロバ</FlavorText_Dairy_Pavlova.label>
+    <!-- EN: a ciricular cake of baked meringue topped with {2_coll} and whipped cream. -->
+    <FlavorText_Dairy_Pavlova.description>{2_coll}とホイップクリームをのせた円形の焼きメレンゲケーキ。</FlavorText_Dairy_Pavlova.description>
+
+    <!-- EN: dal bhat -->
+    <FlavorText_DalBhat.label>ダルバート</FlavorText_DalBhat.label>
+    <!-- EN: steamed {1_coll} topped with a stew of {2_coll} and {0_coll}. -->
+    <FlavorText_DalBhat.description>蒸した{1_coll}に{2_coll}と{0_coll}のシチューをのせたもの。</FlavorText_DalBhat.description>
+
+    <!-- EN: dal tadka -->
+    <FlavorText_DalTadka.label>ダルタッカ</FlavorText_DalTadka.label>
+    <!-- EN: a {0_adj} curry from North India with a smoky aroma made by blooming {1_coll} and other Indian spices in very hot clarified butter. -->
+    <FlavorText_DalTadka.description>非常に熱い澄ましバターで{1_coll}などのインドスパイスを香り立たせることで燻製香を出した、北インドの{0_adj}カレー。</FlavorText_DalTadka.description>
+
+    <!-- EN: dango -->
+    <FlavorText_Dango.label>団子</FlavorText_Dango.label>
+    <!-- EN: a Japanese dumpling made with {0_adj} flour and {1_adj} flour. They are usually made in round shapes and served on a skewer. This dango comes with {2_coll} syrup for sweetness. -->
+    <FlavorText_Dango.description>{0_adj}粉と{1_adj}粉で作る日本の餃子。通常は丸い形に作り、串に刺して提供する。この団子には甘みのために{2_coll}シロップが付いている。</FlavorText_Dango.description>
+
+    <!-- EN: dango -->
+    <FlavorText_Dango_2.label>団子</FlavorText_Dango_2.label>
+    <!-- EN: small balls of pounded {0_adj} and sweet {0_adj} dough, lined up on a skewer, grilled, and topped with a glaze made of {1_coll} and {2_coll}. -->
+    <FlavorText_Dango_2.description>搗いた{0_adj}と甘い{0_adj}生地の小さな丸い玉を串に並べて焼き、{1_coll}と{2_coll}で作ったタレを塗ったもの。</FlavorText_Dango_2.description>
+
+    <!-- EN: daube -->
+    <FlavorText_Daube.label>ドーブ</FlavorText_Daube.label>
+    <!-- EN: a Provençal French stew made with {2_adj} wine. {0_coll}, cut into cubes, is placed in the bottom, followed by layers of  {1_coll} and other vegetables. Typical seasonings include cinnamon, cloves, thyme, rosemary, parsley, garlic, and tomato paste. -->
+    <FlavorText_Daube.description>{2_adj}ワインで作るプロヴァンス風フランスのシチュー。角切りにした{0_coll}を底に入れ、{1_coll}と他の野菜を層にする。シナモン、クローブ、タイム、ローズマリー、パセリ、ニンニク、トマトペーストが定番の調味料。</FlavorText_Daube.description>
+
+    <!-- EN: deep-fried {1_coll} -->
+    <FlavorText_Deep-Fried_Fungus.label>揚げ{1_coll}</FlavorText_Deep-Fried_Fungus.label>
+    <!-- EN: {1_coll} coated in {0_adj} batter and fried in a pot of oil until crispy. -->
+    <FlavorText_Deep-Fried_Fungus.description>{0_adj}の衣をつけた{1_coll}をカリカリになるまで揚げたもの。</FlavorText_Deep-Fried_Fungus.description>
+
+    <!-- EN: deep-fried ice cream -->
+    <FlavorText_Deep-FriedIceCream.label>揚げアイスクリーム</FlavorText_Deep-FriedIceCream.label>
+    <!-- EN: battered scoops of ice cream that are deep-fried quickly. The batter acts as a insulator to prevent the ice cream from melting in the oil. -->
+    <FlavorText_Deep-FriedIceCream.description>衣をつけたアイスクリームを素早く揚げたもの。衣が断熱材の役割を果たし、油の中でアイスが溶けるのを防ぐ。</FlavorText_Deep-FriedIceCream.description>
+
+    <!-- EN: denatured {0_coll} -->
+    <FlavorText_Denatured_MeatRaw.label>変性{0_coll}</FlavorText_Denatured_MeatRaw.label>
+    <!-- EN: Slices of {0_coll} and whipped {1_coll} put through a heatless chemical process to denature the proteins and simulate cooking. Uses less energy than regular cooking. -->
+    <FlavorText_Denatured_MeatRaw.description>{0_coll}のスライスと泡立てた{1_coll}に熱を使わない化学処理を施してタンパク質を変性させ、調理を模擬したもの。通常の調理より少ないエネルギーで済む。</FlavorText_Denatured_MeatRaw.description>
+
+    <!-- EN: deviled {0_plur} -->
+    <FlavorText_Deviled_Egg.label>デビルド{0_plur}</FlavorText_Deviled_Egg.label>
+    <!-- EN: halved hard-boiled {0_plur} with the yolks scooped out, combined with mayonnaise and spices, and piped back into the hollow whites. -->
+    <FlavorText_Deviled_Egg.description>固茹での{0_plur}を半分に切り、黄身を取り出してマヨネーズとスパイスと混ぜ、くり抜いた白身に詰め直したもの。</FlavorText_Deviled_Egg.description>
+
+    <!-- EN: dino nuggets -->
+    <FlavorText_DinoNuggets.label>ダイノナゲット</FlavorText_DinoNuggets.label>
+    <!-- EN: breaded chunks of shredded meats of unknown origin formed into caricatures of extinct Old Earth reptiles. -->
+    <FlavorText_DinoNuggets.description>素性不明の肉を細かく刻んでパン粉をつけ、旧地球の絶滅した爬虫類のキャリカチュアに成形したもの。</FlavorText_DinoNuggets.description>
+
+    <!-- EN: diri djondjon -->
+    <FlavorText_DiriDjondjon.label>ディリ・ジョンジョン</FlavorText_DiriDjondjon.label>
+    <!-- EN: {1_coll} cooked with a {0_sing} called djondjon, which give the entire dish a grayish-black color. -->
+    <FlavorText_DiriDjondjon.description>ジョンジョンと呼ばれる{0_sing}と一緒に炊いた{1_coll}。料理全体がグレーがかった黒色になる。</FlavorText_DiriDjondjon.description>
+
+    <!-- EN: dolma -->
+    <FlavorText_Dolma.label>ドルマ</FlavorText_Dolma.label>
+    <!-- EN: a stuffed dish associated with Ottoman cuisine, made of a whole {2_sing} filled with a stuffing made of {0_coll} and {1_coll}. -->
+    <FlavorText_Dolma.description>オスマン料理に由来する詰め物料理で、{0_coll}と{1_coll}で作った詰め物を丸ごとの{2_sing}に詰めたもの。</FlavorText_Dolma.description>
+
+    <!-- EN: dolma -->
+    <FlavorText_Dolma_2.label>ドルマ</FlavorText_Dolma_2.label>
+    <!-- EN: a stuffed dish associated with Ottoman cuisine, made of {2_adj} offal filled with a stuffing made of {0_coll} and {1_coll}. -->
+    <FlavorText_Dolma_2.description>オスマン料理に由来する詰め物料理で、{2_adj}の内臓に{0_coll}と{1_coll}で作った詰め物を入れたもの。</FlavorText_Dolma_2.description>
+
+    <!-- EN: domoda -->
+    <FlavorText_Domoda.label>ドモダ</FlavorText_Domoda.label>
+    <!-- EN: a smooth, {1_adj}-based ragout prepared with vinegar and {1_coll}, to which flour is added to thicken the sauce. Domoda is one of the emblematic recipes of Senegalese gastronomy and this portion is served with a great deal of {0_coll}. -->
+    <FlavorText_Domoda.description>酢と{1_coll}で調理した滑らかな{1_adj}ベースのラグー。小麦粉でソースにとろみをつける。ドモダはセネガル料理の代表的なレシピの一つで、この一品は{0_coll}をたっぷり添えて提供される。</FlavorText_Domoda.description>
+
+    <!-- EN: dondurma -->
+    <FlavorText_Dondurma.label>ドンドゥルマ</FlavorText_Dondurma.label>
+    <!-- EN: Turkish ice cream known for its unique thickness and resistance to melting by the addition of {2_adj} starch. -->
+    <FlavorText_Dondurma.description>{2_adj}デンプンを加えることで独特の濃厚さと溶けにくさを持つトルコのアイスクリーム。</FlavorText_Dondurma.description>
+
+    <!-- EN: döner kebab -->
+    <FlavorText_DonerKebab.label>ドネルケバブ</FlavorText_DonerKebab.label>
+    <!-- EN: a sandwich of Turkish origin popularized in West Berlin. Slices of {0_coll} are stacked on a vertical rotisserie, which is then grilled slowly. A knife is used to cut off shavings from the outer layers as needed, which are wrapped in a {1_adj} flatbread along with {2_coll} and other vegetables. -->
+    <FlavorText_DonerKebab.description>西ベルリンで広まったトルコ発祥のサンドイッチ。{0_coll}のスライスを縦型ロティサリーに重ねてゆっくりと焼く。必要に応じて外側の層を削ぎ落とし、{2_coll}や他の野菜と一緒に{1_adj}フラットブレッドで包む。</FlavorText_DonerKebab.description>
+
+    <!-- EN: donut burger -->
+    <FlavorText_DonutBurger.label>ドーナツバーガー</FlavorText_DonutBurger.label>
+    <!-- EN: a staple of 21st century American cuisine, the donut burger came from a desire to combine the deliciousness of a breakfast donut with the classic burger. This version uses 2 {1_adj} donuts with {2_adj} glaze, between which is sandwiched a thick patty of ground {0_coll}. -->
+    <FlavorText_DonutBurger.description>21世紀アメリカ料理の定番で、朝食のドーナツとクラシックなバーガーを組み合わせたいという欲求から生まれた。このバージョンは{2_adj}グレーズの{1_adj}ドーナツ2個の間に、挽いた{0_coll}の厚いパティを挟んだもの。</FlavorText_DonutBurger.description>
+
+    <!-- EN: donuts -->
+    <FlavorText_Donuts.label>ドーナツ</FlavorText_Donuts.label>
+    <!-- EN: sweet fried fritters of {1_adj} dough with a {2_adj} glaze. -->
+    <FlavorText_Donuts.description>{1_adj}生地を揚げた甘いフリッターに{2_adj}グレーズをかけたもの。</FlavorText_Donuts.description>
+
+    <!-- EN: dosa -->
+    <FlavorText_Dosa.label>ドーサ</FlavorText_Dosa.label>
+    <!-- EN: a thin, savoury crepe in Indian cuisine made from a fermented batter of ground {1_coll} and {0_coll}. -->
+    <FlavorText_Dosa.description>挽いた{1_coll}と{0_coll}の発酵生地で作るインド料理の薄い塩味のクレープ。</FlavorText_Dosa.description>
+
+    <!-- EN: dragon's beard candy -->
+    <FlavorText_DragonsBeardCandy.label>龍の髭飴</FlavorText_DragonsBeardCandy.label>
+    <!-- EN: a Chinese confectionary of {0_adj} sugar hand-stretched into hairlike nests and wrapped around a filling of {1_coll}. -->
+    <FlavorText_DragonsBeardCandy.description>{0_adj}砂糖を手で引き延ばして髪の毛のような巣状にし、{1_coll}の詰め物を包んだ中国の菓子。</FlavorText_DragonsBeardCandy.description>
+
+    <!-- EN: dried {0_coll} -->
+    <FlavorText_Dried_Ingredients.label>乾燥{0_coll}</FlavorText_Dried_Ingredients.label>
+    <!-- EN: {0_coll} dried in a dehydrator to meake a light portable snack that can be eaten on the go. -->
+    <FlavorText_Dried_Ingredients.description>乾燥機で乾燥させた{0_coll}。持ち歩いて食べられる軽い携帯食。</FlavorText_Dried_Ingredients.description>
+
+    <!-- EN: dürüm -->
+    <FlavorText_Durum.label>デュリュム</FlavorText_Durum.label>
+    <!-- EN: a Turkish wrap made with "lavash" {0_adj} flatbread. Slices of {1_coll} are stacked on a vertical rotisserie, which is then grilled slowly. A knife is used to cut off shavings from the outer layers as needed, which are wrappedin the lavash along with {2_coll} and other vegetables. -->
+    <FlavorText_Durum.description>「ラヴァシュ」の{0_adj}フラットブレッドで作るトルコのラップ。{1_coll}のスライスを縦型ロティサリーに重ねてゆっくりと焼く。必要に応じて外側の層を削ぎ落とし、{2_coll}や他の野菜と一緒にラヴァシュで包む。</FlavorText_Durum.description>
+
+    <!-- EN: eba with {0_adj} stew -->
+    <FlavorText_EbaWith_Ingredients_Stew.label>{0_adj}シチュー添えエバ</FlavorText_EbaWith_Ingredients_Stew.label>
+    <!-- EN: a staple food of Nigeria, Togo, and Benin, consisting of a starchy dough of dried grated {1_adj} flour. It is eaten with the fingers, rolled into a small ball, and is served here with a rich {0_adj} stew for dipping. -->
+    <FlavorText_EbaWith_Ingredients_Stew.description>ナイジェリア、トーゴ、ベナンの主食で、乾燥した{1_adj}粉末の澱粉生地。指で食べ、小さな球状に丸めて、濃厚な{0_adj}シチューに浸して食べる。</FlavorText_EbaWith_Ingredients_Stew.description>
+
+    <!-- EN: edamame -->
+    <FlavorText_Edamame.label>枝豆</FlavorText_Edamame.label>
+    <!-- EN: immature {0_coll} that have been boiled or steamed, served whole in their pods with salt or other spices. -->
+    <FlavorText_Edamame.description>未熟な{0_coll}を茹でるか蒸し、さやごと塩やスパイスを添えて提供するもの。</FlavorText_Edamame.description>
+
+    <!-- EN: {1_plur} Benedict -->
+    <FlavorText_Egg_Benedict.label>{1_plur}ベネディクト</FlavorText_Egg_Benedict.label>
+    <!-- EN: a halved {0_adj} English muffin, each topped with a slice of Canadian bacon and a poached {1_sing}, then covered in a {1_adj} based Hollandaise sauce. -->
+    <FlavorText_Egg_Benedict.description>半分に切った{0_adj}イングリッシュマフィンにカナダベーコンのスライスとポーチドした{1_sing}をのせ、{1_adj}ベースのオランデーズソースをかけたもの。</FlavorText_Egg_Benedict.description>
+
+    <!-- EN: {0_adj} bhurji -->
+    <FlavorText_Egg_Bhurji.label>{0_adj}ブルジ</FlavorText_Egg_Bhurji.label>
+    <!-- EN: a popular Indian street food dish of scrambled {0_coll} cooked with a variety of aromatics like {1_coll}. -->
+    <FlavorText_Egg_Bhurji.description>{1_coll}などの様々な香味野菜と一緒に炒めた{0_coll}のスクランブル。人気のインドのストリートフード。</FlavorText_Egg_Bhurji.description>
+
+    <!-- EN: {0_plur} in a basket -->
+    <FlavorText_Egg_InABasket.label>バスケットの{0_plur}</FlavorText_Egg_InABasket.label>
+    <!-- EN: a {0_sing} nestled into the cut-out center of a piece of {1_adj} toast and fried until the egg yolk is runny. -->
+    <FlavorText_Egg_InABasket.description>{1_adj}トーストの中心をくり抜いた穴に{0_sing}を入れ、卵黄がとろとろになるまで焼いたもの。</FlavorText_Egg_InABasket.description>
+
+    <!-- EN: {0_adj} salad sandwich -->
+    <FlavorText_Egg_SaladSandwich.label>{0_adj}サラダサンドイッチ</FlavorText_Egg_SaladSandwich.label>
+    <!-- EN: a sandwich filled with {0_adj} salad, which is hard-boiled {0_plur} roughly chopped up and mixed with mayonnaise, mustard, and dill. Served on {2_adj} bread. -->
+    <FlavorText_Egg_SaladSandwich.description>{0_adj}サラダを挟んだサンドイッチ。固茹での{0_plur}を粗みじんに切ってマヨネーズ、マスタード、ディルと混ぜたもの。{2_adj}パンで提供する。</FlavorText_Egg_SaladSandwich.description>
+
+    <!-- EN: eggnog -->
+    <FlavorText_Eggnog.label>エッグノッグ</FlavorText_Eggnog.label>
+    <!-- EN: raw {0_plur} whipped and folded with heavy cream and enhanced with {2_coll}. Originally a method for preserving extra {0_plur}, now a tasty holiday drink. -->
+    <FlavorText_Eggnog.description>生の{0_plur}を泡立てて生クリームと合わせ、{2_coll}で風味を加えたもの。元々は余った{0_plur}を保存するための方法だったが、今では美味しいホリデードリンクになっている。</FlavorText_Eggnog.description>
+
+    <!-- EN: {2_adj} moussaka -->
+    <FlavorText_Eggplant_Moussaka.label>{2_adj}ムサカ</FlavorText_Eggplant_Moussaka.label>
+    <!-- EN: a dish similar to lasagna, using {2_coll} layered with minced {0_coll}. Common to the Balkans and Middle East with many variations. -->
+    <FlavorText_Eggplant_Moussaka.description>ラザニアに似た料理で、{2_coll}と挽いた{0_coll}を交互に重ねたもの。バルカン半島や中東に広く見られ、多くのバリエーションがある。</FlavorText_Eggplant_Moussaka.description>
+
+    <!-- EN: eight-treasure {1_coll} -->
+    <FlavorText_Eight-Treasure_Rice.label>八宝{1_coll}</FlavorText_Eight-Treasure_Rice.label>
+    <!-- EN: a firm {1_adj} pudding topped with various dried {0_plur}. -->
+    <FlavorText_Eight-Treasure_Rice.description>様々な乾燥{0_plur}をのせた固めの{1_adj}プリン。</FlavorText_Eight-Treasure_Rice.description>
+
+    <!-- EN: elote -->
+    <FlavorText_Elote.label>エロテ</FlavorText_Elote.label>
+    <!-- EN: grilled {2_coll} slathered in mayonnaise and a tangy sour cream. Best eaten with chili pepper. -->
+    <FlavorText_Elote.description>マヨネーズと酸味のあるサワークリームをたっぷり塗った焼き{2_coll}。チリペッパーと一緒に食べるのが最高。</FlavorText_Elote.description>
+
+    <!-- EN: ema datshi -->
+    <FlavorText_EmaDatshi.label>エマ・ダツィ</FlavorText_EmaDatshi.label>
+    <!-- EN: a spicy stew made from hot {2_coll} and cheese, recognized as the national dish of Bhutan. -->
+    <FlavorText_EmaDatshi.description>辛い{2_coll}とチーズで作った辛口のシチュー。ブータンの国民食として知られる。</FlavorText_EmaDatshi.description>
+
+    <!-- EN: enqulal firfir -->
+    <FlavorText_EnqulalFirfir.label>エンクアル・フィルフィル</FlavorText_EnqulalFirfir.label>
+    <!-- EN: scrambled {0_coll} Ethiopian-style, with tomato paste and sliced fresh {1_coll}. -->
+    <FlavorText_EnqulalFirfir.description>トマトペーストと新鮮な{1_coll}のスライスを加えたエチオピア風スクランブル{0_coll}。</FlavorText_EnqulalFirfir.description>
+
+    <!-- EN: escalivada -->
+    <FlavorText_Escalivada.label>エスカリバダ</FlavorText_Escalivada.label>
+    <!-- EN: a traditional Catalan dish or appetizer. Whole {0_coll}, {1_coll}, and {2_coll} are charred, then peeled and sliced into strips. These may be served separately or mixed, and are dressed in olive oil, garlic, and sherry vinegar. -->
+    <FlavorText_Escalivada.description>カタルーニャの伝統料理または前菜。{0_coll}、{1_coll}、{2_coll}を丸ごと炭火で焼いてから皮を剥き、細切りにする。別々または混ぜて提供し、オリーブオイル、ニンニク、シェリービネガーで和える。</FlavorText_Escalivada.description>
+
+    <!-- EN: esqueixada -->
+    <FlavorText_Esqueixada.label>エスケイシャーダ</FlavorText_Esqueixada.label>
+    <!-- EN: a cold salad from Catalan cuisine, made from salted {0_coll} and diced {1_coll}, served cold in a vinegar and olive oil marinade, and garnished with bits of {2_coll}. -->
+    <FlavorText_Esqueixada.description>カタルーニャ料理の冷製サラダ。塩漬けの{0_coll}とさいの目切りの{1_coll}で作り、酢とオリーブオイルのマリネで冷やし、{2_coll}の切れ端を飾りにする。</FlavorText_Esqueixada.description>
+
+    <!-- EN: étouffée -->
+    <FlavorText_Etouffee.label>エトゥフェ</FlavorText_Etouffee.label>
+    <!-- EN: a Cajun dish of {0_coll}, simmered in a sauce made from a light or blond roux, served over {1_coll}. -->
+    <FlavorText_Etouffee.description>{0_coll}を薄いまたはブロンドのルーで作ったソースで煮込み、{1_coll}の上に盛ったケイジャン料理。</FlavorText_Etouffee.description>
+
+    <!-- EN: fairy bread -->
+    <FlavorText_FairyBread.label>フェアリーブレッド</FlavorText_FairyBread.label>
+    <!-- EN: an Australian party food consisting of {2_adj} sprinkles on buttered {1_adj} bread. -->
+    <FlavorText_FairyBread.description>バターを塗った{1_adj}パンに{2_adj}のスプリンクルをかけたオーストラリアのパーティーフード。</FlavorText_FairyBread.description>
+
+    <!-- EN: falafel -->
+    <FlavorText_Falafel.label>ファラフェル</FlavorText_Falafel.label>
+    <!-- EN: deep-fried fritters of Egyptian origin made of heavily spiced coarsely ground {0_coll}. -->
+    <FlavorText_Falafel.description>粗めに挽いた{0_coll}に豊富なスパイスを加えて揚げたエジプト発祥のフリッター。</FlavorText_Falafel.description>
+
+    <!-- EN: fårikål -->
+    <FlavorText_Farikal.label>フォーリコール</FlavorText_Farikal.label>
+    <!-- EN: a traditional Norwegian dish consisting of pieces of {0_sing} with bone, {2_coll}, whole black pepper, and occasionally a little wheat flour, cooked for several hours in a casserole, served here with {1_coll} boiled in their skins. -->
+    <FlavorText_Farikal.description>骨付きの{0_sing}、{2_coll}、粒コショウ、時には少量の小麦粉をキャセロールで数時間煮込んだノルウェーの伝統料理。皮付きのまま茹でた{1_coll}と一緒に提供する。</FlavorText_Farikal.description>
+
+    <!-- EN: Farmer's salad -->
+    <FlavorText_FarmersSalad.label>農夫のサラダ</FlavorText_FarmersSalad.label>
+    <!-- EN: diced mixed {0_coll} and {1_coll} with a cottage-cheese based dressing. -->
+    <FlavorText_FarmersSalad.description>さいの目切りにした{0_coll}と{1_coll}のミックスにカッテージチーズベースのドレッシングをかけたもの。</FlavorText_FarmersSalad.description>
+
+    <!-- EN: fish and chips -->
+    <FlavorText_FishAndChips.label>フィッシュアンドチップス</FlavorText_FishAndChips.label>
+    <!-- EN: a British dish of deep-fried breaded {0_coll} served with {1_adj} fries. -->
+    <FlavorText_FishAndChips.description>衣をつけて揚げた{0_coll}と{1_adj}フライドポテトを一緒に提供するイギリス料理。</FlavorText_FishAndChips.description>
+
+    <!-- EN: fish fingers and custard -->
+    <FlavorText_FishFingersAndCustard.label>フィッシュフィンガーとカスタード</FlavorText_FishFingersAndCustard.label>
+    <!-- EN: breaded and deep-fried sticks of {0_adj} meat served with a large bowl of vanilla custard. -->
+    <FlavorText_FishFingersAndCustard.description>衣をつけて揚げた{0_adj}肉のスティックを大きなバニラカスタードのボウルと一緒に提供するもの。</FlavorText_FishFingersAndCustard.description>
+
+    <!-- EN: flan -->
+    <FlavorText_Flan.label>フラン</FlavorText_Flan.label>
+    <!-- EN: "flan de leche" or "crème caramel" is a Spanish {0_adj} pudding set in a mold and topped with a clear {2_adj} caramel sauce. -->
+    <FlavorText_Flan.description>「フラン・デ・レチェ」または「クレームキャラメル」はスペインの{0_adj}プリンを型に入れて固め、透明な{2_adj}キャラメルソースをかけたもの。</FlavorText_Flan.description>
+
+    <!-- EN: fleischsalat -->
+    <FlavorText_Fleischsalat.label>フライシュザラート</FlavorText_Fleischsalat.label>
+    <!-- EN: a German cold salad made of strips of {1_coll} tossed with diced {0_coll} and a creamy mayonaise-based dressing. -->
+    <FlavorText_Fleischsalat.description>{1_coll}の細切りとさいの目切りの{0_coll}をクリーミーなマヨネーズベースのドレッシングで和えたドイツの冷製サラダ。</FlavorText_Fleischsalat.description>
+
+    <!-- EN: Flemish {1_adj} stew -->
+    <FlavorText_Flemish_Plum_Stew.label>フランドル{1_adj}シチュー</FlavorText_Flemish_Plum_Stew.label>
+    <!-- EN: a Flemish {0_adj} and {2_adj} stew thickened with prunes. -->
+    <FlavorText_Flemish_Plum_Stew.description>プルーンでとろみをつけたフランドルの{0_adj}と{2_adj}のシチュー。</FlavorText_Flemish_Plum_Stew.description>
+
+    <!-- EN: Flemish stew -->
+    <FlavorText_FlemishStew.label>フランドルシチュー</FlavorText_FlemishStew.label>
+    <!-- EN: a Flemish {0_adj} and {2_adj} stew thickened with {1_adj} bread. -->
+    <FlavorText_FlemishStew.description>{1_adj}パンでとろみをつけたフランドルの{0_adj}と{2_adj}のシチュー。</FlavorText_FlemishStew.description>
+
+    <!-- EN: freekeh soup -->
+    <FlavorText_FreekehSoup.label>フリーケスープ</FlavorText_FreekehSoup.label>
+    <!-- EN: a versatile grain dish made from roasted and rubbed green {0_adj} kernels, which imbues a smoky, nutty flavor and a chewy texture. These are added to a soup with {1_coll}, diced {2_coll}, and the Lebanese "baharat" spice mix, which includes allspice, black pepper, cinnamon, cloves, coriander, cumin, and nutmeg. -->
+    <FlavorText_FreekehSoup.description>煎って擦った緑の{0_adj}粒から作る汎用性の高い穀物料理。燻製のような香ばしい風味と噛み応えのある食感が特徴。{1_coll}、さいの目切りの{2_coll}、そしてオールスパイス、黒コショウ、シナモン、クローブ、コリアンダー、クミン、ナツメグを含むレバノンの「バハラート」スパイスミックスと一緒にスープに加える。</FlavorText_FreekehSoup.description>
+
+    <!-- EN: French onion soup -->
+    <FlavorText_FrenchOnionSoup.label>フレンチオニオンスープ</FlavorText_FrenchOnionSoup.label>
+    <!-- EN: a soup of {0_coll}, gently fried and then cooked in stock, served with {2_adj} croutons or a larger piece of {2_adj} bread covered with cheese floating on top. -->
+    <FlavorText_FrenchOnionSoup.description>{0_coll}をじっくり炒めてからだしで煮た、{2_adj}クルトンまたはチーズをのせた{2_adj}パンを浮かべて提供するスープ。</FlavorText_FrenchOnionSoup.description>
+
+    <!-- EN: French toast -->
+    <FlavorText_FrenchToast.label>フレンチトースト</FlavorText_FrenchToast.label>
+    <!-- EN: a breakfast dish of slices of {0_adj} bread soaked in a sweetened mixture of {1_coll} and {2_coll}, then fried in a pan until a crispy golden crust forms. -->
+    <FlavorText_FrenchToast.description>{0_adj}パンのスライスを甘くした{1_coll}と{2_coll}の混合液に浸し、カリカリの黄金色の表面ができるまでフライパンで焼いた朝食料理。</FlavorText_FrenchToast.description>
+
+    <!-- EN: fried {0_coll} -->
+    <FlavorText_Fried_Egg.label>揚げ{0_coll}</FlavorText_Fried_Egg.label>
+    <!-- EN: {0_plur} cracked into a pan and fried. -->
+    <FlavorText_Fried_Egg.description>{0_plur}をフライパンに割り入れて焼いたもの。</FlavorText_Fried_Egg.description>
+
+    <!-- EN: fried {0_coll} -->
+    <FlavorText_Fried_Ingredients.label>炒め{0_coll}</FlavorText_Fried_Ingredients.label>
+    <!-- EN: {0_coll} fried in a pan. -->
+    <FlavorText_Fried_Ingredients.description>{0_coll}をフライパンで炒めたもの。</FlavorText_Fried_Ingredients.description>
+
+    <!-- EN: fried {0_coll} -->
+    <FlavorText_Fried_Ingredients_2.label>炒め{0_coll}</FlavorText_Fried_Ingredients_2.label>
+    <!-- EN: a quick stir fry comprised of chunks of crispy {0_coll}. High heat preserves vitamins and enhances flavor, but the dish must be stirred constantly to avoid burning. -->
+    <FlavorText_Fried_Ingredients_2.description>カリカリの{0_coll}の塊を素早く炒めたもの。強火でビタミンを保ちながら風味を引き出すが、焦がさないよう常にかき混ぜ続ける必要がある。</FlavorText_Fried_Ingredients_2.description>
+
+    <!-- EN: fried {0_coll} -->
+    <FlavorText_Fried_MeatRaw.label>揚げ{0_coll}</FlavorText_Fried_MeatRaw.label>
+    <!-- EN: pieces of {0_sing} breaded with {2_coll} flour and deep-fried. -->
+    <FlavorText_Fried_MeatRaw.description>{2_coll}粉の衣をつけた{0_sing}の切り身を揚げたもの。</FlavorText_Fried_MeatRaw.description>
+
+    <!-- EN: fried {0_coll} -->
+    <FlavorText_Fried_MeatRaw_2.label>揚げ{0_coll}</FlavorText_Fried_MeatRaw_2.label>
+    <!-- EN: fillets of {0_coll} coated in breadcrumbs and deep-fried until crispy. -->
+    <FlavorText_Fried_MeatRaw_2.description>{0_coll}のフィレにパン粉をつけてカリカリになるまで揚げたもの。</FlavorText_Fried_MeatRaw_2.description>
+
+    <!-- EN: fried {1_coll} with {0_coll} -->
+    <FlavorText_Fried_Potato_With_Fungus.label>{0_coll}入り炒め{1_coll}</FlavorText_Fried_Potato_With_Fungus.label>
+    <!-- EN: diced {0_coll} and {1_coll} fried together over medium heat. -->
+    <FlavorText_Fried_Potato_With_Fungus.description>さいの目切りの{0_coll}と{1_coll}を中火で一緒に炒めたもの。</FlavorText_Fried_Potato_With_Fungus.description>
+
+    <!-- EN: frog in the pond -->
+    <FlavorText_FrogInThePond.label>池のカエル</FlavorText_FrogInThePond.label>
+    <!-- EN: an Australian dessert from Earth made with red and green {1_adj} jelly with a {0_adj} frog pressed down into the center with the eyes peeking out. -->
+    <FlavorText_FrogInThePond.description>赤と緑の{1_adj}ゼリーの中心に{0_adj}のカエルを押し込んで目だけ覗かせた地球のオーストラリアのデザート。</FlavorText_FrogInThePond.description>
+
+    <!-- EN: froot loops -->
+    <FlavorText_FrootLoops.label>フルーツループ</FlavorText_FrootLoops.label>
+    <!-- EN: cornmeal cereal flavored with {1_adj} extract. Before eating a large amount of {0_coll} is poured over the top. -->
+    <FlavorText_FrootLoops.description>{1_adj}エキスで風味付けしたコーンミールのシリアル。食べる前に大量の{0_coll}を上からかける。</FlavorText_FrootLoops.description>
+
+    <!-- EN: {1_adj} bread -->
+    <FlavorText_Fruit_Bread.label>{1_adj}ブレッド</FlavorText_Fruit_Bread.label>
+    <!-- EN: a sweetbread made using shredded {1_coll}, creating a soft crust and moist interior. -->
+    <FlavorText_Fruit_Bread.description>刻んだ{1_coll}を使って作る甘いパン。柔らかい表面としっとりとした内側が特徴。</FlavorText_Fruit_Bread.description>
+
+    <!-- EN: {0_adj} Brown Betty -->
+    <FlavorText_Fruit_BrownBetty.label>{0_adj}ブラウンベティ</FlavorText_Fruit_BrownBetty.label>
+    <!-- EN: an American dessert made of layers of {0_coll} and sweetened breadcrumbs, baked in a casserole dish in the oven. -->
+    <FlavorText_Fruit_BrownBetty.description>{0_coll}と甘くしたパン粉を交互に重ねてオーブンで焼いたアメリカのデザート。</FlavorText_Fruit_BrownBetty.description>
+
+    <!-- EN: {0_adj} buckle -->
+    <FlavorText_Fruit_Buckle.label>{0_adj}バックル</FlavorText_Fruit_Buckle.label>
+    <!-- EN: a single-layer cake made by topping {2_adj} cake batter with {0_coll}, which sinks into the batter as it bakes. -->
+    <FlavorText_Fruit_Buckle.description>{2_adj}のケーキ生地の上に{0_coll}をのせ、焼く間に生地に沈み込む一層のケーキ。</FlavorText_Fruit_Buckle.description>
+
+    <!-- EN: {2_adj} cake -->
+    <FlavorText_Fruit_Cake.label>{2_adj}ケーキ</FlavorText_Fruit_Cake.label>
+    <!-- EN: a dessert with a long history and many variations. This cake is flavored with {2_coll}, which is mixed with a batter made of {0_adj} flour and {1_coll}. The batter is poured into a pan and baked until the center is fully cooked. -->
+    <FlavorText_Fruit_Cake.description>長い歴史と多くのバリエーションを持つデザート。{0_adj}粉と{1_coll}で作った生地に{2_coll}で風味をつけ、型に流し込んで中心まで火が通るまで焼いたケーキ。</FlavorText_Fruit_Cake.description>
+
+    <!-- EN: {0_adj} cobbler -->
+    <FlavorText_Fruit_Cobbler.label>{0_adj}コブラー</FlavorText_Fruit_Cobbler.label>
+    <!-- EN: a casserole-type dessert of {0_coll} topped with dollops of {2_adj} biscuit dough and baked in the oven. -->
+    <FlavorText_Fruit_Cobbler.description>{0_coll}の上に{2_adj}ビスケット生地を落としてオーブンで焼いたキャセロール風デザート。</FlavorText_Fruit_Cobbler.description>
+
+    <!-- EN: {0_adj} crack seed -->
+    <FlavorText_Fruit_CrackSeed.label>{0_adj}クラックシード</FlavorText_Fruit_CrackSeed.label>
+    <!-- EN: a snack originating in China and imported to Hawai'i. Crack seed uses {0_coll} that have been preserved by drying in a mixture of salt, sugar, and licorice. -->
+    <FlavorText_Fruit_CrackSeed.description>中国発祥でハワイに伝わったスナック。塩、砂糖、甘草の混合物に漬けて乾燥させた{0_coll}を使ったもの。</FlavorText_Fruit_CrackSeed.description>
+
+    <!-- EN: {0_adj} crisp -->
+    <FlavorText_Fruit_Crisp.label>{0_adj}クリスプ</FlavorText_Fruit_Crisp.label>
+    <!-- EN: a dessert of sweetened {0_coll} topped with a crispy crust of {2_coll} and baked in the oven. -->
+    <FlavorText_Fruit_Crisp.description>甘くした{0_coll}の上に{2_coll}のカリカリの表面をのせてオーブンで焼いたデザート。</FlavorText_Fruit_Crisp.description>
+
+    <!-- EN: {2_adj} crumble -->
+    <FlavorText_Fruit_Crumble.label>{2_adj}クランブル</FlavorText_Fruit_Crumble.label>
+    <!-- EN: a dessert similar to a crisp made of sweetened {2_coll} topped with a crispy crust of {0_coll} and baked in the oven. -->
+    <FlavorText_Fruit_Crumble.description>甘くした{2_coll}の上に{0_coll}のカリカリの表面をのせてオーブンで焼いた、クリスプに似たデザート。</FlavorText_Fruit_Crumble.description>
+
+    <!-- EN: {1_adj} Dutch baby -->
+    <FlavorText_Fruit_DutchBaby.label>{1_adj}ダッチベイビー</FlavorText_Fruit_DutchBaby.label>
+    <!-- EN: a fluffy pancake made with a large amount of {0_plur} and served with {1_coll}. -->
+    <FlavorText_Fruit_DutchBaby.description>大量の{0_plur}で作ったふわふわのパンケーキに{1_coll}を添えたもの。</FlavorText_Fruit_DutchBaby.description>
+
+    <!-- EN: {2_adj} fritters -->
+    <FlavorText_Fruit_Fritters.label>{2_adj}フリッター</FlavorText_Fruit_Fritters.label>
+    <!-- EN: a lumpy sweet fritter made of {1_adj} dough with chunks of {2_coll}. -->
+    <FlavorText_Fruit_Fritters.description>{1_adj}生地に{2_coll}の塊を入れたでこぼこした甘いフリッター。</FlavorText_Fruit_Fritters.description>
+
+    <!-- EN: {1_adj} {2_adj} smoothie -->
+    <FlavorText_Fruit_Fruit_Smoothie.label>{1_adj}{2_adj}スムージー</FlavorText_Fruit_Fruit_Smoothie.label>
+    <!-- EN: {1_coll} and {2_coll} blended together with {0_coll} to make a smooth and refreshing drink. -->
+    <FlavorText_Fruit_Fruit_Smoothie.description>{1_coll}と{2_coll}を{0_coll}と一緒にブレンドした滑らかで爽やかな飲み物。</FlavorText_Fruit_Fruit_Smoothie.description>
+
+    <!-- EN: {2_adj} gelato -->
+    <FlavorText_Fruit_Gelato.label>{2_adj}ジェラート</FlavorText_Fruit_Gelato.label>
+    <!-- EN: a rich dessert of {0_coll} and cream sweetened with {1_coll}, frozen while being stirred to create a smooth texture. Blended with {2_coll}. -->
+    <FlavorText_Fruit_Gelato.description>{0_coll}とクリームを{1_coll}で甘くし、かき混ぜながら凍らせて滑らかな食感を作った濃厚なデザート。{2_coll}とブレンドしたもの。</FlavorText_Fruit_Gelato.description>
+
+    <!-- EN: {0_adj} gummy snacks -->
+    <FlavorText_Fruit_GummySnacks.label>{0_adj}グミスナック</FlavorText_Fruit_GummySnacks.label>
+    <!-- EN: gummies made of gelatin and sugar, flavored with {0_coll} and cast into bite-sized thrumbo shapes. -->
+    <FlavorText_Fruit_GummySnacks.description>ゼラチンと砂糖で作り、{0_coll}で風味を付けて一口サイズのスラムボ形に成形したグミ。</FlavorText_Fruit_GummySnacks.description>
+
+    <!-- EN: {1_adj} jam -->
+    <FlavorText_Fruit_Jam.label>{1_adj}ジャム</FlavorText_Fruit_Jam.label>
+    <!-- EN: {1_coll} mixed with {0_adj} sugar and boiled into a jellylike spread. Originally for preservation purposes. -->
+    <FlavorText_Fruit_Jam.description>{1_coll}を{0_adj}砂糖と混ぜてゼリー状のスプレッドになるまで煮詰めたもの。元々は保存目的で作られていた。</FlavorText_Fruit_Jam.description>
+
+    <!-- EN: {1_adj} kool-aid pickles -->
+    <FlavorText_Fruit_Kool-AidPickles.label>{1_adj}クールエイドピクルス</FlavorText_Fruit_Kool-AidPickles.label>
+    <!-- EN: a simple childhood snack originating in the United States of Old Earth, made by taking previously pickled {0_plur} and pickling them again in a high-sugar {1_sing}-flavored punch. -->
+    <FlavorText_Fruit_Kool-AidPickles.description>旧地球のアメリカ発祥の子供向けシンプルなスナック。一度漬けた{0_plur}を高糖度の{1_sing}フレーバーのパンチに再度漬けたもの。</FlavorText_Fruit_Kool-AidPickles.description>
+
+    <!-- EN: {0_adj} mousse -->
+    <FlavorText_Fruit_Mousse.label>{0_adj}ムース</FlavorText_Fruit_Mousse.label>
+    <!-- EN: puréed {0_coll} mixed into a whipped foam of stiffy beaten {1_adj} whites and served chilled. -->
+    <FlavorText_Fruit_Mousse.description>ピューレ状にした{0_coll}を硬く泡立てた{1_adj}の白身の泡に混ぜ込み、冷やして提供するもの。</FlavorText_Fruit_Mousse.description>
+
+    <!-- EN: {0_adj} pops -->
+    <FlavorText_Fruit_Pops.label>{0_adj}ポップス</FlavorText_Fruit_Pops.label>
+    <!-- EN: blended {0_coll} mixed with {1_coll} and frozen with a stick inside to be used as a handle. -->
+    <FlavorText_Fruit_Pops.description>ブレンドした{0_coll}と{1_coll}を混ぜ、棒を刺したまま凍らせてハンドルにしたもの。</FlavorText_Fruit_Pops.description>
+
+    <!-- EN: {0_adj} preserves -->
+    <FlavorText_Fruit_Preserves.label>{0_adj}プリザーブ</FlavorText_Fruit_Preserves.label>
+    <!-- EN: {0_coll} preserved by boiling into a thick paste. -->
+    <FlavorText_Fruit_Preserves.description>{0_coll}を煮詰めて濃厚なペーストにして保存したもの。</FlavorText_Fruit_Preserves.description>
+
+    <!-- EN: {2_adj} souffle -->
+    <FlavorText_Fruit_Souffle.label>{2_adj}スフレ</FlavorText_Fruit_Souffle.label>
+    <!-- EN: a delicate dessert of whipped {0_adj} whites folded into a custard base. Topped with {2_coll}. -->
+    <FlavorText_Fruit_Souffle.description>泡立てた{0_adj}の白身をカスタードベースに折り込んだ繊細なデザート。{2_coll}をのせる。</FlavorText_Fruit_Souffle.description>
+
+    <!-- EN: {1_adj} tanghulu -->
+    <FlavorText_Fruit_Tanghulu.label>{1_adj}糖葫蘆</FlavorText_Fruit_Tanghulu.label>
+    <!-- EN: pieces of {1_coll} stacked on a bamboo skewer, which is dipped in a boiling hot solution of {0_adj} syrup. The {0_coll} cools rapidly and forms a hard clear shell that cracks like glass when bitten. This dessert originated in China of Old Earth. -->
+    <FlavorText_Fruit_Tanghulu.description>竹串に重ねた{1_coll}を沸騰した{0_adj}シロップに浸したもの。{0_coll}が急速に冷えて硬い透明な殻ができ、噛むとガラスのように割れる。旧地球の中国発祥のデザート。</FlavorText_Fruit_Tanghulu.description>
+
+    <!-- EN: {1_adj} yogurt -->
+    <FlavorText_Fruit_Yogurt.label>{1_adj}ヨーグルト</FlavorText_Fruit_Yogurt.label>
+    <!-- EN: {0_coll} which has undergone bacterial fermentation until thick and tangy, with {1_coll} mixed in for flavor and sweetness. -->
+    <FlavorText_Fruit_Yogurt.description>細菌発酵によって濃厚で酸味が出るまで発酵させた{0_coll}に、風味と甘みのために{1_coll}を混ぜたもの。</FlavorText_Fruit_Yogurt.description>
+
+    <!-- EN: fruitcake -->
+    <FlavorText_Fruitcake.label>フルーツケーキ</FlavorText_Fruitcake.label>
+    <!-- EN: a dense cake made with candied {1_coll}, {2_coll}, and spices, optionally soaked in liquor. -->
+    <FlavorText_Fruitcake.description>砂糖漬けの{1_coll}、{2_coll}、スパイスで作った密度の高いケーキ。お好みでリキュールに浸すこともある。</FlavorText_Fruitcake.description>
+
+    <!-- EN: fruit macedonia -->
+    <FlavorText_FruitMacedonia.label>フルーツマチェドニア</FlavorText_FruitMacedonia.label>
+    <!-- EN: a salad composed of small pieces of fresh {0_coll} and {1_coll}. A common dessert in Greece, Romania, Spain, France, Italy and South America. -->
+    <FlavorText_FruitMacedonia.description>新鮮な{0_coll}と{1_coll}を小さく切って作ったサラダ。ギリシャ、ルーマニア、スペイン、フランス、イタリア、南アメリカでよく見られるデザート。</FlavorText_FruitMacedonia.description>
+
+    <!-- EN: fruit salad -->
+    <FlavorText_FruitSalad.label>フルーツサラダ</FlavorText_FruitSalad.label>
+    <!-- EN: {0_coll}, {1_coll} and {2_coll} chopped into bite-sized chunks and tossed together. -->
+    <FlavorText_FruitSalad.description>{0_coll}、{1_coll}、{2_coll}を一口サイズに切って和えたもの。</FlavorText_FruitSalad.description>
+
+    <!-- EN: funeral {2_coll} -->
+    <FlavorText_Funeral_Potato.label>葬式{2_coll}</FlavorText_Funeral_Potato.label>
+    <!-- EN: a casserole of sliced {2_coll} cooked with cheese and topped with cornflakes. This was popularized in America, with the name stemming from its common apperance at post-funeral dinners. -->
+    <FlavorText_Funeral_Potato.description>スライスした{2_coll}をチーズで煮てコーンフレークをのせたキャセロール。アメリカで広まり、葬式後の食事によく出ることからこの名前が付いた。</FlavorText_Funeral_Potato.description>
+
+    <!-- EN: {1_adj} burger -->
+    <FlavorText_Fungus_Burger.label>{1_adj}バーガー</FlavorText_Fungus_Burger.label>
+    <!-- EN: a burger which replaces the traditional beef patty with grilled {1_coll}, served topped with {0_coll} between slices of {2_adj} bread. -->
+    <FlavorText_Fungus_Burger.description>従来の牛肉パティの代わりに焼いた{1_coll}を使い、{0_coll}をのせて{2_adj}パンに挟んだバーガー。</FlavorText_Fungus_Burger.description>
+
+    <!-- EN: {0_adj} pulp -->
+    <FlavorText_Fungus_Pulp.label>{0_adj}パルプ</FlavorText_Fungus_Pulp.label>
+    <!-- EN: a bowl of crushed and shredded {0_plur}, boiled in vitamin-enriched water for maximum nutrition. -->
+    <FlavorText_Fungus_Pulp.description>最大限の栄養のためにビタミン強化水で茹でた、砕いて細かく刻んだ{0_plur}のボウル。</FlavorText_Fungus_Pulp.description>
+
+    <!-- EN: {2_adj} salad with {1_coll} -->
+    <FlavorText_Fungus_SaladWith_PlantFoodRaw.label>{1_coll}入り{2_adj}サラダ</FlavorText_Fungus_SaladWith_PlantFoodRaw.label>
+    <!-- EN: a chopped mix of {2_coll} stirred together with thinly sliced {1_coll} and a creamy ranch dressing. -->
+    <FlavorText_Fungus_SaladWith_PlantFoodRaw.description>刻んだ{2_coll}と薄切りの{1_coll}をクリーミーなランチドレッシングで和えたもの。</FlavorText_Fungus_SaladWith_PlantFoodRaw.description>
+
+    <!-- EN: {0_adj} stew -->
+    <FlavorText_Fungus_Stew.label>{0_adj}シチュー</FlavorText_Fungus_Stew.label>
+    <!-- EN: a hearty soup of {0_coll} simmered for a long time on the stove. -->
+    <FlavorText_Fungus_Stew.description>{0_coll}をコンロでじっくり煮込んだボリュームのあるスープ。</FlavorText_Fungus_Stew.description>
+
+    <!-- EN: furikake gohan -->
+    <FlavorText_FurikakeGohan.label>ふりかけご飯</FlavorText_FurikakeGohan.label>
+    <!-- EN: a bowl of {2_coll} and sweetened scrambled {1_coll} with a topping of gelatinized {0_sing} bits, which melt from the heat of the {2_coll} into a tasty sauce. -->
+    <FlavorText_FurikakeGohan.description>{2_coll}と甘めのスクランブル{1_coll}のボウルに、ゲル化した{0_sing}の欠片をのせたもの。{2_coll}の熱で溶けて美味しいソースになる。</FlavorText_FurikakeGohan.description>
+
+    <!-- EN: gachas -->
+    <FlavorText_Gachas.label>ガチャス</FlavorText_Gachas.label>
+    <!-- EN: a rural porridge from southern Spain, made with {0_adj} flour, garlic, paprika, olive oil, and salt. -->
+    <FlavorText_Gachas.description>{0_adj}の小麦粉、ニンニク、パプリカ、オリーブオイル、塩で作るスペイン南部の農村風粥。</FlavorText_Gachas.description>
+
+    <!-- EN: galam plee pad nam pla -->
+    <FlavorText_GalamPleePadNamPla.label>ガラムプリーパッドナムプラー</FlavorText_GalamPleePadNamPla.label>
+    <!-- EN: a Thai dish of stir-fried {0_coll} with garlic and fish sauce. -->
+    <FlavorText_GalamPleePadNamPla.description>{0_coll}をニンニクとナンプラーで炒めたタイ料理。</FlavorText_GalamPleePadNamPla.description>
+
+    <!-- EN: gamja-ongsimi -->
+    <FlavorText_Gamja-Ongsimi.label>감자옹심이（カムジャ・オンシミ）</FlavorText_Gamja-Ongsimi.label>
+    <!-- EN: hand-pulled Korean {2_adj} dumplings in a {0_adj} broth with {1_coll}. -->
+    <FlavorText_Gamja-Ongsimi.description>{0_adj}のだしに{1_coll}を加え、手で引いた韓国の{2_adj}餃子を入れたもの。</FlavorText_Gamja-Ongsimi.description>
+
+    <!-- EN: garbage plate -->
+    <FlavorText_GarbagePlate.label>ガベージプレート</FlavorText_GarbagePlate.label>
+    <!-- EN: an American food named for its mish-mash appearance of a garbage pile, made by loading a plate with fried {1_coll} and macaroni salad made with {2_adj} noodles, then topping it with a helping of ground {0_coll}, onions, and either chili sauce or ketchup and mustard. -->
+    <FlavorText_GarbagePlate.description>ゴミの山のような見た目から名付けられたアメリカ料理。揚げた{1_coll}と{2_adj}麺のマカロニサラダを皿に盛り、挽いた{0_coll}、玉ねぎ、チリソースまたはケチャップとマスタードをのせる。</FlavorText_GarbagePlate.description>
+
+    <!-- EN: garbage plate -->
+    <FlavorText_GarbagePlate_2.label>ガベージプレート</FlavorText_GarbagePlate_2.label>
+    <!-- EN: an American food named for its mish-mash appearance of a garbage pile, made by loading a plate with fried {1_coll}, then topping it with a helping of ground {0_coll}, onions, and either chili sauce or ketchup and mustard. -->
+    <FlavorText_GarbagePlate_2.description>ゴミの山のような見た目から名付けられたアメリカ料理。揚げた{1_coll}を皿に盛り、挽いた{0_coll}、玉ねぎ、チリソースまたはケチャップとマスタードをのせる。</FlavorText_GarbagePlate_2.description>
+
+    <!-- EN: gazpacho -->
+    <FlavorText_Gazpacho.label>ガスパチョ</FlavorText_Gazpacho.label>
+    <!-- EN: a cold Spanish soup made of blended {0_coll}, {1_coll} and stale {2_adj} bread. Popularly served in the summer. -->
+    <FlavorText_Gazpacho.description>ブレンドした{0_coll}、{1_coll}、古くなった{2_adj}パンで作るスペインの冷製スープ。夏によく食べられる。</FlavorText_Gazpacho.description>
+
+    <!-- EN: gefilte {0_coll} -->
+    <FlavorText_Gefilte_Meat_Fish.label>ゲフィルテ{0_coll}</FlavorText_Gefilte_Meat_Fish.label>
+    <!-- EN: a dish made from a poached mixture of ground deboned {0_coll}, garnished with a slice of cooked {1_sing}. -->
+    <FlavorText_Gefilte_Meat_Fish.description>骨を取り除いて挽いた{0_coll}を混ぜてポーチドにした料理。調理した{1_sing}のスライスで飾り付ける。</FlavorText_Gefilte_Meat_Fish.description>
+
+    <!-- EN: gelato -->
+    <FlavorText_Gelato.label>ジェラート</FlavorText_Gelato.label>
+    <!-- EN: a rich dessert of sweetened {0_coll} and cream, sweetened with {1_coll} and stirred while being frozen to create a smooth texture. -->
+    <FlavorText_Gelato.description>甘くした{0_coll}とクリームを{1_coll}で甘くし、かき混ぜながら凍らせて滑らかな食感を作った濃厚なデザート。</FlavorText_Gelato.description>
+
+    <!-- EN: General Tso's {0_coll} -->
+    <FlavorText_GeneralTsos_Meat_Poultry.label>左宗棠{0_coll}</FlavorText_GeneralTsos_Meat_Poultry.label>
+    <!-- EN: a Chinese-American dish of small pieces of {1_coll}, which are breaded and deep-fried, then tossed in a sweet and spicy soy-based sauce. -->
+    <FlavorText_GeneralTsos_Meat_Poultry.description>衣をつけて揚げた{1_coll}の小切りを甘辛い醤油ベースのソースで和えた中華アメリカン料理。</FlavorText_GeneralTsos_Meat_Poultry.description>
+
+    <!-- EN: ghormeh sabzi -->
+    <FlavorText_GhormehSabzi.label>ゴルメ・サブジ</FlavorText_GhormehSabzi.label>
+    <!-- EN: an herb stew and the national dish of Iran, made of a base of sauteed {0_coll} cooked with {2_coll} and seasoned {1_coll}. -->
+    <FlavorText_GhormehSabzi.description>炒めた{0_coll}を{2_coll}と味付けした{1_coll}と一緒に煮込んだイランの国民食であるハーブシチュー。</FlavorText_GhormehSabzi.description>
+
+    <!-- EN: gimbap -->
+    <FlavorText_Gimbap.label>김밥（キンパ）</FlavorText_Gimbap.label>
+    <!-- EN: a Korean dish similar to sushi, made with {0_coll} and sliced {1_coll}, wrapped in {2_coll} which is then wrapped in dried "gim" seaweed The roll is typically cut into bite-sized slices for serving. -->
+    <FlavorText_Gimbap.description>寿司に似た韓国料理で、{0_coll}と薄切りの{1_coll}を{2_coll}で包み、さらに乾燥した「キム」海苔で包んだもの。通常は一口サイズにスライスして提供する。</FlavorText_Gimbap.description>
+</LanguageData>
